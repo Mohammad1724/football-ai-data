@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-11-28T14:21:26Z",
+ "generatedAt": "2026-11-29T14:25:04Z",
  "window": {
-  "from": "2026-11-25",
-  "to": "2026-12-05"
+  "from": "2026-11-26",
+  "to": "2026-12-06"
  },
  "features": {
   "xg": false,
@@ -116,7 +116,7 @@
   },
   {
    "id": 1000023188,
-   "kickoffUtc": "2026-11-28T11:45:00.000Z",
+   "kickoffUtc": "2026-11-28T11:45:00Z",
    "status": "finished",
    "round": null,
    "home": {
@@ -135,8 +135,8 @@
   },
   {
    "id": 1000023189,
-   "kickoffUtc": "2026-11-28T13:45:00.000Z",
-   "status": "live",
+   "kickoffUtc": "2026-11-28T13:45:00Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101614",
@@ -148,14 +148,14 @@
     "name": "Sanat-Naft",
     "shortName": "Sanat-Naft"
    },
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "minute": "37‎’‎"
+   "minute": null
   },
   {
    "id": 1000023190,
-   "kickoffUtc": "2026-11-28T14:00:00.000Z",
-   "status": "live",
+   "kickoffUtc": "2026-11-28T14:00:00Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101611",
@@ -167,9 +167,9 @@
     "name": "Nassaji",
     "shortName": "Nassaji"
    },
-   "homeScore": 2,
-   "awayScore": 0,
-   "minute": "18‎’‎"
+   "homeScore": 5,
+   "awayScore": 1,
+   "minute": null
   },
   {
    "id": 1000023191,
@@ -341,6 +341,25 @@
    "homeScore": null,
    "awayScore": null,
    "minute": null
+  },
+  {
+   "id": 1000023155,
+   "kickoffUtc": "2026-12-06T13:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "101623",
+    "name": "Fajr Sepasi",
+    "shortName": "Fajr Sepasi"
+   },
+   "away": {
+    "teamId": "394619",
+    "name": "Esteghlal Kh",
+    "shortName": "Esteghlal Kh"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
   }
  ],
  "table": [
@@ -352,9 +371,9 @@
    "won": 9,
    "drawn": 3,
    "lost": 2,
-   "goalsFor": 27,
-   "goalsAgainst": 9,
-   "goalDifference": 18,
+   "goalsFor": 30,
+   "goalsAgainst": 10,
+   "goalDifference": 20,
    "points": 30
   },
   {
@@ -385,6 +404,19 @@
   },
   {
    "position": 4,
+   "teamId": 101614,
+   "name": "Esteghlal",
+   "played": 12,
+   "won": 6,
+   "drawn": 6,
+   "lost": 0,
+   "goalsFor": 15,
+   "goalsAgainst": 5,
+   "goalDifference": 10,
+   "points": 24
+  },
+  {
+   "position": 5,
    "teamId": 176352,
    "name": "Tractor",
    "played": 12,
@@ -395,19 +427,6 @@
    "goalsAgainst": 7,
    "goalDifference": 7,
    "points": 23
-  },
-  {
-   "position": 5,
-   "teamId": 101614,
-   "name": "Esteghlal",
-   "played": 12,
-   "won": 5,
-   "drawn": 7,
-   "lost": 0,
-   "goalsFor": 14,
-   "goalsAgainst": 5,
-   "goalDifference": 9,
-   "points": 22
   },
   {
    "position": 6,
@@ -515,28 +534,28 @@
   },
   {
    "position": 14,
-   "teamId": 101624,
-   "name": "Sanat Naft Abadan",
-   "played": 13,
-   "won": 3,
-   "drawn": 5,
-   "lost": 5,
-   "goalsFor": 8,
-   "goalsAgainst": 16,
-   "goalDifference": -8,
-   "points": 14
-  },
-  {
-   "position": 15,
    "teamId": 392200,
    "name": "Nassaji Mazandaran FC",
    "played": 14,
    "won": 2,
    "drawn": 7,
    "lost": 5,
+   "goalsFor": 9,
+   "goalsAgainst": 16,
+   "goalDifference": -7,
+   "points": 13
+  },
+  {
+   "position": 15,
+   "teamId": 101624,
+   "name": "Sanat Naft Abadan",
+   "played": 13,
+   "won": 3,
+   "drawn": 4,
+   "lost": 6,
    "goalsFor": 8,
-   "goalsAgainst": 13,
-   "goalDifference": -5,
+   "goalsAgainst": 17,
+   "goalDifference": -9,
    "points": 13
   },
   {
@@ -688,6 +707,51 @@
     }
    ]
   },
+  "1000023188": {
+   "matchId": 1000023188,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": null,
+   "unavailable": null,
+   "events": [
+    {
+     "minute": 57,
+     "type": "goal",
+     "team": "away",
+     "player": "Ali Shojaei",
+     "assist": null,
+     "homeScore": 0,
+     "awayScore": 1
+    },
+    {
+     "minute": "90+5",
+     "type": "goal",
+     "team": "away",
+     "player": "Mohammad Javad Mohammadi",
+     "assist": null,
+     "homeScore": 0,
+     "awayScore": 2
+    }
+   ]
+  },
+  "1000023189": {
+   "matchId": 1000023189,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": null,
+   "unavailable": null,
+   "events": [
+    {
+     "minute": 46,
+     "type": "goal",
+     "team": "home",
+     "player": "Mohammadhossein Eslami",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    }
+   ]
+  },
   "1000023190": {
    "matchId": 1000023190,
    "homeXg": null,
@@ -696,22 +760,58 @@
    "unavailable": null,
    "events": [
     {
-     "minute": 14,
-     "type": "goal",
-     "team": "home",
-     "player": "Aria Yousefi",
-     "assist": null,
-     "homeScore": 2,
-     "awayScore": 0
-    },
-    {
-     "minute": 7,
+     "minute": 5,
      "type": "goal",
      "team": "home",
      "player": "Abbas Habibi",
      "assist": null,
      "homeScore": 1,
      "awayScore": 0
+    },
+    {
+     "minute": 20,
+     "type": "goal",
+     "team": "home",
+     "player": "Kasra Taheri",
+     "assist": null,
+     "homeScore": 2,
+     "awayScore": 0
+    },
+    {
+     "minute": 23,
+     "type": "goal",
+     "team": "away",
+     "player": "Javad Aghaeipour",
+     "assist": null,
+     "homeScore": 2,
+     "awayScore": 1
+    },
+    {
+     "minute": 30,
+     "type": "goal",
+     "team": "home",
+     "player": "Kasra Taheri",
+     "assist": null,
+     "homeScore": 3,
+     "awayScore": 1
+    },
+    {
+     "minute": 50,
+     "type": "goal",
+     "team": "home",
+     "player": "Abbas Habibi",
+     "assist": null,
+     "homeScore": 4,
+     "awayScore": 1
+    },
+    {
+     "minute": 78,
+     "type": "goal",
+     "team": "home",
+     "player": "Ehsan Haji Safi",
+     "assist": null,
+     "homeScore": 5,
+     "awayScore": 1
     }
    ]
   }

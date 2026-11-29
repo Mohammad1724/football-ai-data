@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-11-28T14:21:22Z",
+ "generatedAt": "2026-11-29T14:24:59Z",
  "matches": [
   {
    "id": 5868011,
@@ -2604,8 +2604,88 @@
    },
    "homeGoals": 1,
    "awayGoals": 3,
-   "homeXg": 1.38,
-   "awayXg": 1.79
+   "homeXg": 1.71,
+   "awayXg": 1.94
+  },
+  {
+   "id": 5868141,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8603",
+    "name": "Real Betis",
+    "shortName": "Real Betis"
+   },
+   "away": {
+    "teamId": "8370",
+    "name": "Rayo Vallecano",
+    "shortName": "Rayo Vallecano"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 0.71,
+   "awayXg": 0.99
+  },
+  {
+   "id": 5868147,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T15:15:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9864",
+    "name": "Málaga",
+    "shortName": "Málaga"
+   },
+   "away": {
+    "teamId": "8315",
+    "name": "Athletic Club",
+    "shortName": "Athletic Club"
+   },
+   "homeGoals": 3,
+   "awayGoals": 4,
+   "homeXg": 1.92,
+   "awayXg": 3.41
+  },
+  {
+   "id": 5868144,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10268",
+    "name": "Elche",
+    "shortName": "Elche"
+   },
+   "away": {
+    "teamId": "9906",
+    "name": "Atlético Madrid",
+    "shortName": "Atlético Madrid"
+   },
+   "homeGoals": 2,
+   "awayGoals": 3,
+   "homeXg": 0.81,
+   "awayXg": 2.32
+  },
+  {
+   "id": 5868148,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8633",
+    "name": "Real Madrid",
+    "shortName": "Real Madrid"
+   },
+   "away": {
+    "teamId": "9866",
+    "name": "Deportivo Alavés",
+    "shortName": "Deportivo Alavés"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.93,
+   "awayXg": 1.26
   }
  ]
 }

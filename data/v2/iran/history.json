@@ -5,7 +5,7 @@
   "fotmobId": 523,
   "name": "Persian Gulf"
  },
- "generatedAt": "2026-11-28T14:21:26Z",
+ "generatedAt": "2026-11-29T14:25:04Z",
  "matches": [
   {
    "id": 1000018829,
@@ -2350,7 +2350,7 @@
   {
    "id": 1000023188,
    "date": "2026-11-28",
-   "kickoffUtc": "2026-11-28T11:45:00.000Z",
+   "kickoffUtc": "2026-11-28T11:45:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "176352",
@@ -2364,6 +2364,46 @@
    },
    "homeGoals": 0,
    "awayGoals": 2,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023189,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T13:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101614",
+    "name": "Esteghlal",
+    "shortName": "Esteghlal"
+   },
+   "away": {
+    "teamId": "101624",
+    "name": "Sanat-Naft",
+    "shortName": "Sanat-Naft"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023190,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101611",
+    "name": "Sepahan",
+    "shortName": "Sepahan"
+   },
+   "away": {
+    "teamId": "392200",
+    "name": "Nassaji",
+    "shortName": "Nassaji"
+   },
+   "homeGoals": 5,
+   "awayGoals": 1,
    "homeXg": null,
    "awayXg": null
   }

@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-11-28T14:21:25Z",
+ "generatedAt": "2026-11-29T14:25:01Z",
  "matches": [
   {
    "id": 5881143,
@@ -1826,6 +1826,106 @@
    "awayGoals": 3,
    "homeXg": 1.47,
    "awayXg": 2.71
+  },
+  {
+   "id": 5881234,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8722",
+    "name": "Köln",
+    "shortName": "Köln"
+   },
+   "away": {
+    "teamId": "8232",
+    "name": "Elversberg",
+    "shortName": "Elversberg"
+   },
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "homeXg": 2.88,
+   "awayXg": 2.16
+  },
+  {
+   "id": 5881236,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9790",
+    "name": "Hamburger SV",
+    "shortName": "Hamburger SV"
+   },
+   "away": {
+    "teamId": "9823",
+    "name": "Bayern München",
+    "shortName": "Bayern München"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 0.55,
+   "awayXg": 0.47
+  },
+  {
+   "id": 5881238,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9905",
+    "name": "Mainz",
+    "shortName": "Mainz"
+   },
+   "away": {
+    "teamId": "8149",
+    "name": "Union Berlin",
+    "shortName": "Union Berlin"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 1.63,
+   "awayXg": 0.65
+  },
+  {
+   "id": 5881239,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8460",
+    "name": "Paderborn",
+    "shortName": "Paderborn"
+   },
+   "away": {
+    "teamId": "10189",
+    "name": "Schalke 04",
+    "shortName": "Schalke 04"
+   },
+   "homeGoals": 8,
+   "awayGoals": 1,
+   "homeXg": 4.93,
+   "awayXg": 1.29
+  },
+  {
+   "id": 5881240,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10269",
+    "name": "VfB Stuttgart",
+    "shortName": "VfB Stuttgart"
+   },
+   "away": {
+    "teamId": "9810",
+    "name": "Frankfurt",
+    "shortName": "Frankfurt"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 2.21,
+   "awayXg": 1.09
   }
  ]
 }

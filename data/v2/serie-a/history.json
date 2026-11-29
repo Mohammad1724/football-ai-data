@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-11-28T14:21:23Z",
+ "generatedAt": "2026-11-29T14:25:00Z",
  "matches": [
   {
    "id": 5749645,
@@ -2426,6 +2426,86 @@
    "awayGoals": 0,
    "homeXg": 1.25,
    "awayXg": 0.97
+  },
+  {
+   "id": 5749763,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9891",
+    "name": "Frosinone",
+    "shortName": "Frosinone"
+   },
+   "away": {
+    "teamId": "10167",
+    "name": "Parma",
+    "shortName": "Parma"
+   },
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "homeXg": 1.99,
+   "awayXg": 0.61
+  },
+  {
+   "id": 5749767,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T17:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9804",
+    "name": "Torino",
+    "shortName": "Torino"
+   },
+   "away": {
+    "teamId": "8543",
+    "name": "Lazio",
+    "shortName": "Lazio"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.1,
+   "awayXg": 2.43
+  },
+  {
+   "id": 5749764,
+   "date": "2026-11-28",
+   "kickoffUtc": "2026-11-28T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8636",
+    "name": "Inter",
+    "shortName": "Inter"
+   },
+   "away": {
+    "teamId": "10233",
+    "name": "Genoa",
+    "shortName": "Genoa"
+   },
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "homeXg": 2.35,
+   "awayXg": 0.9
+  },
+  {
+   "id": 5749768,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T11:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8600",
+    "name": "Udinese",
+    "shortName": "Udinese"
+   },
+   "away": {
+    "teamId": "8535",
+    "name": "Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": 0.76,
+   "awayXg": 0.37
   }
  ]
 }
