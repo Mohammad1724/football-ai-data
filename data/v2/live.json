@@ -1,13 +1,13 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-11-30T03:53:06Z",
+ "generatedAt": "2026-11-30T14:45:13Z",
  "matches": [
   {
    "id": 1000023191,
    "leagueSlug": "iran",
    "kickoffUtc": "2026-11-30T12:45:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "99‎’‎",
    "home": {
     "teamId": 389880,
     "name": "Gol Gohar"
@@ -16,8 +16,8 @@
     "teamId": 101623,
     "name": "Fajr Sepasi"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": 5749765,
