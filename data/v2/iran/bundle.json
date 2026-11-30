@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-11-29T14:25:04Z",
+ "generatedAt": "2026-11-30T17:03:54Z",
  "window": {
-  "from": "2026-11-26",
-  "to": "2026-12-06"
+  "from": "2026-11-27",
+  "to": "2026-12-07"
  },
  "features": {
   "xg": false,
@@ -19,25 +19,6 @@
   "formationsPublished": false
  },
  "fixtures": [
-  {
-   "id": 1000023183,
-   "kickoffUtc": "2026-11-26T12:45:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "1396532",
-    "name": "Chadormalu Ardakan SC",
-    "shortName": "Chadormalu Ardakan SC"
-   },
-   "away": {
-    "teamId": "961464",
-    "name": "Mes Shahr Babak",
-    "shortName": "Mes Shahr Babak"
-   },
-   "homeScore": 2,
-   "awayScore": 2,
-   "minute": null
-  },
   {
    "id": 1000023184,
    "kickoffUtc": "2026-11-27T11:30:00Z",
@@ -173,8 +154,8 @@
   },
   {
    "id": 1000023191,
-   "kickoffUtc": "2026-11-30T12:45:00Z",
-   "status": "upcoming",
+   "kickoffUtc": "2026-11-30T12:45:00.000Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "389880",
@@ -186,8 +167,8 @@
     "name": "Fajr Sepasi",
     "shortName": "Fajr Sepasi"
    },
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 1,
+   "awayScore": 1,
    "minute": null
   },
   {
@@ -443,6 +424,19 @@
   },
   {
    "position": 7,
+   "teamId": 101623,
+   "name": "Fajr Sepasi",
+   "played": 13,
+   "won": 4,
+   "drawn": 7,
+   "lost": 2,
+   "goalsFor": 14,
+   "goalsAgainst": 15,
+   "goalDifference": -1,
+   "points": 19
+  },
+  {
+   "position": 8,
    "teamId": 1396532,
    "name": "Chadormalu Ardakan SC",
    "played": 14,
@@ -455,30 +449,17 @@
    "points": 19
   },
   {
-   "position": 8,
-   "teamId": 101623,
-   "name": "Fajr Sepasi",
-   "played": 12,
-   "won": 4,
-   "drawn": 6,
-   "lost": 2,
-   "goalsFor": 13,
-   "goalsAgainst": 14,
-   "goalDifference": -1,
-   "points": 18
-  },
-  {
    "position": 9,
    "teamId": 389880,
    "name": "Gol Gohar",
-   "played": 12,
+   "played": 13,
    "won": 5,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 5,
-   "goalsFor": 12,
-   "goalsAgainst": 10,
+   "goalsFor": 13,
+   "goalsAgainst": 11,
    "goalDifference": 2,
-   "points": 17
+   "points": 18
   },
   {
    "position": 10,
@@ -599,51 +580,6 @@
   }
  ],
  "details": {
-  "1000023183": {
-   "matchId": 1000023183,
-   "homeXg": null,
-   "awayXg": null,
-   "lineups": null,
-   "unavailable": null,
-   "events": [
-    {
-     "minute": 40,
-     "type": "goal",
-     "team": "home",
-     "player": "Renny Simisterra",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 0
-    },
-    {
-     "minute": "45+4",
-     "type": "goal",
-     "team": "home",
-     "player": "Aghil Anafjeh",
-     "assist": null,
-     "homeScore": 2,
-     "awayScore": 0
-    },
-    {
-     "minute": 52,
-     "type": "goal",
-     "team": "away",
-     "player": "Homayoun Eftekhari",
-     "assist": null,
-     "homeScore": 2,
-     "awayScore": 1
-    },
-    {
-     "minute": 85,
-     "type": "goal",
-     "team": "away",
-     "player": "Aref Ghezel",
-     "assist": null,
-     "homeScore": 2,
-     "awayScore": 2
-    }
-   ]
-  },
   "1000023185": {
    "matchId": 1000023185,
    "homeXg": null,
@@ -811,6 +747,33 @@
      "player": "Ehsan Haji Safi",
      "assist": null,
      "homeScore": 5,
+     "awayScore": 1
+    }
+   ]
+  },
+  "1000023191": {
+   "matchId": 1000023191,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": null,
+   "unavailable": null,
+   "events": [
+    {
+     "minute": 44,
+     "type": "goal",
+     "team": "home",
+     "player": "Mojtaba Fakhrian",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    },
+    {
+     "minute": 88,
+     "type": "goal",
+     "team": "away",
+     "player": "Hossein Shahabi",
+     "assist": null,
+     "homeScore": 1,
      "awayScore": 1
     }
    ]

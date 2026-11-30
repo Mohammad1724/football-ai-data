@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-11-29T14:25:00Z",
+ "generatedAt": "2026-11-30T17:03:52Z",
  "matches": [
   {
    "id": 5749645,
@@ -2490,7 +2490,7 @@
   {
    "id": 5749768,
    "date": "2026-11-29",
-   "kickoffUtc": "2026-11-29T11:30:00.000Z",
+   "kickoffUtc": "2026-11-29T11:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8600",
@@ -2504,8 +2504,68 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 0.76,
-   "awayXg": 0.37
+   "homeXg": 0.77,
+   "awayXg": 0.47
+  },
+  {
+   "id": 5749766,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "7943",
+    "name": "Sassuolo",
+    "shortName": "Sassuolo"
+   },
+   "away": {
+    "teamId": "9875",
+    "name": "Napoli",
+    "shortName": "Napoli"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 0.93,
+   "awayXg": 1.51
+  },
+  {
+   "id": 5749760,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T17:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8686",
+    "name": "Roma",
+    "shortName": "Roma"
+   },
+   "away": {
+    "teamId": "6504",
+    "name": "Monza",
+    "shortName": "Monza"
+   },
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "homeXg": 3.4,
+   "awayXg": 0.83
+  },
+  {
+   "id": 5749762,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10171",
+    "name": "Como",
+    "shortName": "Como"
+   },
+   "away": {
+    "teamId": "9885",
+    "name": "Juventus",
+    "shortName": "Juventus"
+   },
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "homeXg": 1.34,
+   "awayXg": 0.47
   }
  ]
 }

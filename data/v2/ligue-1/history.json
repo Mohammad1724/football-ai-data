@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-11-29T14:25:03Z",
+ "generatedAt": "2026-11-30T17:03:53Z",
  "matches": [
   {
    "id": 5802905,
@@ -2106,6 +2106,66 @@
    "awayGoals": 0,
    "homeXg": 2.79,
    "awayXg": 1.28
+  },
+  {
+   "id": 5803001,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8583",
+    "name": "Auxerre",
+    "shortName": "Auxerre"
+   },
+   "away": {
+    "teamId": "8592",
+    "name": "Marseille",
+    "shortName": "Marseille"
+   },
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "homeXg": 0.94,
+   "awayXg": 2.59
+  },
+  {
+   "id": 5803008,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T16:15:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9941",
+    "name": "Toulouse",
+    "shortName": "Toulouse"
+   },
+   "away": {
+    "teamId": "9851",
+    "name": "Rennes",
+    "shortName": "Rennes"
+   },
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "homeXg": 2.38,
+   "awayXg": 1.83
+  },
+  {
+   "id": 5803005,
+   "date": "2026-11-29",
+   "kickoffUtc": "2026-11-29T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9748",
+    "name": "Lyon",
+    "shortName": "Lyon"
+   },
+   "away": {
+    "teamId": "9829",
+    "name": "Monaco",
+    "shortName": "Monaco"
+   },
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "homeXg": 0.93,
+   "awayXg": 2.17
   }
  ]
 }
