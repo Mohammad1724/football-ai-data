@@ -1,71 +1,20 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-11-30T14:45:13Z",
+ "generatedAt": "2026-12-01T05:12:37Z",
  "matches": [
   {
-   "id": 1000023191,
-   "leagueSlug": "iran",
-   "kickoffUtc": "2026-11-30T12:45:00.000Z",
-   "status": "live",
-   "minute": "99‎’‎",
-   "home": {
-    "teamId": 389880,
-    "name": "Gol Gohar"
-   },
-   "away": {
-    "teamId": 101623,
-    "name": "Fajr Sepasi"
-   },
-   "homeScore": 1,
-   "awayScore": 1
-  },
-  {
-   "id": 5749765,
-   "leagueSlug": "serie-a",
-   "kickoffUtc": "2026-11-30T17:30:00.000Z",
+   "id": 5795539,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-01T20:00:00.000Z",
    "status": "upcoming",
    "minute": null,
    "home": {
-    "teamId": 9888,
-    "name": "Lecce"
+    "teamId": 8669,
+    "name": "Coventry City"
    },
    "away": {
-    "teamId": 8524,
-    "name": "Atalanta"
-   },
-   "homeScore": null,
-   "awayScore": null
-  },
-  {
-   "id": 5749761,
-   "leagueSlug": "serie-a",
-   "kickoffUtc": "2026-11-30T19:45:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 8529,
-    "name": "Cagliari"
-   },
-   "away": {
-    "teamId": 8564,
-    "name": "Milan"
-   },
-   "homeScore": null,
-   "awayScore": null
-  },
-  {
-   "id": 5868145,
-   "leagueSlug": "la-liga",
-   "kickoffUtc": "2026-11-30T20:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 8558,
-    "name": "Espanyol"
-   },
-   "away": {
-    "teamId": 8305,
-    "name": "Getafe"
+    "teamId": 9902,
+    "name": "Ipswich Town"
    },
    "homeScore": null,
    "awayScore": null
