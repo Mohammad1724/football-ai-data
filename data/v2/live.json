@@ -1,12 +1,12 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-05T12:14:18Z",
+ "generatedAt": "2026-12-05T18:41:17Z",
  "matches": [
   {
    "id": 5795548,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-05T12:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8455,
@@ -16,14 +16,14 @@
     "teamId": 8650,
     "name": "Liverpool"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 3,
+   "awayScore": 0
   },
   {
    "id": 1000023153,
    "leagueSlug": "iran",
    "kickoffUtc": "2026-12-05T12:45:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 101612,
@@ -33,14 +33,14 @@
     "teamId": 1303998,
     "name": "Shams Azar Qazvin"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": 5868157,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-05T13:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8696,
@@ -50,14 +50,14 @@
     "teamId": 9783,
     "name": "Deportivo A Coruña"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": 1000023154,
    "leagueSlug": "iran",
    "kickoffUtc": "2026-12-05T13:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 101624,
@@ -67,14 +67,14 @@
     "teamId": 664862,
     "name": "Kheybar Khorramabad"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5749777,
    "leagueSlug": "serie-a",
    "kickoffUtc": "2026-12-05T14:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 6504,
@@ -84,14 +84,14 @@
     "teamId": 10171,
     "name": "Como"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": 5881242,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8406,
@@ -101,14 +101,14 @@
     "teamId": 8722,
     "name": "1. FC Köln"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": 5881243,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8178,
@@ -118,14 +118,14 @@
     "teamId": 9788,
     "name": "Borussia Mönchengladbach"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 3,
+   "awayScore": 1
   },
   {
    "id": 5881247,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8358,
@@ -135,14 +135,14 @@
     "teamId": 8226,
     "name": "Hoffenheim"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": 5881248,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 178475,
@@ -152,14 +152,14 @@
     "teamId": 9905,
     "name": "Mainz 05"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 3
   },
   {
    "id": 5881250,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8149,
@@ -169,14 +169,14 @@
     "teamId": 9790,
     "name": "Hamburger SV"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 2
   },
   {
    "id": 5795545,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-05T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8678,
@@ -186,14 +186,14 @@
     "teamId": 8667,
     "name": "Hull City"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 2
   },
   {
    "id": 5795546,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-05T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 10252,
@@ -203,14 +203,14 @@
     "teamId": 9826,
     "name": "Crystal Palace"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 3,
+   "awayScore": 3
   },
   {
    "id": 5795550,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-05T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8463,
@@ -220,31 +220,14 @@
     "teamId": 9902,
     "name": "Ipswich Town"
    },
-   "homeScore": null,
-   "awayScore": null
-  },
-  {
-   "id": 5795551,
-   "leagueSlug": "premier-league",
-   "kickoffUtc": "2026-12-05T15:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 10260,
-    "name": "Manchester United"
-   },
-   "away": {
-    "teamId": 8669,
-    "name": "Coventry City"
-   },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": 5868158,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-05T15:15:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8370,
@@ -254,14 +237,14 @@
     "teamId": 8581,
     "name": "Levante"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": 5803010,
    "leagueSlug": "ligue-1",
    "kickoffUtc": "2026-12-05T16:15:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8639,
@@ -271,15 +254,32 @@
     "teamId": 8583,
     "name": "Auxerre"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 1
+  },
+  {
+   "id": 5795551,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T16:35:00.000Z",
+   "status": "finished",
+   "minute": null,
+   "home": {
+    "teamId": 10260,
+    "name": "Manchester United"
+   },
+   "away": {
+    "teamId": 8669,
+    "name": "Coventry City"
+   },
+   "homeScore": 3,
+   "awayScore": 1
   },
   {
    "id": 5749773,
    "leagueSlug": "serie-a",
    "kickoffUtc": "2026-12-05T17:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "81‎’‎",
    "home": {
     "teamId": 9891,
     "name": "Frosinone"
@@ -288,15 +288,15 @@
     "teamId": 8636,
     "name": "Inter"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 4,
+   "awayScore": 2
   },
   {
    "id": 5795553,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-05T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "54‎’‎",
    "home": {
     "teamId": 10203,
     "name": "Nottingham Forest"
@@ -305,15 +305,15 @@
     "teamId": 10204,
     "name": "Brighton & Hove Albion"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5868160,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-05T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "55‎’‎",
    "home": {
     "teamId": 10205,
     "name": "Villarreal"
@@ -322,15 +322,15 @@
     "teamId": 8560,
     "name": "Real Sociedad"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5881245,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-05T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "51‎’‎",
    "home": {
     "teamId": 9810,
     "name": "Eintracht Frankfurt"
@@ -339,8 +339,8 @@
     "teamId": 8697,
     "name": "Werder Bremen"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": 5749778,
