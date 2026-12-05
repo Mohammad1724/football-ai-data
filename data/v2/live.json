@@ -1,20 +1,462 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-01T05:12:37Z",
+ "generatedAt": "2026-12-05T12:14:18Z",
  "matches": [
   {
-   "id": 5795539,
+   "id": 5795548,
    "leagueSlug": "premier-league",
-   "kickoffUtc": "2026-12-01T20:00:00.000Z",
+   "kickoffUtc": "2026-12-05T12:30:00.000Z",
    "status": "upcoming",
    "minute": null,
    "home": {
-    "teamId": 8669,
-    "name": "Coventry City"
+    "teamId": 8455,
+    "name": "Chelsea"
+   },
+   "away": {
+    "teamId": 8650,
+    "name": "Liverpool"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 1000023153,
+   "leagueSlug": "iran",
+   "kickoffUtc": "2026-12-05T12:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 101612,
+    "name": "Malavan"
+   },
+   "away": {
+    "teamId": 1303998,
+    "name": "Shams Azar Qazvin"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5868157,
+   "leagueSlug": "la-liga",
+   "kickoffUtc": "2026-12-05T13:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8696,
+    "name": "Racing Santander"
+   },
+   "away": {
+    "teamId": 9783,
+    "name": "Deportivo A Coruña"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 1000023154,
+   "leagueSlug": "iran",
+   "kickoffUtc": "2026-12-05T13:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 101624,
+    "name": "Sanat Naft Abadan"
+   },
+   "away": {
+    "teamId": 664862,
+    "name": "Kheybar Khorramabad"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5749777,
+   "leagueSlug": "serie-a",
+   "kickoffUtc": "2026-12-05T14:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 6504,
+    "name": "Monza"
+   },
+   "away": {
+    "teamId": 10171,
+    "name": "Como"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881242,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8406,
+    "name": "Augsburg"
+   },
+   "away": {
+    "teamId": 8722,
+    "name": "1. FC Köln"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881243,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8178,
+    "name": "Bayer Leverkusen"
+   },
+   "away": {
+    "teamId": 9788,
+    "name": "Borussia Mönchengladbach"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881247,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8358,
+    "name": "Freiburg"
+   },
+   "away": {
+    "teamId": 8226,
+    "name": "Hoffenheim"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881248,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 178475,
+    "name": "RB Leipzig"
+   },
+   "away": {
+    "teamId": 9905,
+    "name": "Mainz 05"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881250,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8149,
+    "name": "Union Berlin"
+   },
+   "away": {
+    "teamId": 9790,
+    "name": "Hamburger SV"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795545,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T15:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8678,
+    "name": "AFC Bournemouth"
+   },
+   "away": {
+    "teamId": 8667,
+    "name": "Hull City"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795546,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T15:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 10252,
+    "name": "Aston Villa"
+   },
+   "away": {
+    "teamId": 9826,
+    "name": "Crystal Palace"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795550,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T15:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8463,
+    "name": "Leeds United"
    },
    "away": {
     "teamId": 9902,
     "name": "Ipswich Town"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795551,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T15:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 10260,
+    "name": "Manchester United"
+   },
+   "away": {
+    "teamId": 8669,
+    "name": "Coventry City"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5868158,
+   "leagueSlug": "la-liga",
+   "kickoffUtc": "2026-12-05T15:15:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8370,
+    "name": "Rayo Vallecano"
+   },
+   "away": {
+    "teamId": 8581,
+    "name": "Levante"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803010,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-05T16:15:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8639,
+    "name": "Lille"
+   },
+   "away": {
+    "teamId": 8583,
+    "name": "Auxerre"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5749773,
+   "leagueSlug": "serie-a",
+   "kickoffUtc": "2026-12-05T17:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9891,
+    "name": "Frosinone"
+   },
+   "away": {
+    "teamId": 8636,
+    "name": "Inter"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795553,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T17:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 10203,
+    "name": "Nottingham Forest"
+   },
+   "away": {
+    "teamId": 10204,
+    "name": "Brighton & Hove Albion"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5868160,
+   "leagueSlug": "la-liga",
+   "kickoffUtc": "2026-12-05T17:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 10205,
+    "name": "Villarreal"
+   },
+   "away": {
+    "teamId": 8560,
+    "name": "Real Sociedad"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5881245,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-05T17:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9810,
+    "name": "Eintracht Frankfurt"
+   },
+   "away": {
+    "teamId": 8697,
+    "name": "Werder Bremen"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5749778,
+   "leagueSlug": "serie-a",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9875,
+    "name": "Napoli"
+   },
+   "away": {
+    "teamId": 9888,
+    "name": "Lecce"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803009,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8588,
+    "name": "Lens"
+   },
+   "away": {
+    "teamId": 9746,
+    "name": "Le Havre"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803012,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9829,
+    "name": "Monaco"
+   },
+   "away": {
+    "teamId": 8121,
+    "name": "Angers"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803013,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 6379,
+    "name": "Paris FC"
+   },
+   "away": {
+    "teamId": 8682,
+    "name": "Le Mans"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803015,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9848,
+    "name": "Strasbourg"
+   },
+   "away": {
+    "teamId": 8689,
+    "name": "Lorient"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5795547,
+   "leagueSlug": "premier-league",
+   "kickoffUtc": "2026-12-05T20:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9937,
+    "name": "Brentford"
+   },
+   "away": {
+    "teamId": 8456,
+    "name": "Manchester City"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5868154,
+   "leagueSlug": "la-liga",
+   "kickoffUtc": "2026-12-05T20:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8634,
+    "name": "Barcelona"
+   },
+   "away": {
+    "teamId": 9910,
+    "name": "Celta Vigo"
    },
    "homeScore": null,
    "awayScore": null
