@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-11-30T17:03:53Z",
+ "generatedAt": "2026-12-05T12:23:16Z",
  "matches": [
   {
    "id": 5802905,
@@ -2004,8 +2004,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 2.31,
-   "awayXg": 1.96
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803000,
@@ -2024,8 +2024,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 5,
-   "homeXg": 1.02,
-   "awayXg": 1.69
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803003,
@@ -2044,8 +2044,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 3,
-   "homeXg": 0.75,
-   "awayXg": 3.57
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803004,
@@ -2064,8 +2064,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 0.93,
-   "awayXg": 1.17
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803006,
@@ -2084,8 +2084,8 @@
    },
    "homeGoals": 4,
    "awayGoals": 1,
-   "homeXg": 2.83,
-   "awayXg": 0.9
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803007,
@@ -2104,8 +2104,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 2.79,
-   "awayXg": 1.28
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803001,
@@ -2124,8 +2124,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 2,
-   "homeXg": 0.94,
-   "awayXg": 2.59
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803008,
@@ -2144,8 +2144,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 2,
-   "homeXg": 2.38,
-   "awayXg": 1.83
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803005,
@@ -2164,8 +2164,28 @@
    },
    "homeGoals": 1,
    "awayGoals": 3,
-   "homeXg": 0.93,
-   "awayXg": 2.17
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5803016,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9941",
+    "name": "Toulouse",
+    "shortName": "Toulouse"
+   },
+   "away": {
+    "teamId": "9847",
+    "name": "PSG",
+    "shortName": "PSG"
+   },
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "homeXg": 0.6,
+   "awayXg": 1.52
   }
  ]
 }

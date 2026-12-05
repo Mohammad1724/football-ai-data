@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-11-30T17:03:52Z",
+ "generatedAt": "2026-12-05T12:23:15Z",
  "matches": [
   {
    "id": 5749645,
@@ -2424,8 +2424,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 1.25,
-   "awayXg": 0.97
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749763,
@@ -2444,8 +2444,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 0,
-   "homeXg": 1.99,
-   "awayXg": 0.61
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749767,
@@ -2464,8 +2464,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 1.1,
-   "awayXg": 2.43
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749764,
@@ -2484,8 +2484,8 @@
    },
    "homeGoals": 4,
    "awayGoals": 0,
-   "homeXg": 2.35,
-   "awayXg": 0.9
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749768,
@@ -2504,8 +2504,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 0.77,
-   "awayXg": 0.47
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749766,
@@ -2524,8 +2524,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 0.93,
-   "awayXg": 1.51
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749760,
@@ -2544,8 +2544,8 @@
    },
    "homeGoals": 4,
    "awayGoals": 0,
-   "homeXg": 3.4,
-   "awayXg": 0.83
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749762,
@@ -2564,8 +2564,68 @@
    },
    "homeGoals": 3,
    "awayGoals": 0,
-   "homeXg": 1.34,
-   "awayXg": 0.47
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5749765,
+   "date": "2026-11-30",
+   "kickoffUtc": "2026-11-30T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9888",
+    "name": "Lecce",
+    "shortName": "Lecce"
+   },
+   "away": {
+    "teamId": "8524",
+    "name": "Atalanta",
+    "shortName": "Atalanta"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5749761,
+   "date": "2026-11-30",
+   "kickoffUtc": "2026-11-30T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8529",
+    "name": "Cagliari",
+    "shortName": "Cagliari"
+   },
+   "away": {
+    "teamId": "8564",
+    "name": "Milan",
+    "shortName": "Milan"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5749771,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9857",
+    "name": "Bologna",
+    "shortName": "Bologna"
+   },
+   "away": {
+    "teamId": "8686",
+    "name": "Roma",
+    "shortName": "Roma"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": 0.9,
+   "awayXg": 2.65
   }
  ]
 }

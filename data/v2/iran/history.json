@@ -5,7 +5,7 @@
   "fotmobId": 523,
   "name": "Persian Gulf"
  },
- "generatedAt": "2026-11-30T17:03:54Z",
+ "generatedAt": "2026-12-05T12:23:17Z",
  "matches": [
   {
    "id": 1000018829,
@@ -2410,7 +2410,7 @@
   {
    "id": 1000023191,
    "date": "2026-11-30",
-   "kickoffUtc": "2026-11-30T12:45:00.000Z",
+   "kickoffUtc": "2026-11-30T12:45:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "389880",
@@ -2421,6 +2421,126 @@
     "teamId": "101623",
     "name": "Fajr Sepasi",
     "shortName": "Fajr Sepasi"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023147,
+   "date": "2026-12-02",
+   "kickoffUtc": "2026-12-02T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "139914",
+    "name": "Foolad",
+    "shortName": "Foolad"
+   },
+   "away": {
+    "teamId": "176352",
+    "name": "Tractor",
+    "shortName": "Tractor"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023148,
+   "date": "2026-12-03",
+   "kickoffUtc": "2026-12-03T12:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101618",
+    "name": "Zob Ahan",
+    "shortName": "Zob Ahan"
+   },
+   "away": {
+    "teamId": "101614",
+    "name": "Esteghlal",
+    "shortName": "Esteghlal"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023149,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T12:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "392200",
+    "name": "Nassaji",
+    "shortName": "Nassaji"
+   },
+   "away": {
+    "teamId": "1396532",
+    "name": "Chadormalu Ardakan SC",
+    "shortName": "Chadormalu Ardakan SC"
+   },
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023150,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T12:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "961464",
+    "name": "Mes Shahr Babak",
+    "shortName": "Mes Shahr Babak"
+   },
+   "away": {
+    "teamId": "389880",
+    "name": "Gol Gohar",
+    "shortName": "Gol Gohar"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023151,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T12:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101610",
+    "name": "Persepolis",
+    "shortName": "Persepolis"
+   },
+   "away": {
+    "teamId": "101611",
+    "name": "Sepahan",
+    "shortName": "Sepahan"
+   },
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023152,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "664861",
+    "name": "Aluminium",
+    "shortName": "Aluminium"
+   },
+   "away": {
+    "teamId": "101619",
+    "name": "Paykan",
+    "shortName": "Paykan"
    },
    "homeGoals": 1,
    "awayGoals": 1,

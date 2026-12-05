@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-11-30T17:03:52Z",
+ "generatedAt": "2026-12-05T12:23:15Z",
  "matches": [
   {
    "id": 5868011,
@@ -2604,8 +2604,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 3,
-   "homeXg": 1.71,
-   "awayXg": 1.94
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868141,
@@ -2624,8 +2624,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 1,
-   "homeXg": 0.71,
-   "awayXg": 0.99
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868147,
@@ -2644,8 +2644,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 4,
-   "homeXg": 1.92,
-   "awayXg": 3.41
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868144,
@@ -2664,8 +2664,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 3,
-   "homeXg": 0.81,
-   "awayXg": 2.32
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868148,
@@ -2684,8 +2684,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 1.93,
-   "awayXg": 1.26
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868150,
@@ -2704,8 +2704,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 0.58,
-   "awayXg": 0.94
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868143,
@@ -2724,8 +2724,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 5,
-   "homeXg": 1.27,
-   "awayXg": 3.05
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868142,
@@ -2744,8 +2744,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 0.88,
-   "awayXg": 1.07
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868149,
@@ -2764,8 +2764,88 @@
    },
    "homeGoals": 2,
    "awayGoals": 4,
-   "homeXg": 1.27,
-   "awayXg": 1.24
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5868145,
+   "date": "2026-11-30",
+   "kickoffUtc": "2026-11-30T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8558",
+    "name": "Espanyol",
+    "shortName": "Espanyol"
+   },
+   "away": {
+    "teamId": "8305",
+    "name": "Getafe",
+    "shortName": "Getafe"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5868239,
+   "date": "2026-12-02",
+   "kickoffUtc": "2026-12-02T18:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8560",
+    "name": "Real Sociedad",
+    "shortName": "Real Sociedad"
+   },
+   "away": {
+    "teamId": "8633",
+    "name": "Real Madrid",
+    "shortName": "Real Madrid"
+   },
+   "homeGoals": 0,
+   "awayGoals": 4,
+   "homeXg": 0.25,
+   "awayXg": 1.61
+  },
+  {
+   "id": 5868237,
+   "date": "2026-12-02",
+   "kickoffUtc": "2026-12-02T20:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8634",
+    "name": "Barcelona",
+    "shortName": "Barcelona"
+   },
+   "away": {
+    "teamId": "9906",
+    "name": "Atlético Madrid",
+    "shortName": "Atlético Madrid"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 2.56,
+   "awayXg": 0.57
+  },
+  {
+   "id": 5868151,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9866",
+    "name": "Deportivo Alavés",
+    "shortName": "Deportivo Alavés"
+   },
+   "away": {
+    "teamId": "8558",
+    "name": "Espanyol",
+    "shortName": "Espanyol"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 2.61,
+   "awayXg": 1.44
   }
  ]
 }

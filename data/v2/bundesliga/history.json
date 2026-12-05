@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-11-30T17:03:53Z",
+ "generatedAt": "2026-12-05T12:23:16Z",
  "matches": [
   {
    "id": 5881143,
@@ -1824,8 +1824,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 3,
-   "homeXg": 1.47,
-   "awayXg": 2.71
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881234,
@@ -1844,8 +1844,8 @@
    },
    "homeGoals": 5,
    "awayGoals": 0,
-   "homeXg": 2.88,
-   "awayXg": 2.16
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881236,
@@ -1864,8 +1864,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 0.55,
-   "awayXg": 0.47
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881238,
@@ -1884,8 +1884,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 1.63,
-   "awayXg": 0.65
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881239,
@@ -1904,8 +1904,8 @@
    },
    "homeGoals": 8,
    "awayGoals": 1,
-   "homeXg": 4.93,
-   "awayXg": 1.29
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881240,
@@ -1924,8 +1924,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 2.21,
-   "awayXg": 1.09
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881235,
@@ -1944,8 +1944,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 1.99,
-   "awayXg": 1.77
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881237,
@@ -1964,8 +1964,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 4,
-   "homeXg": 1.14,
-   "awayXg": 2.03
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881233,
@@ -1984,8 +1984,28 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 1.02,
-   "awayXg": 2.89
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5881244,
+   "date": "2026-12-04",
+   "kickoffUtc": "2026-12-04T19:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9823",
+    "name": "Bayern München",
+    "shortName": "Bayern München"
+   },
+   "away": {
+    "teamId": "8460",
+    "name": "Paderborn",
+    "shortName": "Paderborn"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": 2.89,
+   "awayXg": 2.37
   }
  ]
 }
