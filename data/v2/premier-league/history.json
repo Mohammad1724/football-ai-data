@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-05T12:23:14Z",
+ "generatedAt": "2026-12-05T14:32:36Z",
  "matches": [
   {
    "id": 5795363,
@@ -2606,6 +2606,26 @@
    "awayGoals": 1,
    "homeXg": 0.49,
    "awayXg": 0.85
+  },
+  {
+   "id": 5795548,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T12:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8455",
+    "name": "Chelsea",
+    "shortName": "Chelsea"
+   },
+   "away": {
+    "teamId": "8650",
+    "name": "Liverpool",
+    "shortName": "Liverpool"
+   },
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "homeXg": 2.73,
+   "awayXg": 0.65
   }
  ]
 }

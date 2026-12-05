@@ -142,7 +142,7 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-02,SP1,Sociedad,Real Madrid,0.0614,0.0806
 2026-12-04,SP1,Alaves,Espanol,0.0184,0.0750
 2026-12-05,SP1,Barcelona,Celta,0.2141,0.0691
-2026-12-05,SP1,Santander,La Coruna,0.0422,0.0332
+2026-12-05,SP1,Santander,La Coruna,0.1273,0.0332
 2026-12-05,SP1,Vallecano,Levante,0.1248,0.1716
 2026-12-05,SP1,Villarreal,Sociedad,0.1703,0.0749
 2026-12-06,SP1,Ath Bilbao,Real Madrid,0.0977,0.0788
@@ -158,7 +158,7 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-12,SP1,Villarreal,Vallecano,0.1703,0.0755
 2026-12-13,SP1,Ath Madrid,Valencia,0.0801,0.0465
 2026-12-13,SP1,La Coruna,Ath Bilbao,0.0332,0.0558
-2026-12-13,SP1,Real Madrid,Osasuna,0.0788,0.1253
+2026-12-13,SP1,Real Madrid,Osasuna,0.0788,0.1812
 2026-12-13,SP1,Sociedad,Getafe,0.0749,0.0249
 2026-12-14,SP1,Espanol,Celta,0.2589,0.0691
 2026-12-19,SP1,Barcelona,Sociedad,0.2141,0.0749
@@ -221,11 +221,11 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-01-31,SP1,Sevilla,Ath Bilbao,0.0524,0.0558
 2027-01-31,SP1,Vallecano,Real Madrid,0.0755,0.0788
 2027-01-31,SP1,Villarreal,Santander,0.1703,0.1273
-2027-02-07,SP1,Alaves,Celta,0.0172,0.0691
+2027-02-07,SP1,Alaves,Celta,0.0824,0.0691
 2027-02-07,SP1,Ath Bilbao,Osasuna,0.0558,0.1253
 2027-02-07,SP1,Betis,Sevilla,0.0070,0.0524
 2027-02-07,SP1,Elche,Levante,0.0550,0.1716
-2027-02-07,SP1,Espanol,Vallecano,0.0700,0.0755
+2027-02-07,SP1,Espanol,Vallecano,0.1754,0.0755
 2027-02-07,SP1,Getafe,Villarreal,0.0249,0.1703
 2027-02-07,SP1,La Coruna,Malaga,0.0332,0.1315
 2027-02-07,SP1,Valencia,Santander,0.0465,0.1273
@@ -235,9 +235,9 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-02-14,SP1,Osasuna,Ath Madrid,0.1253,0.0772
 2027-02-14,SP1,Real Madrid,Ath Bilbao,0.0788,0.0558
 2027-02-14,SP1,Santander,Getafe,0.1273,0.0249
-2027-02-14,SP1,Sevilla,Espanol,0.0524,0.0700
+2027-02-14,SP1,Sevilla,Espanol,0.0524,0.1754
 2027-02-14,SP1,Sociedad,Betis,0.0749,0.0070
-2027-02-14,SP1,Valencia,Alaves,0.0465,0.0172
+2027-02-14,SP1,Valencia,Alaves,0.0465,0.0824
 2027-02-14,SP1,Villarreal,Barcelona,0.1703,0.2141
 2027-02-21,SP1,Alaves,Santander,0.0824,0.1273
 2027-02-21,SP1,Ath Bilbao,Celta,0.0558,0.0691
