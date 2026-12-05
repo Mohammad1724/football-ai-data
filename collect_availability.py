@@ -39,6 +39,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
+from fotmob_http import get_json
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -97,18 +99,6 @@ def fd_name(fotmob_name: str) -> str:
     return FM2FD.get(fotmob_name, fotmob_name)
 
 
-def get_json(session: requests.Session, url: str, tries: int = 4):
-    last = None
-    for i in range(tries):
-        try:
-            r = session.get(url, timeout=30)
-            if r.status_code == 200:
-                return r.json()
-            last = f"HTTP {r.status_code}"
-        except Exception as e:  # noqa: BLE001
-            last = f"{type(e).__name__}: {e}"
-        time.sleep(1.5 * (i + 1))
-    raise RuntimeError(f"GET {url} failed: {last}")
 
 
 def find_match_list(payload):
