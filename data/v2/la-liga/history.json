@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-05T14:32:37Z",
+ "generatedAt": "2026-12-06T14:34:40Z",
  "matches": [
   {
    "id": 5868011,
@@ -2804,8 +2804,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 4,
-   "homeXg": 0.25,
-   "awayXg": 1.61
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868237,
@@ -2824,8 +2824,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 2.56,
-   "awayXg": 0.57
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868151,
@@ -2846,6 +2846,86 @@
    "awayGoals": 2,
    "homeXg": 2.61,
    "awayXg": 1.44
+  },
+  {
+   "id": 5868157,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8696",
+    "name": "Racing Santander",
+    "shortName": "Racing Santander"
+   },
+   "away": {
+    "teamId": "9783",
+    "name": "Deportivo A Coruña",
+    "shortName": "Deportivo A Coruña"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.58,
+   "awayXg": 1.31
+  },
+  {
+   "id": 5868158,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T15:15:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8370",
+    "name": "Rayo Vallecano",
+    "shortName": "Rayo Vallecano"
+   },
+   "away": {
+    "teamId": "8581",
+    "name": "Levante",
+    "shortName": "Levante"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 2.85,
+   "awayXg": 0.92
+  },
+  {
+   "id": 5868160,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10205",
+    "name": "Villarreal",
+    "shortName": "Villarreal"
+   },
+   "away": {
+    "teamId": "8560",
+    "name": "Real Sociedad",
+    "shortName": "Real Sociedad"
+   },
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "homeXg": 2.32,
+   "awayXg": 0.75
+  },
+  {
+   "id": 5868154,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8634",
+    "name": "Barcelona",
+    "shortName": "Barcelona"
+   },
+   "away": {
+    "teamId": "9910",
+    "name": "Celta Vigo",
+    "shortName": "Celta Vigo"
+   },
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "homeXg": 3.68,
+   "awayXg": 1.24
   }
  ]
 }

@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-12-05T14:32:40Z",
+ "generatedAt": "2026-12-06T14:34:44Z",
  "matches": [
   {
    "id": 5802905,
@@ -2186,6 +2186,106 @@
    "awayGoals": 2,
    "homeXg": 0.6,
    "awayXg": 1.52
+  },
+  {
+   "id": 5803010,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T16:15:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8639",
+    "name": "Lille",
+    "shortName": "Lille"
+   },
+   "away": {
+    "teamId": "8583",
+    "name": "Auxerre",
+    "shortName": "Auxerre"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 4.14,
+   "awayXg": 1.31
+  },
+  {
+   "id": 5803009,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8588",
+    "name": "Lens",
+    "shortName": "Lens"
+   },
+   "away": {
+    "teamId": "9746",
+    "name": "Le Havre",
+    "shortName": "Le Havre"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 1.97,
+   "awayXg": 0.51
+  },
+  {
+   "id": 5803012,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9829",
+    "name": "Monaco",
+    "shortName": "Monaco"
+   },
+   "away": {
+    "teamId": "8121",
+    "name": "Angers",
+    "shortName": "Angers"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 0.6,
+   "awayXg": 0.81
+  },
+  {
+   "id": 5803013,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "6379",
+    "name": "Paris FC",
+    "shortName": "Paris FC"
+   },
+   "away": {
+    "teamId": "8682",
+    "name": "Le Mans",
+    "shortName": "Le Mans"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 1.68,
+   "awayXg": 0.06
+  },
+  {
+   "id": 5803015,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9848",
+    "name": "Strasbourg",
+    "shortName": "Strasbourg"
+   },
+   "away": {
+    "teamId": "8689",
+    "name": "Lorient",
+    "shortName": "Lorient"
+   },
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "homeXg": 1.22,
+   "awayXg": 2.02
   }
  ]
 }

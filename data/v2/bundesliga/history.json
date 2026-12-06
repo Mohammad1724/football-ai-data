@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-05T14:32:39Z",
+ "generatedAt": "2026-12-06T14:34:42Z",
  "matches": [
   {
    "id": 5881143,
@@ -2006,6 +2006,126 @@
    "awayGoals": 0,
    "homeXg": 2.89,
    "awayXg": 2.37
+  },
+  {
+   "id": 5881242,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8406",
+    "name": "Augsburg",
+    "shortName": "Augsburg"
+   },
+   "away": {
+    "teamId": "8722",
+    "name": "Köln",
+    "shortName": "Köln"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 1.24,
+   "awayXg": 1.18
+  },
+  {
+   "id": 5881243,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8178",
+    "name": "Leverkusen",
+    "shortName": "Leverkusen"
+   },
+   "away": {
+    "teamId": "9788",
+    "name": "M'gladbach",
+    "shortName": "M'gladbach"
+   },
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "homeXg": 4.58,
+   "awayXg": 1.09
+  },
+  {
+   "id": 5881247,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8358",
+    "name": "Freiburg",
+    "shortName": "Freiburg"
+   },
+   "away": {
+    "teamId": "8226",
+    "name": "Hoffenheim",
+    "shortName": "Hoffenheim"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 1.98,
+   "awayXg": 1.49
+  },
+  {
+   "id": 5881248,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "178475",
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig"
+   },
+   "away": {
+    "teamId": "9905",
+    "name": "Mainz",
+    "shortName": "Mainz"
+   },
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "homeXg": 1.26,
+   "awayXg": 2.27
+  },
+  {
+   "id": 5881250,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8149",
+    "name": "Union Berlin",
+    "shortName": "Union Berlin"
+   },
+   "away": {
+    "teamId": "9790",
+    "name": "Hamburger SV",
+    "shortName": "Hamburger SV"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 2.3,
+   "awayXg": 3.5
+  },
+  {
+   "id": 5881245,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9810",
+    "name": "Frankfurt",
+    "shortName": "Frankfurt"
+   },
+   "away": {
+    "teamId": "8697",
+    "name": "Werder Bremen",
+    "shortName": "Werder Bremen"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 2.34,
+   "awayXg": 1.06
   }
  ]
 }

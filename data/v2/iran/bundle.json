@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-05T14:32:42Z",
+ "generatedAt": "2026-12-06T14:34:46Z",
  "window": {
-  "from": "2026-12-02",
-  "to": "2026-12-12"
+  "from": "2026-12-03",
+  "to": "2026-12-13"
  },
  "features": {
   "xg": false,
@@ -19,25 +19,6 @@
   "formationsPublished": false
  },
  "fixtures": [
-  {
-   "id": 1000023147,
-   "kickoffUtc": "2026-12-02T13:00:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "139914",
-    "name": "Foolad",
-    "shortName": "Foolad"
-   },
-   "away": {
-    "teamId": "176352",
-    "name": "Tractor",
-    "shortName": "Tractor"
-   },
-   "homeScore": 0,
-   "awayScore": 0,
-   "minute": null
-  },
   {
    "id": 1000023148,
    "kickoffUtc": "2026-12-03T12:45:00Z",
@@ -135,8 +116,8 @@
   },
   {
    "id": 1000023153,
-   "kickoffUtc": "2026-12-05T12:45:00.000Z",
-   "status": "live",
+   "kickoffUtc": "2026-12-05T12:45:00Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101612",
@@ -149,13 +130,13 @@
     "shortName": "Shams Azar"
    },
    "homeScore": 1,
-   "awayScore": 1,
-   "minute": "89‎’‎"
+   "awayScore": 2,
+   "minute": null
   },
   {
    "id": 1000023154,
-   "kickoffUtc": "2026-12-05T13:00:00.000Z",
-   "status": "live",
+   "kickoffUtc": "2026-12-05T13:00:00Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101624",
@@ -169,12 +150,12 @@
    },
    "homeScore": 0,
    "awayScore": 0,
-   "minute": "70‎’‎"
+   "minute": null
   },
   {
    "id": 1000023155,
-   "kickoffUtc": "2026-12-06T13:00:00Z",
-   "status": "upcoming",
+   "kickoffUtc": "2026-12-06T13:00:00.000Z",
+   "status": "live",
    "round": null,
    "home": {
     "teamId": "101623",
@@ -186,9 +167,9 @@
     "name": "Esteghlal Kh",
     "shortName": "Esteghlal Kh"
    },
-   "homeScore": null,
-   "awayScore": null,
-   "minute": null
+   "homeScore": 2,
+   "awayScore": 0,
+   "minute": "71‎’‎"
   },
   {
    "id": 1000022007,
@@ -297,6 +278,19 @@
   },
   {
    "position": 6,
+   "teamId": 101623,
+   "name": "Fajr Sepasi",
+   "played": 14,
+   "won": 5,
+   "drawn": 7,
+   "lost": 2,
+   "goalsFor": 16,
+   "goalsAgainst": 15,
+   "goalDifference": 1,
+   "points": 22
+  },
+  {
+   "position": 7,
    "teamId": 664861,
    "name": "Aluminium Arak",
    "played": 15,
@@ -309,7 +303,7 @@
    "points": 20
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": 389880,
    "name": "Gol Gohar",
    "played": 14,
@@ -319,19 +313,6 @@
    "goalsFor": 14,
    "goalsAgainst": 12,
    "goalDifference": 2,
-   "points": 19
-  },
-  {
-   "position": 8,
-   "teamId": 101623,
-   "name": "Fajr Sepasi",
-   "played": 13,
-   "won": 4,
-   "drawn": 7,
-   "lost": 2,
-   "goalsFor": 14,
-   "goalsAgainst": 15,
-   "goalDifference": -1,
    "points": 19
   },
   {
@@ -403,13 +384,13 @@
    "position": 14,
    "teamId": 394619,
    "name": "Esteghlal Khuzestan",
-   "played": 14,
+   "played": 15,
    "won": 3,
    "drawn": 5,
-   "lost": 6,
+   "lost": 7,
    "goalsFor": 11,
-   "goalsAgainst": 18,
-   "goalDifference": -7,
+   "goalsAgainst": 20,
+   "goalDifference": -9,
    "points": 14
   },
   {
@@ -431,25 +412,25 @@
    "name": "Malavan",
    "played": 15,
    "won": 3,
-   "drawn": 4,
-   "lost": 8,
+   "drawn": 3,
+   "lost": 9,
    "goalsFor": 14,
-   "goalsAgainst": 22,
-   "goalDifference": -8,
-   "points": 11
+   "goalsAgainst": 23,
+   "goalDifference": -9,
+   "points": 10
   },
   {
    "position": 17,
    "teamId": 1303998,
    "name": "Shams Azar Qazvin",
    "played": 14,
-   "won": 1,
-   "drawn": 5,
+   "won": 2,
+   "drawn": 4,
    "lost": 8,
-   "goalsFor": 8,
+   "goalsFor": 9,
    "goalsAgainst": 18,
-   "goalDifference": -10,
-   "points": 8
+   "goalDifference": -9,
+   "points": 10
   },
   {
    "position": 18,
@@ -654,6 +635,15 @@
    "unavailable": null,
    "events": [
     {
+     "minute": 61,
+     "type": "goal",
+     "team": "home",
+     "player": "Amirreza Afsordeh",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    },
+    {
      "minute": 76,
      "type": "goal",
      "team": "away",
@@ -663,10 +653,37 @@
      "awayScore": 1
     },
     {
-     "minute": 61,
+     "minute": "90+6",
+     "type": "goal",
+     "team": "away",
+     "player": "Mehdi Mamizadeh",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 2
+    }
+   ]
+  },
+  "1000023155": {
+   "matchId": 1000023155,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": null,
+   "unavailable": null,
+   "events": [
+    {
+     "minute": 51,
      "type": "goal",
      "team": "home",
-     "player": "Amirreza Afsordeh",
+     "player": "Mohammad Amin Rezaei",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 1
+    },
+    {
+     "minute": 20,
+     "type": "goal",
+     "team": "home",
+     "player": "Hossein Shahabi",
      "assist": null,
      "homeScore": 1,
      "awayScore": 0

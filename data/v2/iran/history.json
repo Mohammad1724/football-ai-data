@@ -5,7 +5,7 @@
   "fotmobId": 523,
   "name": "Persian Gulf"
  },
- "generatedAt": "2026-12-05T14:32:42Z",
+ "generatedAt": "2026-12-06T14:34:46Z",
  "matches": [
   {
    "id": 1000018829,
@@ -2544,6 +2544,46 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023153,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T12:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101612",
+    "name": "Malavan",
+    "shortName": "Malavan"
+   },
+   "away": {
+    "teamId": "1303998",
+    "name": "Shams Azar",
+    "shortName": "Shams Azar"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023154,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101624",
+    "name": "Sanat-Naft",
+    "shortName": "Sanat-Naft"
+   },
+   "away": {
+    "teamId": "664862",
+    "name": "Kheybar",
+    "shortName": "Kheybar"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
    "homeXg": null,
    "awayXg": null
   }

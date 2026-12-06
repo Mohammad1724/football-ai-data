@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-05T14:32:38Z",
+ "generatedAt": "2026-12-06T14:34:41Z",
  "matches": [
   {
    "id": 5749645,
@@ -2626,6 +2626,86 @@
    "awayGoals": 0,
    "homeXg": 0.9,
    "awayXg": 2.65
+  },
+  {
+   "id": 5749777,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "6504",
+    "name": "Monza",
+    "shortName": "Monza"
+   },
+   "away": {
+    "teamId": "10171",
+    "name": "Como",
+    "shortName": "Como"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 1.52,
+   "awayXg": 0.92
+  },
+  {
+   "id": 5749773,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T17:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9891",
+    "name": "Frosinone",
+    "shortName": "Frosinone"
+   },
+   "away": {
+    "teamId": "8636",
+    "name": "Inter",
+    "shortName": "Inter"
+   },
+   "homeGoals": 4,
+   "awayGoals": 4,
+   "homeXg": 2.41,
+   "awayXg": 2.51
+  },
+  {
+   "id": 5749778,
+   "date": "2026-12-05",
+   "kickoffUtc": "2026-12-05T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9875",
+    "name": "Napoli",
+    "shortName": "Napoli"
+   },
+   "away": {
+    "teamId": "9888",
+    "name": "Lecce",
+    "shortName": "Lecce"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 3.05,
+   "awayXg": 1.34
+  },
+  {
+   "id": 5749774,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T11:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10233",
+    "name": "Genoa",
+    "shortName": "Genoa"
+   },
+   "away": {
+    "teamId": "9804",
+    "name": "Torino",
+    "shortName": "Torino"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 0.84,
+   "awayXg": 1.34
   }
  ]
 }
