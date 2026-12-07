@@ -5,7 +5,7 @@
   "fotmobId": 523,
   "name": "Persian Gulf"
  },
- "generatedAt": "2026-12-06T14:34:46Z",
+ "generatedAt": "2026-12-07T17:11:16Z",
  "matches": [
   {
    "id": 1000018829,
@@ -2584,6 +2584,26 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000023155,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T13:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101623",
+    "name": "Fajr Sepasi",
+    "shortName": "Fajr Sepasi"
+   },
+   "away": {
+    "teamId": "394619",
+    "name": "Esteghlal Kh",
+    "shortName": "Esteghlal Kh"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
    "homeXg": null,
    "awayXg": null
   }

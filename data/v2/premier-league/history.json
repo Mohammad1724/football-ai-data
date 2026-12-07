@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-06T14:34:39Z",
+ "generatedAt": "2026-12-07T17:11:10Z",
  "matches": [
   {
    "id": 5795363,
@@ -2604,8 +2604,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 0.49,
-   "awayXg": 0.85
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795548,
@@ -2746,6 +2746,66 @@
    "awayGoals": 1,
    "homeXg": 2.22,
    "awayXg": 2.37
+  },
+  {
+   "id": 5795549,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8668",
+    "name": "Everton",
+    "shortName": "Everton"
+   },
+   "away": {
+    "teamId": "9879",
+    "name": "Fulham",
+    "shortName": "Fulham"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 2.57,
+   "awayXg": 1.63
+  },
+  {
+   "id": 5795552,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T14:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10261",
+    "name": "Newcastle",
+    "shortName": "Newcastle"
+   },
+   "away": {
+    "teamId": "8472",
+    "name": "Sunderland",
+    "shortName": "Sunderland"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 1.28,
+   "awayXg": 1.02
+  },
+  {
+   "id": 5795554,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T16:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8586",
+    "name": "Tottenham",
+    "shortName": "Tottenham"
+   },
+   "away": {
+    "teamId": "9825",
+    "name": "Arsenal",
+    "shortName": "Arsenal"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 1.51,
+   "awayXg": 0.92
   }
  ]
 }

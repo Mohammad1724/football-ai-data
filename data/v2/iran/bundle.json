@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-06T14:34:46Z",
+ "generatedAt": "2026-12-07T17:11:16Z",
  "window": {
-  "from": "2026-12-03",
-  "to": "2026-12-13"
+  "from": "2026-12-04",
+  "to": "2026-12-14"
  },
  "features": {
   "xg": false,
@@ -19,25 +19,6 @@
   "formationsPublished": false
  },
  "fixtures": [
-  {
-   "id": 1000023148,
-   "kickoffUtc": "2026-12-03T12:45:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "101618",
-    "name": "Zob Ahan",
-    "shortName": "Zob Ahan"
-   },
-   "away": {
-    "teamId": "101614",
-    "name": "Esteghlal",
-    "shortName": "Esteghlal"
-   },
-   "homeScore": 1,
-   "awayScore": 2,
-   "minute": null
-  },
   {
    "id": 1000023149,
    "kickoffUtc": "2026-12-04T12:30:00Z",
@@ -154,8 +135,8 @@
   },
   {
    "id": 1000023155,
-   "kickoffUtc": "2026-12-06T13:00:00.000Z",
-   "status": "live",
+   "kickoffUtc": "2026-12-06T13:00:00Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101623",
@@ -168,8 +149,8 @@
     "shortName": "Esteghlal Kh"
    },
    "homeScore": 2,
-   "awayScore": 0,
-   "minute": "71‎’‎"
+   "awayScore": 2,
+   "minute": null
   },
   {
    "id": 1000022007,
@@ -204,6 +185,25 @@
     "teamId": "176352",
     "name": "Tractor",
     "shortName": "Tractor"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000022010,
+   "kickoffUtc": "2026-12-14T13:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "101624",
+    "name": "Sanat-Naft",
+    "shortName": "Sanat-Naft"
+   },
+   "away": {
+    "teamId": "389880",
+    "name": "Gol Gohar",
+    "shortName": "Gol Gohar"
    },
    "homeScore": null,
    "awayScore": null,
@@ -278,19 +278,6 @@
   },
   {
    "position": 6,
-   "teamId": 101623,
-   "name": "Fajr Sepasi",
-   "played": 14,
-   "won": 5,
-   "drawn": 7,
-   "lost": 2,
-   "goalsFor": 16,
-   "goalsAgainst": 15,
-   "goalDifference": 1,
-   "points": 22
-  },
-  {
-   "position": 7,
    "teamId": 664861,
    "name": "Aluminium Arak",
    "played": 15,
@@ -300,6 +287,19 @@
    "goalsFor": 14,
    "goalsAgainst": 11,
    "goalDifference": 3,
+   "points": 20
+  },
+  {
+   "position": 7,
+   "teamId": 101623,
+   "name": "Fajr Sepasi",
+   "played": 14,
+   "won": 4,
+   "drawn": 8,
+   "lost": 2,
+   "goalsFor": 16,
+   "goalsAgainst": 17,
+   "goalDifference": -1,
    "points": 20
   },
   {
@@ -386,12 +386,12 @@
    "name": "Esteghlal Khuzestan",
    "played": 15,
    "won": 3,
-   "drawn": 5,
-   "lost": 7,
-   "goalsFor": 11,
+   "drawn": 6,
+   "lost": 6,
+   "goalsFor": 13,
    "goalsAgainst": 20,
-   "goalDifference": -9,
-   "points": 14
+   "goalDifference": -7,
+   "points": 15
   },
   {
    "position": 15,
@@ -447,42 +447,6 @@
   }
  ],
  "details": {
-  "1000023148": {
-   "matchId": 1000023148,
-   "homeXg": null,
-   "awayXg": null,
-   "lineups": null,
-   "unavailable": null,
-   "events": [
-    {
-     "minute": 38,
-     "type": "goal",
-     "team": "away",
-     "player": "Saeid Saharkhizan",
-     "assist": null,
-     "homeScore": 0,
-     "awayScore": 1
-    },
-    {
-     "minute": 64,
-     "type": "goal",
-     "team": "away",
-     "player": "Mohammadhossein Eslami",
-     "assist": null,
-     "homeScore": 0,
-     "awayScore": 2
-    },
-    {
-     "minute": 69,
-     "type": "goal",
-     "team": "home",
-     "player": "Omid Latifi",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 2
-    }
-   ]
-  },
   "1000023149": {
    "matchId": 1000023149,
    "homeXg": null,
@@ -671,6 +635,15 @@
    "unavailable": null,
    "events": [
     {
+     "minute": 20,
+     "type": "goal",
+     "team": "home",
+     "player": "Hossein Shahabi",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    },
+    {
      "minute": 51,
      "type": "goal",
      "team": "home",
@@ -680,13 +653,22 @@
      "awayScore": 1
     },
     {
-     "minute": 20,
+     "minute": 90,
      "type": "goal",
-     "team": "home",
-     "player": "Hossein Shahabi",
+     "team": "away",
+     "player": "Abolfazl Soleimani",
      "assist": null,
-     "homeScore": 1,
-     "awayScore": 0
+     "homeScore": 2,
+     "awayScore": 1
+    },
+    {
+     "minute": "90+3",
+     "type": "goal",
+     "team": "away",
+     "player": "Seyed Majid Nasiri",
+     "assist": null,
+     "homeScore": 3,
+     "awayScore": 1
     }
    ]
   }

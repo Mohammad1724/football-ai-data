@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-06T14:34:42Z",
+ "generatedAt": "2026-12-07T17:11:13Z",
  "matches": [
   {
    "id": 5881143,
@@ -2024,7 +2024,7 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 1.24,
+   "homeXg": 1.26,
    "awayXg": 1.18
   },
   {
@@ -2126,6 +2126,46 @@
    "awayGoals": 1,
    "homeXg": 2.34,
    "awayXg": 1.06
+  },
+  {
+   "id": 5881249,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T14:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10189",
+    "name": "Schalke 04",
+    "shortName": "Schalke 04"
+   },
+   "away": {
+    "teamId": "9789",
+    "name": "Dortmund",
+    "shortName": "Dortmund"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 1.42,
+   "awayXg": 2.18
+  },
+  {
+   "id": 5881246,
+   "date": "2026-12-06",
+   "kickoffUtc": "2026-12-06T16:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8232",
+    "name": "Elversberg",
+    "shortName": "Elversberg"
+   },
+   "away": {
+    "teamId": "10269",
+    "name": "VfB Stuttgart",
+    "shortName": "VfB Stuttgart"
+   },
+   "homeGoals": 5,
+   "awayGoals": 2,
+   "homeXg": 4.58,
+   "awayXg": 3.28
   }
  ]
 }
