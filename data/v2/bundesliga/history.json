@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-07T17:11:13Z",
+ "generatedAt": "2026-12-08T16:54:19Z",
  "matches": [
   {
    "id": 5881143,
@@ -2004,8 +2004,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 2.89,
-   "awayXg": 2.37
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881242,

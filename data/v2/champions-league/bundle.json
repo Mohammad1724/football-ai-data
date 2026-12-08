@@ -7,10 +7,10 @@
   "country": "EUR",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-07T17:11:15Z",
+ "generatedAt": "2026-12-08T16:54:20Z",
  "window": {
-  "from": "2026-12-04",
-  "to": "2026-12-14"
+  "from": "2026-12-05",
+  "to": "2026-12-15"
  },
  "features": {
   "xg": true,
@@ -21,7 +21,7 @@
  "fixtures": [
   {
    "id": 6106419,
-   "kickoffUtc": "2026-12-08T17:45:00Z",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -40,7 +40,7 @@
   },
   {
    "id": 6106329,
-   "kickoffUtc": "2026-12-08T17:45:00Z",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -59,7 +59,7 @@
   },
   {
    "id": 6106403,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -78,7 +78,7 @@
   },
   {
    "id": 6106282,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -97,7 +97,7 @@
   },
   {
    "id": 6106262,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -116,7 +116,7 @@
   },
   {
    "id": 6106241,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -135,7 +135,7 @@
   },
   {
    "id": 6106292,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -154,7 +154,7 @@
   },
   {
    "id": 6106275,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -173,7 +173,7 @@
   },
   {
    "id": 6106319,
-   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -844,15 +844,15 @@
      "coach": "Morten Jensen",
      "starters": [
       {
-       "playerId": 1159555,
-       "name": "Lubomír Belko",
-       "shirtNumber": "30",
+       "playerId": 119598,
+       "name": "Arild Østbø",
+       "shirtNumber": "1",
        "positionId": 0
       },
       {
-       "playerId": 1019527,
-       "name": "Herman Haugen",
-       "shirtNumber": "2",
+       "playerId": 1163230,
+       "name": "Henrik Heggheim",
+       "shirtNumber": "5",
        "positionId": 1
       },
       {
@@ -868,15 +868,15 @@
        "positionId": 1
       },
       {
-       "playerId": 1163230,
-       "name": "Henrik Heggheim",
-       "shirtNumber": "5",
+       "playerId": 313128,
+       "name": "Kristoffer Haugen",
+       "shirtNumber": "28",
        "positionId": 1
       },
       {
-       "playerId": 964535,
-       "name": "Kristoffer Askildsen",
-       "shirtNumber": "7",
+       "playerId": 440313,
+       "name": "Henrik Rørvik Bjørdal",
+       "shirtNumber": "16",
        "positionId": 2
       },
       {
@@ -886,21 +886,21 @@
        "positionId": 2
       },
       {
-       "playerId": 1267374,
-       "name": "Simen Kvia-Egeskog",
-       "shirtNumber": "26",
+       "playerId": 964535,
+       "name": "Kristoffer Askildsen",
+       "shirtNumber": "7",
        "positionId": 2
-      },
-      {
-       "playerId": 955759,
-       "name": "Peter Christiansen",
-       "shirtNumber": "20",
-       "positionId": 3
       },
       {
        "playerId": 741561,
        "name": "Erik Botheim",
        "shirtNumber": "22",
+       "positionId": 3
+      },
+      {
+       "playerId": 955759,
+       "name": "Peter Christiansen",
+       "shirtNumber": "20",
        "positionId": 3
       },
       {
@@ -910,7 +910,80 @@
        "positionId": 3
       }
      ],
-     "substitutes": null
+     "substitutes": [
+      {
+       "playerId": 1159555,
+       "name": "Lubomír Belko",
+       "shirtNumber": "30",
+       "positionId": 0
+      },
+      {
+       "playerId": 1697028,
+       "name": "Essien Bassey",
+       "shirtNumber": "17",
+       "positionId": 1
+      },
+      {
+       "playerId": 1019527,
+       "name": "Herman Haugen",
+       "shirtNumber": "2",
+       "positionId": 1
+      },
+      {
+       "playerId": 1585827,
+       "name": "Vetle Auklend",
+       "shirtNumber": "24",
+       "positionId": 1
+      },
+      {
+       "playerId": 444253,
+       "name": "Viljar Vevatne",
+       "shirtNumber": "3",
+       "positionId": 1
+      },
+      {
+       "playerId": 1751162,
+       "name": "Amin Ćosić",
+       "shirtNumber": "19",
+       "positionId": 2
+      },
+      {
+       "playerId": 1376699,
+       "name": "Jakob Segadal Hansen",
+       "shirtNumber": "33",
+       "positionId": 2
+      },
+      {
+       "playerId": 848345,
+       "name": "Joe Bell",
+       "shirtNumber": "8",
+       "positionId": 2
+      },
+      {
+       "playerId": 1267374,
+       "name": "Simen Kvia-Egeskog",
+       "shirtNumber": "26",
+       "positionId": 2
+      },
+      {
+       "playerId": 1636186,
+       "name": "Niklas Fuglestad",
+       "shirtNumber": "23",
+       "positionId": 3
+      },
+      {
+       "playerId": 1069826,
+       "name": "Romano Postema",
+       "shirtNumber": "11",
+       "positionId": 3
+      },
+      {
+       "playerId": 255626,
+       "name": "Veton Berisha",
+       "shirtNumber": "14",
+       "positionId": 3
+      }
+     ]
     },
     "away": {
      "formation": "4-3-3",
@@ -948,9 +1021,9 @@
        "positionId": 1
       },
       {
-       "playerId": 947898,
-       "name": "Sem Steijn",
-       "shirtNumber": "14",
+       "playerId": 1228273,
+       "name": "Oussama Targhalline",
+       "shirtNumber": "28",
        "positionId": 2
       },
       {
@@ -960,9 +1033,77 @@
        "positionId": 2
       },
       {
-       "playerId": 1228273,
-       "name": "Oussama Targhalline",
-       "shirtNumber": "28",
+       "playerId": 1256180,
+       "name": "Luciano Valente",
+       "shirtNumber": "10",
+       "positionId": 2
+      },
+      {
+       "playerId": 1876640,
+       "name": "Jerayno Schaken",
+       "shirtNumber": "57",
+       "positionId": 3
+      },
+      {
+       "playerId": 1382019,
+       "name": "Nacho Ferri",
+       "shirtNumber": "19",
+       "positionId": 3
+      },
+      {
+       "playerId": 748382,
+       "name": "Reiss Nelson",
+       "shirtNumber": "17",
+       "positionId": 3
+      }
+     ],
+     "substitutes": [
+      {
+       "playerId": 445926,
+       "name": "Liam Bossin",
+       "shirtNumber": "39",
+       "positionId": 0
+      },
+      {
+       "playerId": 1336731,
+       "name": "Tjark Ernst",
+       "shirtNumber": "1",
+       "positionId": 0
+      },
+      {
+       "playerId": 883503,
+       "name": "Gijs Smal",
+       "shirtNumber": "5",
+       "positionId": 1
+      },
+      {
+       "playerId": 630494,
+       "name": "Mats Deijl",
+       "shirtNumber": "20",
+       "positionId": 1
+      },
+      {
+       "playerId": 1023887,
+       "name": "Tsuyoshi Watanabe",
+       "shirtNumber": "4",
+       "positionId": 1
+      },
+      {
+       "playerId": 1523822,
+       "name": "Gjivai Zechiël",
+       "shirtNumber": "8",
+       "positionId": 2
+      },
+      {
+       "playerId": 891855,
+       "name": "Jakub Moder",
+       "shirtNumber": "7",
+       "positionId": 2
+      },
+      {
+       "playerId": 947898,
+       "name": "Sem Steijn",
+       "shirtNumber": "14",
        "positionId": 2
       },
       {
@@ -972,19 +1113,24 @@
        "positionId": 3
       },
       {
+       "playerId": 1080520,
+       "name": "Gonçalo Borges",
+       "shirtNumber": "11",
+       "positionId": 3
+      },
+      {
        "playerId": 1553365,
        "name": "Shaqueel van Persie",
        "shirtNumber": "49",
        "positionId": 3
       },
       {
-       "playerId": 1256180,
-       "name": "Luciano Valente",
-       "shirtNumber": "10",
-       "positionId": 2
+       "playerId": 1692856,
+       "name": "Tobias van den Elshout",
+       "shirtNumber": "22",
+       "positionId": 3
       }
-     ],
-     "substitutes": null
+     ]
     }
    },
    "unavailable": {
@@ -1007,8 +1153,8 @@
     ],
     "away": [
      {
-      "playerId": 1946394,
-      "name": "Jivayno Zinhagel",
+      "playerId": 1576876,
+      "name": "Anis Hadj Moussa",
       "reason": null
      },
      {
@@ -1057,9 +1203,9 @@
        "positionId": 0
       },
       {
-       "playerId": 1407468,
-       "name": "Santiago Mouriño",
-       "shirtNumber": "15",
+       "playerId": 1338696,
+       "name": "Alex Freeman",
+       "shirtNumber": "3",
        "positionId": 1
       },
       {
@@ -1081,15 +1227,15 @@
        "positionId": 1
       },
       {
-       "playerId": 1026135,
-       "name": "Tajon Buchanan",
-       "shirtNumber": "17",
+       "playerId": 575735,
+       "name": "Nicolas Pépé",
+       "shirtNumber": "19",
        "positionId": 2
       },
       {
-       "playerId": 1841906,
-       "name": "Carlos Maciá",
-       "shirtNumber": "16",
+       "playerId": 671865,
+       "name": "Santi Comesaña",
+       "shirtNumber": "14",
        "positionId": 2
       },
       {
@@ -1099,9 +1245,71 @@
        "positionId": 2
       },
       {
+       "playerId": 1026135,
+       "name": "Tajon Buchanan",
+       "shirtNumber": "17",
+       "positionId": 2
+      },
+      {
+       "playerId": 246438,
+       "name": "Gerard Moreno",
+       "shirtNumber": "7",
+       "positionId": 3
+      },
+      {
+       "playerId": 479020,
+       "name": "Ayoze Pérez",
+       "shirtNumber": "22",
+       "positionId": 3
+      }
+     ],
+     "substitutes": [
+      {
+       "playerId": 151001,
+       "name": "Péter Gulácsi",
+       "shirtNumber": "25",
+       "positionId": 0
+      },
+      {
+       "playerId": 1395964,
+       "name": "Carlos Romero",
+       "shirtNumber": "20",
+       "positionId": 1
+      },
+      {
+       "playerId": 833219,
+       "name": "Juan Foyth",
+       "shirtNumber": "8",
+       "positionId": 1
+      },
+      {
+       "playerId": 1407468,
+       "name": "Santiago Mouriño",
+       "shirtNumber": "15",
+       "positionId": 1
+      },
+      {
        "playerId": 1184694,
        "name": "Alberto Moleiro",
        "shirtNumber": "10",
+       "positionId": 2
+      },
+      {
+       "playerId": 1841906,
+       "name": "Carlos Maciá",
+       "shirtNumber": "16",
+       "positionId": 2
+      },
+      {
+       "playerId": 2141015,
+       "name": "Cheikh Tidiane Thiam",
+       "shirtNumber": "30",
+       "positionId": 2
+      },
+      {
+       "playerId": 1897470,
+       "name": "Nizar El Jmili",
+       "shirtNumber": "27",
        "positionId": 2
       },
       {
@@ -1111,16 +1319,27 @@
        "positionId": 3
       },
       {
+       "playerId": 1311915,
+       "name": "Ilias Akhomach",
+       "shirtNumber": "11",
+       "positionId": 3
+      },
+      {
+       "playerId": 1834473,
+       "name": "Joselillo Gaitán",
+       "shirtNumber": "28",
+       "positionId": 3
+      },
+      {
        "playerId": 1338740,
        "name": "Tani Oluwaseyi",
        "shirtNumber": "21",
        "positionId": 3
       }
-     ],
-     "substitutes": null
+     ]
     },
     "away": {
-     "formation": "4-3-3",
+     "formation": "4-2-3-1",
      "formationSource": "fotmob",
      "coach": "Valdas Dambrauskas",
      "starters": [
@@ -1167,15 +1386,89 @@
        "positionId": 2
       },
       {
+       "playerId": 1239800,
+       "name": "Xander Severina",
+       "shirtNumber": "34",
+       "positionId": 3
+      },
+      {
+       "playerId": 458807,
+       "name": "Veljko Simić",
+       "shirtNumber": "21",
+       "positionId": 3
+      },
+      {
+       "playerId": 1624072,
+       "name": "Christian Nwachukwu",
+       "shirtNumber": "8",
+       "positionId": 3
+      },
+      {
+       "playerId": 617465,
+       "name": "Joy-Lance Mickels",
+       "shirtNumber": "20",
+       "positionId": 3
+      }
+     ],
+     "substitutes": [
+      {
+       "playerId": 1297104,
+       "name": "Amin Ramazanov",
+       "shirtNumber": "1",
+       "positionId": 0
+      },
+      {
+       "playerId": 1667434,
+       "name": "Rəvan Mirzəmmədov",
+       "shirtNumber": "94",
+       "positionId": 0
+      },
+      {
+       "playerId": 1441450,
+       "name": "Rəhman Daşdəmirov",
+       "shirtNumber": "5",
+       "positionId": 1
+      },
+      {
+       "playerId": 1351085,
+       "name": "Abdulakh Khaybulaev",
+       "shirtNumber": "6",
+       "positionId": 2
+      },
+      {
+       "playerId": 688887,
+       "name": "Aleksey İsayev",
+       "shirtNumber": "10",
+       "positionId": 2
+      },
+      {
        "playerId": 1271367,
        "name": "Du Queiroz",
        "shirtNumber": "37",
        "positionId": 2
       },
       {
-       "playerId": 1239800,
-       "name": "Xander Severina",
-       "shirtNumber": "34",
+       "playerId": 1384982,
+       "name": "Rauf Rüstamli",
+       "shirtNumber": "16",
+       "positionId": 2
+      },
+      {
+       "playerId": 1106946,
+       "name": "Rodrigo Fernandes",
+       "shirtNumber": "88",
+       "positionId": 2
+      },
+      {
+       "playerId": 763300,
+       "name": "Tellur Mütallimov",
+       "shirtNumber": "17",
+       "positionId": 2
+      },
+      {
+       "playerId": 876149,
+       "name": "Kaheem Parris",
+       "shirtNumber": "11",
        "positionId": 3
       },
       {
@@ -1185,22 +1478,16 @@
        "positionId": 3
       },
       {
-       "playerId": 1624072,
-       "name": "Christian Nwachukwu",
-       "shirtNumber": "8",
+       "playerId": 1197093,
+       "name": "Orphé Mbina",
+       "shirtNumber": "99",
        "positionId": 3
       }
-     ],
-     "substitutes": null
+     ]
     }
    },
    "unavailable": {
     "home": [
-     {
-      "playerId": 833219,
-      "name": "Juan Foyth",
-      "reason": null
-     },
      {
       "playerId": 1343750,
       "name": "Renato Veiga",
@@ -1214,11 +1501,6 @@
      {
       "playerId": 1216798,
       "name": "Nathan Saliba",
-      "reason": null
-     },
-     {
-      "playerId": 1311915,
-      "name": "Ilias Akhomach",
       "reason": null
      }
     ],
@@ -1773,18 +2055,8 @@
       "reason": null
      },
      {
-      "playerId": 361757,
-      "name": "João Cancelo",
-      "reason": null
-     },
-     {
       "playerId": 449232,
       "name": "Andreas Christensen",
-      "reason": null
-     },
-     {
-      "playerId": 1573126,
-      "name": "Marc Bernal",
       "reason": null
      },
      {
@@ -1819,6 +2091,11 @@
      }
     ],
     "away": [
+     {
+      "playerId": 1104053,
+      "name": "Rayan Cherki",
+      "reason": null
+     },
      {
       "playerId": 239219,
       "name": "Mateo Kovačić",
@@ -1995,11 +2272,6 @@
       "reason": null
      },
      {
-      "playerId": 751202,
-      "name": "Alphonso Davies",
-      "reason": null
-     },
-     {
       "playerId": 27299,
       "name": "Manuel Neuer",
       "reason": null
@@ -2031,11 +2303,6 @@
      }
     ],
     "away": [
-     {
-      "playerId": 1781770,
-      "name": "Toumani Diakité",
-      "reason": null
-     },
      {
       "playerId": 791682,
       "name": "Lukás Provod",
@@ -2259,11 +2526,6 @@
      {
       "playerId": 1073977,
       "name": "Benjamin Šeško",
-      "reason": null
-     },
-     {
-      "playerId": 696365,
-      "name": "Marcus Rashford",
       "reason": null
      }
     ],
@@ -2700,9 +2962,9 @@
        "positionId": 1
       },
       {
-       "playerId": 1338016,
-       "name": "Valentín Gómez",
-       "shirtNumber": "16",
+       "playerId": 1188375,
+       "name": "Natan",
+       "shirtNumber": "4",
        "positionId": 1
       },
       {
@@ -2712,9 +2974,9 @@
        "positionId": 1
       },
       {
-       "playerId": 1315711,
-       "name": "Nelson Deossa",
-       "shirtNumber": "18",
+       "playerId": 531629,
+       "name": "Dani Ceballos",
+       "shirtNumber": "25",
        "positionId": 2
       },
       {
@@ -2742,9 +3004,9 @@
        "positionId": 3
       },
       {
-       "playerId": 852071,
-       "name": "Juan Hernández",
-       "shirtNumber": "9",
+       "playerId": 942365,
+       "name": "Troy Parrott",
+       "shirtNumber": "19",
        "positionId": 3
       }
      ],
@@ -2756,9 +3018,9 @@
      "coach": "Cesc Fàbregas",
      "starters": [
       {
-       "playerId": 789571,
-       "name": "Robert Sánchez",
-       "shirtNumber": "97",
+       "playerId": 560939,
+       "name": "Jean Butez",
+       "shirtNumber": "1",
        "positionId": 0
       },
       {
@@ -2774,9 +3036,9 @@
        "positionId": 1
       },
       {
-       "playerId": 793907,
-       "name": "Trevoh Chalobah",
-       "shirtNumber": "99",
+       "playerId": 355356,
+       "name": "Marc-Oliver Kempf",
+       "shirtNumber": "2",
        "positionId": 1
       },
       {
@@ -2828,6 +3090,11 @@
    "unavailable": {
     "home": [
      {
+      "playerId": 427438,
+      "name": "Héctor Bellerín",
+      "reason": null
+     },
+     {
       "playerId": 604126,
       "name": "Giovani Lo Celso",
       "reason": null
@@ -2840,13 +3107,13 @@
       "reason": null
      },
      {
-      "playerId": 638090,
-      "name": "Luis Milla",
+      "playerId": 1624039,
+      "name": "Jesús Rodríguez",
       "reason": null
      },
      {
-      "playerId": 1624039,
-      "name": "Jesús Rodríguez",
+      "playerId": 638090,
+      "name": "Luis Milla",
       "reason": null
      },
      {
@@ -2899,9 +3166,9 @@
        "positionId": 1
       },
       {
-       "playerId": 951951,
-       "name": "Peter Pokorný",
-       "shirtNumber": "3",
+       "playerId": 727101,
+       "name": "Cristian Martínez",
+       "shirtNumber": "70",
        "positionId": 2
       },
       {
@@ -2911,10 +3178,10 @@
        "positionId": 3
       },
       {
-       "playerId": 1023982,
-       "name": "Daiki Matsuoka",
-       "shirtNumber": "88",
-       "positionId": 2
+       "playerId": 1338948,
+       "name": "Roman Čerepkai",
+       "shirtNumber": "13",
+       "positionId": 3
       },
       {
        "playerId": 1239580,
@@ -2929,9 +3196,9 @@
        "positionId": 3
       },
       {
-       "playerId": 338136,
-       "name": "Andraž Šporar",
-       "shirtNumber": "99",
+       "playerId": 1178468,
+       "name": "Mykola Kukharevych",
+       "shirtNumber": "9",
        "positionId": 3
       }
      ],
@@ -3042,11 +3309,6 @@
       "reason": null
      },
      {
-      "playerId": 1483508,
-      "name": "Kauã Elias",
-      "reason": null
-     },
-     {
       "playerId": 844186,
       "name": "Pedrinho",
       "reason": null
@@ -3054,6 +3316,11 @@
      {
       "playerId": 1389450,
       "name": "Eguinaldo",
+      "reason": null
+     },
+     {
+      "playerId": 1483508,
+      "name": "Kauã Elias",
       "reason": null
      }
     ]
@@ -3071,15 +3338,15 @@
      "coach": "Mikel Arteta",
      "starters": [
       {
-       "playerId": 317564,
-       "name": "Kepa Arrizabalaga",
-       "shirtNumber": "13",
+       "playerId": 562727,
+       "name": "David Raya",
+       "shirtNumber": "1",
        "positionId": 0
       },
       {
-       "playerId": 776151,
-       "name": "Ben White",
-       "shirtNumber": "4",
+       "playerId": 942381,
+       "name": "Jurriën Timber",
+       "shirtNumber": "12",
        "positionId": 1
       },
       {
@@ -3095,9 +3362,9 @@
        "positionId": 1
       },
       {
-       "playerId": 1137667,
-       "name": "Piero Hincapié",
-       "shirtNumber": "5",
+       "playerId": 1105912,
+       "name": "Riccardo Calafiori",
+       "shirtNumber": "33",
        "positionId": 1
       },
       {
@@ -3125,15 +3392,15 @@
        "positionId": 2
       },
       {
-       "playerId": 1157237,
-       "name": "Christos Tzolis",
-       "shirtNumber": "17",
-       "positionId": 3
+       "playerId": 818975,
+       "name": "Eberechi Eze",
+       "shirtNumber": "10",
+       "positionId": 2
       },
       {
-       "playerId": 664500,
-       "name": "Viktor Gyökeres",
-       "shirtNumber": "14",
+       "playerId": 749736,
+       "name": "Kai Havertz",
+       "shirtNumber": "29",
        "positionId": 3
       }
      ],
@@ -3157,15 +3424,15 @@
        "positionId": 2
       },
       {
-       "playerId": 844415,
-       "name": "Éder Militão",
-       "shirtNumber": "3",
-       "positionId": 1
-      },
-      {
        "playerId": 276738,
        "name": "Antonio Rüdiger",
        "shirtNumber": "22",
+       "positionId": 1
+      },
+      {
+       "playerId": 1367619,
+       "name": "Dean Huijsen",
+       "shirtNumber": "4",
        "positionId": 1
       },
       {
@@ -3175,9 +3442,9 @@
        "positionId": 1
       },
       {
-       "playerId": 488139,
-       "name": "Bernardo Silva",
-       "shirtNumber": "20",
+       "playerId": 1015185,
+       "name": "Eduardo Camavinga",
+       "shirtNumber": "6",
        "positionId": 2
       },
       {
@@ -3187,15 +3454,15 @@
        "positionId": 2
       },
       {
-       "playerId": 1735453,
-       "name": "Yan Diomande",
-       "shirtNumber": "25",
-       "positionId": 3
-      },
-      {
        "playerId": 1253890,
        "name": "Arda Güler",
        "shirtNumber": "15",
+       "positionId": 2
+      },
+      {
+       "playerId": 1077894,
+       "name": "Jude Bellingham",
+       "shirtNumber": "5",
        "positionId": 2
       },
       {
@@ -3228,11 +3495,6 @@
      }
     ],
     "away": [
-     {
-      "playerId": 820140,
-      "name": "Ibrahima Konaté",
-      "reason": null
-     },
      {
       "playerId": 1580528,
       "name": "Raúl Asencio",
@@ -3270,9 +3532,9 @@
        "positionId": 1
       },
       {
-       "playerId": 664970,
-       "name": "Waldemar Anton",
-       "shirtNumber": "3",
+       "playerId": 1663094,
+       "name": "Filippo Mane",
+       "shirtNumber": "39",
        "positionId": 1
       },
       {
@@ -3300,10 +3562,10 @@
        "positionId": 2
       },
       {
-       "playerId": 1209228,
-       "name": "Daniel Svensson",
-       "shirtNumber": "24",
-       "positionId": 2
+       "playerId": 559065,
+       "name": "Ramy Bensebaini",
+       "shirtNumber": "5",
+       "positionId": 1
       },
       {
        "playerId": 1287373,
@@ -3312,15 +3574,15 @@
        "positionId": 2
       },
       {
-       "playerId": 1047667,
-       "name": "Maximilian Beier",
-       "shirtNumber": "14",
+       "playerId": 215151,
+       "name": "Marcel Sabitzer",
+       "shirtNumber": "20",
        "positionId": 2
       },
       {
-       "playerId": 1050158,
-       "name": "Fábio Silva",
-       "shirtNumber": "21",
+       "playerId": 448540,
+       "name": "Serhou Guirassy",
+       "shirtNumber": "9",
        "positionId": 3
       }
      ],
@@ -3374,16 +3636,16 @@
        "positionId": 2
       },
       {
-       "playerId": 73167,
-       "name": "Henrikh Mkhitaryan",
-       "shirtNumber": "22",
+       "playerId": 362212,
+       "name": "Piotr Zieliński",
+       "shirtNumber": "7",
        "positionId": 2
       },
       {
-       "playerId": 940829,
-       "name": "Carlos Augusto",
-       "shirtNumber": "30",
-       "positionId": 1
+       "playerId": 605224,
+       "name": "Federico Dimarco",
+       "shirtNumber": "32",
+       "positionId": 2
       },
       {
        "playerId": 1367618,
@@ -3392,9 +3654,9 @@
        "positionId": 3
       },
       {
-       "playerId": 621562,
-       "name": "Marcus Thuram",
-       "shirtNumber": "9",
+       "playerId": 690230,
+       "name": "Lautaro Martínez",
+       "shirtNumber": "10",
        "positionId": 3
       }
      ],
@@ -3404,18 +3666,23 @@
    "unavailable": {
     "home": [
      {
-      "playerId": 1845173,
-      "name": "Luca Reggiani",
+      "playerId": 1047667,
+      "name": "Maximilian Beier",
+      "reason": null
+     },
+     {
+      "playerId": 664970,
+      "name": "Waldemar Anton",
+      "reason": null
+     },
+     {
+      "playerId": 1209228,
+      "name": "Daniel Svensson",
       "reason": null
      },
      {
       "playerId": 1536436,
       "name": "Konstantinos Karetsas",
-      "reason": null
-     },
-     {
-      "playerId": 1761151,
-      "name": "Samuele Inácio",
       "reason": null
      },
      {
@@ -3432,12 +3699,27 @@
       "playerId": 307021,
       "name": "Emre Can",
       "reason": null
+     },
+     {
+      "playerId": 1845173,
+      "name": "Luca Reggiani",
+      "reason": null
+     },
+     {
+      "playerId": 1761151,
+      "name": "Samuele Inácio",
+      "reason": null
      }
     ],
     "away": [
      {
       "playerId": 805451,
       "name": "Alessandro Bastoni",
+      "reason": null
+     },
+     {
+      "playerId": 940829,
+      "name": "Carlos Augusto",
       "reason": null
      },
      {
@@ -3455,14 +3737,14 @@
    "awayXg": null,
    "lineups": {
     "home": {
-     "formation": "5-3-2",
+     "formation": "3-4-1-2",
      "formationSource": "fotmob",
      "coach": "Dietmar Kühbauer",
      "starters": [
       {
-       "playerId": 1156883,
-       "name": "Lukas Jungwirth",
-       "shirtNumber": "1",
+       "playerId": 557349,
+       "name": "Tobias Schützenauer",
+       "shirtNumber": "33",
        "positionId": 0
       },
       {
@@ -3490,15 +3772,21 @@
        "positionId": 2
       },
       {
-       "playerId": 1254266,
-       "name": "Yvan Dibango",
-       "shirtNumber": "25",
-       "positionId": 1
+       "playerId": 1108604,
+       "name": "Melayro Bogarde",
+       "shirtNumber": "6",
+       "positionId": 2
       },
       {
-       "playerId": 1118147,
-       "name": "Kryštof Daněk",
-       "shirtNumber": "9",
+       "playerId": 426726,
+       "name": "Sascha Horvath",
+       "shirtNumber": "30",
+       "positionId": 2
+      },
+      {
+       "playerId": 953995,
+       "name": "George Bello",
+       "shirtNumber": "2",
        "positionId": 2
       },
       {
@@ -3508,21 +3796,15 @@
        "positionId": 2
       },
       {
-       "playerId": 461357,
-       "name": "Alessandro Schöpf",
-       "shirtNumber": "18",
-       "positionId": 2
-      },
-      {
        "playerId": 1188855,
        "name": "Samuel Adeniran",
        "shirtNumber": "7",
        "positionId": 3
       },
       {
-       "playerId": 1232205,
-       "name": "Christoph Lang",
-       "shirtNumber": "27",
+       "playerId": 858198,
+       "name": "Saša Kalajdžić",
+       "shirtNumber": "11",
        "positionId": 3
       }
      ],
@@ -3606,8 +3888,8 @@
    "unavailable": {
     "home": [
      {
-      "playerId": 1108604,
-      "name": "Melayro Bogarde",
+      "playerId": 1156883,
+      "name": "Lukas Jungwirth",
       "reason": null
      },
      {
@@ -3623,13 +3905,13 @@
     ],
     "away": [
      {
-      "playerId": 498033,
-      "name": "Marco Asensio",
+      "playerId": 1537000,
+      "name": "Amara Diouf",
       "reason": null
      },
      {
-      "playerId": 1537000,
-      "name": "Amara Diouf",
+      "playerId": 498033,
+      "name": "Marco Asensio",
       "reason": null
      }
     ]

@@ -129,32 +129,32 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-02,E0,Man City,Leeds,0.0000,0.0810
 2026-12-02,E0,Newcastle,Man United,0.0000,0.0852
 2026-12-03,E0,Tottenham,Fulham,0.0017,0.0000
-2026-12-05,E0,Aston Villa,Crystal Palace,0.0129,0.1067
-2026-12-05,E0,Bournemouth,Hull,0.0037,0.1409
+2026-12-05,E0,Aston Villa,Crystal Palace,0.0000,0.0000
+2026-12-05,E0,Bournemouth,Hull,0.0000,0.0885
 2026-12-05,E0,Brentford,Man City,0.0000,0.0000
 2026-12-05,E0,Chelsea,Liverpool,0.0000,0.0000
-2026-12-05,E0,Leeds,Ipswich,0.0133,0.0755
+2026-12-05,E0,Leeds,Ipswich,0.0000,0.0000
 2026-12-05,E0,Man United,Coventry,0.0000,0.0000
-2026-12-05,E0,Nott'm Forest,Brighton,0.1499,0.0946
-2026-12-06,E0,Everton,Fulham,0.0784,0.0797
+2026-12-05,E0,Nott'm Forest,Brighton,0.0689,0.0000
+2026-12-06,E0,Everton,Fulham,0.0769,0.0000
 2026-12-06,E0,Newcastle,Sunderland,0.0295,0.3016
-2026-12-06,E0,Tottenham,Arsenal,0.0655,0.0555
+2026-12-06,E0,Tottenham,Arsenal,0.0015,0.0000
 2026-12-12,E0,Fulham,Brentford,0.2114,0.0607
 2026-12-12,E0,Ipswich,Newcastle,0.0701,0.1011
 2026-12-12,E0,Liverpool,Leeds,0.2239,0.0124
-2026-12-12,E0,Man City,Chelsea,0.0133,0.1332
+2026-12-12,E0,Man City,Chelsea,0.0564,0.1332
 2026-12-13,E0,Arsenal,Bournemouth,0.0515,0.0034
 2026-12-13,E0,Brighton,Everton,0.1455,0.0014
 2026-12-13,E0,Coventry,Aston Villa,0.1098,0.0442
-2026-12-13,E0,Crystal Palace,Man United,0.0990,0.3390
+2026-12-13,E0,Crystal Palace,Man United,0.0990,0.2716
 2026-12-13,E0,Sunderland,Nott'm Forest,0.2800,0.0752
 2026-12-14,E0,Hull,Tottenham,0.0487,0.0608
 2026-12-19,E0,Bournemouth,Coventry,0.0034,0.1098
 2026-12-19,E0,Brentford,Newcastle,0.0607,0.0412
 2026-12-19,E0,Leeds,Fulham,0.0124,0.1205
 2026-12-19,E0,Liverpool,Tottenham,0.0917,0.0608
-2026-12-19,E0,Man City,Hull,0.0133,0.0487
-2026-12-20,E0,Arsenal,Man United,0.0515,0.3390
+2026-12-19,E0,Man City,Hull,0.0564,0.0487
+2026-12-20,E0,Arsenal,Man United,0.0515,0.2716
 2026-12-20,E0,Brighton,Ipswich,0.0878,0.0701
 2026-12-20,E0,Nott'm Forest,Everton,0.0752,0.0014
 2026-12-20,E0,Sunderland,Crystal Palace,0.2289,0.0990
@@ -164,12 +164,12 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-26,E0,Fulham,Brighton,0.1205,0.0878
 2026-12-26,E0,Hull,Liverpool,0.0487,0.0917
 2026-12-26,E0,Ipswich,Brentford,0.0701,0.0607
-2026-12-26,E0,Newcastle,Man City,0.0412,0.0133
+2026-12-26,E0,Newcastle,Man City,0.0412,0.0564
 2026-12-26,E0,Tottenham,Bournemouth,0.0608,0.0034
 2026-12-27,E0,Coventry,Chelsea,0.1098,0.1332
 2026-12-27,E0,Crystal Palace,Arsenal,0.0990,0.0515
-2026-12-27,E0,Man United,Nott'm Forest,0.3390,0.0752
-2026-12-29,E0,Everton,Man City,0.0014,0.0133
+2026-12-27,E0,Man United,Nott'm Forest,0.2716,0.0752
+2026-12-29,E0,Everton,Man City,0.0014,0.0564
 2026-12-29,E0,Hull,Leeds,0.0487,0.0124
 2026-12-29,E0,Tottenham,Brighton,0.0608,0.0878
 2026-12-30,E0,Aston Villa,Liverpool,0.0442,0.0917
@@ -177,18 +177,18 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-30,E0,Crystal Palace,Bournemouth,0.0990,0.0034
 2026-12-30,E0,Fulham,Arsenal,0.1205,0.0515
 2026-12-30,E0,Ipswich,Chelsea,0.0701,0.1332
-2026-12-30,E0,Man United,Sunderland,0.3390,0.2289
+2026-12-30,E0,Man United,Sunderland,0.2716,0.2289
 2026-12-30,E0,Newcastle,Nott'm Forest,0.0412,0.0752
 2027-01-01,E0,Leeds,Everton,0.0124,0.0014
 2027-01-02,E0,Arsenal,Ipswich,0.0515,0.0701
 2027-01-02,E0,Bournemouth,Aston Villa,0.0034,0.0442
 2027-01-02,E0,Brentford,Crystal Palace,0.0607,0.0990
-2027-01-02,E0,Brighton,Man United,0.0878,0.3390
+2027-01-02,E0,Brighton,Man United,0.0878,0.2716
 2027-01-02,E0,Liverpool,Coventry,0.0917,0.1098
 2027-01-02,E0,Nott'm Forest,Fulham,0.0752,0.1205
 2027-01-02,E0,Sunderland,Hull,0.2289,0.0487
 2027-01-03,E0,Chelsea,Newcastle,0.1332,0.0412
-2027-01-03,E0,Man City,Tottenham,0.0133,0.0608
+2027-01-03,E0,Man City,Tottenham,0.0564,0.0608
 2027-01-05,E0,Arsenal,Brentford,0.0515,0.0607
 2027-01-05,E0,Brighton,Bournemouth,0.0878,0.0034
 2027-01-05,E0,Everton,Aston Villa,0.0014,0.0442
@@ -197,25 +197,25 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-01-06,E0,Crystal Palace,Chelsea,0.0990,0.1332
 2027-01-06,E0,Fulham,Tottenham,0.1205,0.0608
 2027-01-06,E0,Ipswich,Coventry,0.0701,0.1098
-2027-01-06,E0,Leeds,Man City,0.0124,0.0133
-2027-01-07,E0,Man United,Newcastle,0.3390,0.0412
-2027-01-16,E0,Aston Villa,Man United,0.0442,0.3390
+2027-01-06,E0,Leeds,Man City,0.0124,0.0564
+2027-01-07,E0,Man United,Newcastle,0.2716,0.0412
+2027-01-16,E0,Aston Villa,Man United,0.0442,0.2716
 2027-01-16,E0,Chelsea,Sunderland,0.1332,0.2289
 2027-01-16,E0,Coventry,Everton,0.1098,0.0014
 2027-01-16,E0,Hull,Arsenal,0.0487,0.0515
 2027-01-16,E0,Liverpool,Crystal Palace,0.0917,0.0990
-2027-01-16,E0,Man City,Nott'm Forest,0.0133,0.0752
+2027-01-16,E0,Man City,Nott'm Forest,0.0564,0.0752
 2027-01-16,E0,Newcastle,Fulham,0.0412,0.1205
 2027-01-17,E0,Bournemouth,Ipswich,0.0034,0.0701
 2027-01-17,E0,Tottenham,Leeds,0.0608,0.0124
 2027-01-18,E0,Brentford,Brighton,0.0607,0.0878
 2027-01-23,E0,Arsenal,Newcastle,0.0515,0.0412
-2027-01-23,E0,Brighton,Man City,0.0878,0.0133
+2027-01-23,E0,Brighton,Man City,0.0878,0.0564
 2027-01-23,E0,Fulham,Aston Villa,0.1205,0.0442
 2027-01-23,E0,Ipswich,Hull,0.0701,0.0487
 2027-01-24,E0,Crystal Palace,Tottenham,0.0990,0.0608
 2027-01-24,E0,Everton,Brentford,0.0014,0.0607
-2027-01-24,E0,Man United,Liverpool,0.3390,0.0917
+2027-01-24,E0,Man United,Liverpool,0.2716,0.0917
 2027-01-24,E0,Nott'm Forest,Bournemouth,0.0752,0.0034
 2027-01-24,E0,Sunderland,Coventry,0.2289,0.1098
 2027-01-25,E0,Leeds,Chelsea,0.0124,0.1332
@@ -226,17 +226,17 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-01-31,E0,Bournemouth,Fulham,0.0034,0.1205
 2027-01-31,E0,Coventry,Leeds,0.1098,0.0124
 2027-01-31,E0,Hull,Crystal Palace,0.0487,0.0990
-2027-01-31,E0,Man City,Arsenal,0.0133,0.0515
+2027-01-31,E0,Man City,Arsenal,0.0564,0.0515
 2027-01-31,E0,Tottenham,Sunderland,0.0608,0.2289
-2027-02-01,E0,Brentford,Man United,0.0607,0.3390
+2027-02-01,E0,Brentford,Man United,0.0607,0.2716
 2027-02-06,E0,Arsenal,Liverpool,0.0515,0.0917
 2027-02-06,E0,Brighton,Hull,0.0878,0.0487
 2027-02-06,E0,Crystal Palace,Coventry,0.0990,0.1098
 2027-02-06,E0,Everton,Newcastle,0.0014,0.0412
-2027-02-06,E0,Fulham,Man City,0.1205,0.0133
+2027-02-06,E0,Fulham,Man City,0.1205,0.0564
 2027-02-06,E0,Ipswich,Tottenham,0.0701,0.0608
 2027-02-06,E0,Leeds,Bournemouth,0.0124,0.0034
-2027-02-06,E0,Man United,Chelsea,0.3390,0.1332
+2027-02-06,E0,Man United,Chelsea,0.2716,0.1332
 2027-02-06,E0,Nott'm Forest,Brentford,0.0752,0.0607
 2027-02-06,E0,Sunderland,Aston Villa,0.2289,0.0442
 2027-02-10,E0,Aston Villa,Bournemouth,0.0442,0.0034
@@ -246,9 +246,9 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-02-10,E0,Fulham,Nott'm Forest,0.1205,0.0752
 2027-02-10,E0,Hull,Sunderland,0.0487,0.2289
 2027-02-10,E0,Ipswich,Arsenal,0.0701,0.0515
-2027-02-10,E0,Man United,Brighton,0.3390,0.0878
+2027-02-10,E0,Man United,Brighton,0.2716,0.0878
 2027-02-10,E0,Newcastle,Chelsea,0.0412,0.1332
-2027-02-10,E0,Tottenham,Man City,0.0608,0.0133
+2027-02-10,E0,Tottenham,Man City,0.0608,0.0564
 2027-02-20,E0,Arsenal,Fulham,0.0515,0.1205
 2027-02-20,E0,Bournemouth,Crystal Palace,0.0034,0.0990
 2027-02-20,E0,Brentford,Coventry,0.0607,0.1098
@@ -256,17 +256,17 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-02-20,E0,Chelsea,Ipswich,0.1332,0.0701
 2027-02-20,E0,Leeds,Aston Villa,0.0124,0.0442
 2027-02-20,E0,Liverpool,Hull,0.0917,0.0487
-2027-02-20,E0,Man City,Newcastle,0.0133,0.0412
-2027-02-20,E0,Nott'm Forest,Man United,0.0752,0.3390
+2027-02-20,E0,Man City,Newcastle,0.0564,0.0412
+2027-02-20,E0,Nott'm Forest,Man United,0.0752,0.2716
 2027-02-20,E0,Sunderland,Everton,0.2289,0.0014
 2027-02-27,E0,Aston Villa,Chelsea,0.0442,0.1332
 2027-02-27,E0,Coventry,Bournemouth,0.1098,0.0034
 2027-02-27,E0,Crystal Palace,Sunderland,0.0990,0.2289
 2027-02-27,E0,Everton,Nott'm Forest,0.0014,0.0752
 2027-02-27,E0,Fulham,Leeds,0.1205,0.0124
-2027-02-27,E0,Hull,Man City,0.0487,0.0133
+2027-02-27,E0,Hull,Man City,0.0487,0.0564
 2027-02-27,E0,Ipswich,Brighton,0.0701,0.0878
-2027-02-27,E0,Man United,Arsenal,0.3390,0.0515
+2027-02-27,E0,Man United,Arsenal,0.2716,0.0515
 2027-02-27,E0,Newcastle,Brentford,0.0412,0.0607
 2027-02-27,E0,Tottenham,Liverpool,0.0608,0.0917
 2027-03-03,E0,Arsenal,Crystal Palace,0.0515,0.0990
@@ -276,17 +276,17 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-03-03,E0,Chelsea,Coventry,0.1332,0.1098
 2027-03-03,E0,Leeds,Hull,0.0124,0.0487
 2027-03-03,E0,Liverpool,Aston Villa,0.0917,0.0442
-2027-03-03,E0,Man City,Everton,0.0133,0.0014
+2027-03-03,E0,Man City,Everton,0.0564,0.0014
 2027-03-03,E0,Nott'm Forest,Newcastle,0.0752,0.0412
-2027-03-03,E0,Sunderland,Man United,0.2289,0.3390
+2027-03-03,E0,Sunderland,Man United,0.2289,0.2716
 2027-03-13,E0,Aston Villa,Hull,0.0442,0.0487
 2027-03-13,E0,Bournemouth,Newcastle,0.0034,0.0412
 2027-03-13,E0,Chelsea,Arsenal,0.1332,0.0515
-2027-03-13,E0,Coventry,Man City,0.1098,0.0133
+2027-03-13,E0,Coventry,Man City,0.1098,0.0564
 2027-03-13,E0,Crystal Palace,Fulham,0.0990,0.1205
 2027-03-13,E0,Leeds,Brighton,0.0124,0.0878
 2027-03-13,E0,Liverpool,Ipswich,0.0917,0.0701
-2027-03-13,E0,Man United,Everton,0.3390,0.0014
+2027-03-13,E0,Man United,Everton,0.2716,0.0014
 2027-03-13,E0,Sunderland,Brentford,0.2289,0.0607
 2027-03-13,E0,Tottenham,Nott'm Forest,0.0608,0.0752
 2027-03-20,E0,Arsenal,Sunderland,0.0515,0.2289
@@ -296,17 +296,17 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-03-20,E0,Fulham,Liverpool,0.1205,0.0917
 2027-03-20,E0,Hull,Chelsea,0.0487,0.1332
 2027-03-20,E0,Ipswich,Crystal Palace,0.0701,0.0990
-2027-03-20,E0,Man City,Man United,0.0133,0.3390
+2027-03-20,E0,Man City,Man United,0.0564,0.2716
 2027-03-20,E0,Newcastle,Leeds,0.0412,0.0124
 2027-03-20,E0,Nott'm Forest,Aston Villa,0.0752,0.0442
 2027-04-10,E0,Aston Villa,Brighton,0.0442,0.0878
-2027-04-10,E0,Bournemouth,Man City,0.0034,0.0133
+2027-04-10,E0,Bournemouth,Man City,0.0034,0.0564
 2027-04-10,E0,Chelsea,Fulham,0.1332,0.1205
 2027-04-10,E0,Coventry,Arsenal,0.1098,0.0515
 2027-04-10,E0,Crystal Palace,Everton,0.0990,0.0014
 2027-04-10,E0,Leeds,Nott'm Forest,0.0124,0.0752
 2027-04-10,E0,Liverpool,Newcastle,0.0917,0.0412
-2027-04-10,E0,Man United,Hull,0.3390,0.0487
+2027-04-10,E0,Man United,Hull,0.2716,0.0487
 2027-04-10,E0,Sunderland,Ipswich,0.2289,0.0701
 2027-04-10,E0,Tottenham,Brentford,0.0608,0.0607
 2027-04-17,E0,Arsenal,Aston Villa,0.0515,0.0442
@@ -315,37 +315,37 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-04-17,E0,Everton,Bournemouth,0.0014,0.0034
 2027-04-17,E0,Fulham,Sunderland,0.1205,0.2289
 2027-04-17,E0,Hull,Coventry,0.0487,0.1098
-2027-04-17,E0,Ipswich,Man United,0.0701,0.3390
-2027-04-17,E0,Man City,Crystal Palace,0.0133,0.0990
+2027-04-17,E0,Ipswich,Man United,0.0701,0.2716
+2027-04-17,E0,Man City,Crystal Palace,0.0564,0.0990
 2027-04-17,E0,Newcastle,Tottenham,0.0412,0.0608
 2027-04-17,E0,Nott'm Forest,Liverpool,0.0752,0.0917
 2027-04-24,E0,Aston Villa,Coventry,0.0442,0.1098
 2027-04-24,E0,Bournemouth,Arsenal,0.0034,0.0515
 2027-04-24,E0,Brentford,Fulham,0.0607,0.1205
-2027-04-24,E0,Chelsea,Man City,0.1332,0.0133
+2027-04-24,E0,Chelsea,Man City,0.1332,0.0564
 2027-04-24,E0,Everton,Brighton,0.0014,0.0878
 2027-04-24,E0,Leeds,Liverpool,0.0124,0.0917
-2027-04-24,E0,Man United,Crystal Palace,0.3390,0.0990
+2027-04-24,E0,Man United,Crystal Palace,0.2716,0.0990
 2027-04-24,E0,Newcastle,Ipswich,0.0412,0.0701
 2027-04-24,E0,Nott'm Forest,Sunderland,0.0752,0.2289
 2027-04-24,E0,Tottenham,Hull,0.0608,0.0487
 2027-05-01,E0,Arsenal,Tottenham,0.0515,0.0608
 2027-05-01,E0,Brighton,Nott'm Forest,0.0878,0.0752
-2027-05-01,E0,Coventry,Man United,0.1098,0.3390
+2027-05-01,E0,Coventry,Man United,0.1098,0.2716
 2027-05-01,E0,Crystal Palace,Aston Villa,0.0990,0.0442
 2027-05-01,E0,Fulham,Everton,0.1205,0.0014
 2027-05-01,E0,Hull,Bournemouth,0.0487,0.0034
 2027-05-01,E0,Ipswich,Leeds,0.0701,0.0124
 2027-05-01,E0,Liverpool,Chelsea,0.0917,0.1332
-2027-05-01,E0,Man City,Brentford,0.0133,0.0607
+2027-05-01,E0,Man City,Brentford,0.0564,0.0607
 2027-05-01,E0,Sunderland,Newcastle,0.2289,0.0412
-2027-05-08,E0,Bournemouth,Man United,0.0034,0.3390
+2027-05-08,E0,Bournemouth,Man United,0.0034,0.2716
 2027-05-08,E0,Brentford,Aston Villa,0.0607,0.0442
 2027-05-08,E0,Brighton,Sunderland,0.0878,0.2289
 2027-05-08,E0,Everton,Hull,0.0014,0.0487
 2027-05-08,E0,Fulham,Ipswich,0.1205,0.0701
 2027-05-08,E0,Leeds,Arsenal,0.0124,0.0515
-2027-05-08,E0,Man City,Liverpool,0.0133,0.0917
+2027-05-08,E0,Man City,Liverpool,0.0564,0.0917
 2027-05-08,E0,Newcastle,Coventry,0.0412,0.1098
 2027-05-08,E0,Nott'm Forest,Crystal Palace,0.0752,0.0990
 2027-05-08,E0,Tottenham,Chelsea,0.0608,0.1332
@@ -355,9 +355,9 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-05-15,E0,Coventry,Tottenham,0.1098,0.0608
 2027-05-15,E0,Crystal Palace,Brighton,0.0990,0.0878
 2027-05-15,E0,Hull,Fulham,0.0487,0.1205
-2027-05-15,E0,Ipswich,Man City,0.0701,0.0133
+2027-05-15,E0,Ipswich,Man City,0.0701,0.0564
 2027-05-15,E0,Liverpool,Brentford,0.0917,0.0607
-2027-05-15,E0,Man United,Leeds,0.3390,0.0124
+2027-05-15,E0,Man United,Leeds,0.2716,0.0124
 2027-05-15,E0,Sunderland,Bournemouth,0.2289,0.0034
 2027-05-23,E0,Bournemouth,Chelsea,0.0034,0.1332
 2027-05-23,E0,Brentford,Hull,0.0607,0.0487
@@ -365,10 +365,10 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-05-23,E0,Everton,Arsenal,0.0014,0.0515
 2027-05-23,E0,Fulham,Coventry,0.1205,0.1098
 2027-05-23,E0,Leeds,Sunderland,0.0124,0.2289
-2027-05-23,E0,Man City,Aston Villa,0.0133,0.0442
+2027-05-23,E0,Man City,Aston Villa,0.0564,0.0442
 2027-05-23,E0,Newcastle,Crystal Palace,0.0412,0.0990
 2027-05-23,E0,Nott'm Forest,Ipswich,0.0752,0.0701
-2027-05-23,E0,Tottenham,Man United,0.0608,0.3390
+2027-05-23,E0,Tottenham,Man United,0.0608,0.2716
 2027-05-30,E0,Arsenal,Brighton,0.0515,0.0878
 2027-05-30,E0,Aston Villa,Tottenham,0.0442,0.0608
 2027-05-30,E0,Chelsea,Brentford,0.1332,0.0607
@@ -377,5 +377,5 @@ date,league,home_team,away_team,missing_home,missing_away
 2027-05-30,E0,Hull,Newcastle,0.0487,0.0412
 2027-05-30,E0,Ipswich,Everton,0.0701,0.0014
 2027-05-30,E0,Liverpool,Bournemouth,0.0917,0.0034
-2027-05-30,E0,Man United,Fulham,0.3390,0.1205
-2027-05-30,E0,Sunderland,Man City,0.2289,0.0133
+2027-05-30,E0,Man United,Fulham,0.2716,0.1205
+2027-05-30,E0,Sunderland,Man City,0.2289,0.0564

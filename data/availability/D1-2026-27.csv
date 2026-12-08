@@ -105,203 +105,203 @@ date,league,home_team,away_team,missing_home,missing_away
 2026-12-05,D1,Leverkusen,M'gladbach,0.0000,0.0348
 2026-12-05,D1,RB Leipzig,Mainz,0.0000,0.0000
 2026-12-05,D1,Union Berlin,Hamburg,0.0000,0.0000
-2026-12-06,D1,Elversberg,Stuttgart,0.0859,0.2380
+2026-12-06,D1,Elversberg,Stuttgart,0.0000,0.0000
 2026-12-06,D1,Schalke 04,Dortmund,0.0000,0.0000
 2026-12-11,D1,Hamburg,Schalke 04,0.1496,0.0721
 2026-12-12,D1,Dortmund,Augsburg,0.1768,0.1274
-2026-12-12,D1,FC Koln,RB Leipzig,0.1086,0.0415
+2026-12-12,D1,FC Koln,RB Leipzig,0.1086,0.0794
 2026-12-12,D1,M'gladbach,Ein Frankfurt,0.1436,0.1598
-2026-12-12,D1,Paderborn,Elversberg,0.0887,0.0363
+2026-12-12,D1,Paderborn,Elversberg,0.2278,0.0787
 2026-12-12,D1,Stuttgart,Union Berlin,0.2182,0.1427
-2026-12-13,D1,Hoffenheim,Bayern Munich,0.1800,0.4348
+2026-12-13,D1,Hoffenheim,Bayern Munich,0.1800,0.3931
 2026-12-13,D1,Mainz,Freiburg,0.0809,0.1337
-2026-12-13,D1,Werder Bremen,Leverkusen,0.0191,0.0898
-2026-12-18,D1,Bayern Munich,Werder Bremen,0.4348,0.0191
-2026-12-19,D1,Augsburg,Paderborn,0.1274,0.0887
-2026-12-19,D1,Elversberg,Hamburg,0.0363,0.1496
+2026-12-13,D1,Werder Bremen,Leverkusen,0.1096,0.0898
+2026-12-18,D1,Bayern Munich,Werder Bremen,0.3931,0.1096
+2026-12-19,D1,Augsburg,Paderborn,0.1274,0.2278
+2026-12-19,D1,Elversberg,Hamburg,0.0787,0.1496
 2026-12-19,D1,Leverkusen,Ein Frankfurt,0.0898,0.1598
 2026-12-19,D1,Mainz,FC Koln,0.0809,0.1086
-2026-12-19,D1,RB Leipzig,Dortmund,0.0415,0.1768
+2026-12-19,D1,RB Leipzig,Dortmund,0.0794,0.1768
 2026-12-20,D1,Freiburg,Stuttgart,0.1337,0.2182
 2026-12-20,D1,Schalke 04,M'gladbach,0.0721,0.1436
 2026-12-20,D1,Union Berlin,Hoffenheim,0.1427,0.1800
 2027-01-08,D1,Dortmund,Mainz,0.1768,0.0809
 2027-01-09,D1,Ein Frankfurt,Schalke 04,0.1598,0.0721
 2027-01-09,D1,FC Koln,Freiburg,0.1086,0.1337
-2027-01-09,D1,Hoffenheim,Elversberg,0.1117,0.0363
-2027-01-09,D1,M'gladbach,Bayern Munich,0.1436,0.3649
-2027-01-09,D1,Paderborn,RB Leipzig,0.0887,0.0415
+2027-01-09,D1,Hoffenheim,Elversberg,0.1117,0.0787
+2027-01-09,D1,M'gladbach,Bayern Munich,0.1436,0.3233
+2027-01-09,D1,Paderborn,RB Leipzig,0.2278,0.0794
 2027-01-09,D1,Stuttgart,Augsburg,0.2182,0.1274
 2027-01-10,D1,Hamburg,Leverkusen,0.1496,0.0226
-2027-01-10,D1,Werder Bremen,Union Berlin,0.0191,0.1427
+2027-01-10,D1,Werder Bremen,Union Berlin,0.1096,0.1427
 2027-01-12,D1,Augsburg,M'gladbach,0.1274,0.1436
 2027-01-12,D1,FC Koln,Dortmund,0.1086,0.1768
 2027-01-12,D1,Mainz,Hoffenheim,0.0809,0.1117
-2027-01-12,D1,RB Leipzig,Stuttgart,0.0415,0.2182
-2027-01-13,D1,Bayern Munich,Leverkusen,0.3649,0.0226
-2027-01-13,D1,Elversberg,Ein Frankfurt,0.0363,0.1598
+2027-01-12,D1,RB Leipzig,Stuttgart,0.0794,0.2182
+2027-01-13,D1,Bayern Munich,Leverkusen,0.3233,0.0226
+2027-01-13,D1,Elversberg,Ein Frankfurt,0.0787,0.1598
 2027-01-13,D1,Freiburg,Hamburg,0.1337,0.1496
-2027-01-13,D1,Union Berlin,Paderborn,0.1427,0.0887
-2027-01-14,D1,Schalke 04,Werder Bremen,0.0721,0.0191
+2027-01-13,D1,Union Berlin,Paderborn,0.1427,0.2278
+2027-01-14,D1,Schalke 04,Werder Bremen,0.0721,0.1096
 2027-01-15,D1,Stuttgart,Mainz,0.2182,0.0809
 2027-01-16,D1,Dortmund,Freiburg,0.1768,0.1337
-2027-01-16,D1,Ein Frankfurt,Bayern Munich,0.1598,0.3649
+2027-01-16,D1,Ein Frankfurt,Bayern Munich,0.1598,0.3233
 2027-01-16,D1,Hamburg,Augsburg,0.1496,0.1274
-2027-01-16,D1,Hoffenheim,RB Leipzig,0.1117,0.0415
+2027-01-16,D1,Hoffenheim,RB Leipzig,0.1117,0.0794
 2027-01-16,D1,M'gladbach,Union Berlin,0.1436,0.1427
-2027-01-16,D1,Paderborn,FC Koln,0.0887,0.1086
+2027-01-16,D1,Paderborn,FC Koln,0.2278,0.1086
 2027-01-17,D1,Leverkusen,Schalke 04,0.0226,0.0721
-2027-01-17,D1,Werder Bremen,Elversberg,0.0191,0.0363
-2027-01-22,D1,Werder Bremen,Freiburg,0.0191,0.1337
+2027-01-17,D1,Werder Bremen,Elversberg,0.1096,0.0787
+2027-01-22,D1,Werder Bremen,Freiburg,0.1096,0.1337
 2027-01-23,D1,Hamburg,Dortmund,0.1496,0.1768
-2027-01-23,D1,M'gladbach,RB Leipzig,0.1436,0.0415
-2027-01-23,D1,Paderborn,Mainz,0.0887,0.0809
+2027-01-23,D1,M'gladbach,RB Leipzig,0.1436,0.0794
+2027-01-23,D1,Paderborn,Mainz,0.2278,0.0809
 2027-01-23,D1,Schalke 04,Augsburg,0.0721,0.1274
-2027-01-23,D1,Stuttgart,Bayern Munich,0.2182,0.3649
+2027-01-23,D1,Stuttgart,Bayern Munich,0.2182,0.3233
 2027-01-24,D1,Ein Frankfurt,Union Berlin,0.1598,0.1427
 2027-01-24,D1,Hoffenheim,FC Koln,0.1117,0.1086
-2027-01-24,D1,Leverkusen,Elversberg,0.0226,0.0363
+2027-01-24,D1,Leverkusen,Elversberg,0.0226,0.0787
 2027-01-30,D1,Augsburg,Ein Frankfurt,0.1274,0.1598
-2027-01-30,D1,Bayern Munich,Schalke 04,0.3649,0.0721
+2027-01-30,D1,Bayern Munich,Schalke 04,0.3233,0.0721
 2027-01-30,D1,Dortmund,Hoffenheim,0.1768,0.1117
-2027-01-30,D1,Elversberg,M'gladbach,0.0363,0.1436
+2027-01-30,D1,Elversberg,M'gladbach,0.0787,0.1436
 2027-01-30,D1,FC Koln,Stuttgart,0.1086,0.2182
-2027-01-30,D1,Freiburg,Paderborn,0.1337,0.0887
+2027-01-30,D1,Freiburg,Paderborn,0.1337,0.2278
 2027-01-30,D1,Mainz,Hamburg,0.0809,0.1496
-2027-01-30,D1,RB Leipzig,Werder Bremen,0.0415,0.0191
+2027-01-30,D1,RB Leipzig,Werder Bremen,0.0794,0.1096
 2027-01-30,D1,Union Berlin,Leverkusen,0.1427,0.0226
-2027-02-06,D1,Bayern Munich,Elversberg,0.3649,0.0363
+2027-02-06,D1,Bayern Munich,Elversberg,0.3233,0.0787
 2027-02-06,D1,Ein Frankfurt,Mainz,0.1598,0.0809
-2027-02-06,D1,Hamburg,RB Leipzig,0.1496,0.0415
+2027-02-06,D1,Hamburg,RB Leipzig,0.1496,0.0794
 2027-02-06,D1,Leverkusen,Augsburg,0.0226,0.1274
 2027-02-06,D1,M'gladbach,Freiburg,0.1436,0.1337
-2027-02-06,D1,Paderborn,Dortmund,0.0887,0.1768
+2027-02-06,D1,Paderborn,Dortmund,0.2278,0.1768
 2027-02-06,D1,Schalke 04,Union Berlin,0.0721,0.1427
 2027-02-06,D1,Stuttgart,Hoffenheim,0.2182,0.1117
-2027-02-06,D1,Werder Bremen,FC Koln,0.0191,0.1086
-2027-02-13,D1,Augsburg,Werder Bremen,0.1274,0.0191
+2027-02-06,D1,Werder Bremen,FC Koln,0.1096,0.1086
+2027-02-13,D1,Augsburg,Werder Bremen,0.1274,0.1096
 2027-02-13,D1,Dortmund,Stuttgart,0.1768,0.2182
-2027-02-13,D1,Elversberg,Schalke 04,0.0363,0.0721
+2027-02-13,D1,Elversberg,Schalke 04,0.0787,0.0721
 2027-02-13,D1,FC Koln,Hamburg,0.1086,0.1496
 2027-02-13,D1,Freiburg,Ein Frankfurt,0.1337,0.1598
-2027-02-13,D1,Hoffenheim,Paderborn,0.1117,0.0887
+2027-02-13,D1,Hoffenheim,Paderborn,0.1117,0.2278
 2027-02-13,D1,Mainz,M'gladbach,0.0809,0.1436
-2027-02-13,D1,RB Leipzig,Leverkusen,0.0415,0.0226
-2027-02-13,D1,Union Berlin,Bayern Munich,0.1427,0.3649
-2027-02-20,D1,Bayern Munich,Augsburg,0.3649,0.1274
-2027-02-20,D1,Ein Frankfurt,RB Leipzig,0.1598,0.0415
-2027-02-20,D1,Elversberg,Union Berlin,0.0363,0.1427
+2027-02-13,D1,RB Leipzig,Leverkusen,0.0794,0.0226
+2027-02-13,D1,Union Berlin,Bayern Munich,0.1427,0.3233
+2027-02-20,D1,Bayern Munich,Augsburg,0.3233,0.1274
+2027-02-20,D1,Ein Frankfurt,RB Leipzig,0.1598,0.0794
+2027-02-20,D1,Elversberg,Union Berlin,0.0787,0.1427
 2027-02-20,D1,Hamburg,Hoffenheim,0.1496,0.1117
 2027-02-20,D1,Leverkusen,Mainz,0.0226,0.0809
 2027-02-20,D1,M'gladbach,FC Koln,0.1436,0.1086
 2027-02-20,D1,Schalke 04,Freiburg,0.0721,0.1337
-2027-02-20,D1,Stuttgart,Paderborn,0.2182,0.0887
-2027-02-20,D1,Werder Bremen,Dortmund,0.0191,0.1768
-2027-02-27,D1,Augsburg,Elversberg,0.1274,0.0363
+2027-02-20,D1,Stuttgart,Paderborn,0.2182,0.2278
+2027-02-20,D1,Werder Bremen,Dortmund,0.1096,0.1768
+2027-02-27,D1,Augsburg,Elversberg,0.1274,0.0787
 2027-02-27,D1,Dortmund,Union Berlin,0.1768,0.1427
 2027-02-27,D1,FC Koln,Ein Frankfurt,0.1086,0.1598
 2027-02-27,D1,Freiburg,Leverkusen,0.1337,0.0226
 2027-02-27,D1,Hoffenheim,M'gladbach,0.1117,0.1436
 2027-02-27,D1,Mainz,Schalke 04,0.0809,0.0721
-2027-02-27,D1,Paderborn,Werder Bremen,0.0887,0.0191
-2027-02-27,D1,RB Leipzig,Bayern Munich,0.0415,0.3649
+2027-02-27,D1,Paderborn,Werder Bremen,0.2278,0.1096
+2027-02-27,D1,RB Leipzig,Bayern Munich,0.0794,0.3233
 2027-02-27,D1,Stuttgart,Hamburg,0.2182,0.1496
-2027-03-03,D1,Bayern Munich,Freiburg,0.3649,0.1337
+2027-03-03,D1,Bayern Munich,Freiburg,0.3233,0.1337
 2027-03-03,D1,Ein Frankfurt,Dortmund,0.1598,0.1768
-2027-03-03,D1,Elversberg,RB Leipzig,0.0363,0.0415
-2027-03-03,D1,Hamburg,Paderborn,0.1496,0.0887
+2027-03-03,D1,Elversberg,RB Leipzig,0.0787,0.0794
+2027-03-03,D1,Hamburg,Paderborn,0.1496,0.2278
 2027-03-03,D1,Leverkusen,Hoffenheim,0.0226,0.1117
 2027-03-03,D1,M'gladbach,Stuttgart,0.1436,0.2182
 2027-03-03,D1,Schalke 04,FC Koln,0.0721,0.1086
 2027-03-03,D1,Union Berlin,Augsburg,0.1427,0.1274
-2027-03-03,D1,Werder Bremen,Mainz,0.0191,0.0809
-2027-03-06,D1,Dortmund,Bayern Munich,0.1768,0.3649
+2027-03-03,D1,Werder Bremen,Mainz,0.1096,0.0809
+2027-03-06,D1,Dortmund,Bayern Munich,0.1768,0.3233
 2027-03-06,D1,FC Koln,Union Berlin,0.1086,0.1427
 2027-03-06,D1,Freiburg,Augsburg,0.1337,0.1274
 2027-03-06,D1,Hamburg,Ein Frankfurt,0.1496,0.1598
-2027-03-06,D1,Hoffenheim,Werder Bremen,0.1117,0.0191
-2027-03-06,D1,Mainz,Elversberg,0.0809,0.0363
-2027-03-06,D1,Paderborn,M'gladbach,0.0887,0.1436
-2027-03-06,D1,RB Leipzig,Schalke 04,0.0415,0.0721
+2027-03-06,D1,Hoffenheim,Werder Bremen,0.1117,0.1096
+2027-03-06,D1,Mainz,Elversberg,0.0809,0.0787
+2027-03-06,D1,Paderborn,M'gladbach,0.2278,0.1436
+2027-03-06,D1,RB Leipzig,Schalke 04,0.0794,0.0721
 2027-03-06,D1,Stuttgart,Leverkusen,0.2182,0.0226
-2027-03-13,D1,Augsburg,RB Leipzig,0.1274,0.0415
-2027-03-13,D1,Bayern Munich,Mainz,0.3649,0.0809
-2027-03-13,D1,Ein Frankfurt,Paderborn,0.1598,0.0887
-2027-03-13,D1,Elversberg,Dortmund,0.0363,0.1768
+2027-03-13,D1,Augsburg,RB Leipzig,0.1274,0.0794
+2027-03-13,D1,Bayern Munich,Mainz,0.3233,0.0809
+2027-03-13,D1,Ein Frankfurt,Paderborn,0.1598,0.2278
+2027-03-13,D1,Elversberg,Dortmund,0.0787,0.1768
 2027-03-13,D1,Leverkusen,FC Koln,0.0226,0.1086
 2027-03-13,D1,M'gladbach,Hamburg,0.1436,0.1496
 2027-03-13,D1,Schalke 04,Hoffenheim,0.0721,0.1117
 2027-03-13,D1,Union Berlin,Freiburg,0.1427,0.1337
-2027-03-13,D1,Werder Bremen,Stuttgart,0.0191,0.2182
+2027-03-13,D1,Werder Bremen,Stuttgart,0.1096,0.2182
 2027-03-20,D1,Dortmund,M'gladbach,0.1768,0.1436
-2027-03-20,D1,FC Koln,Bayern Munich,0.1086,0.3649
-2027-03-20,D1,Freiburg,Elversberg,0.1337,0.0363
-2027-03-20,D1,Hamburg,Werder Bremen,0.1496,0.0191
+2027-03-20,D1,FC Koln,Bayern Munich,0.1086,0.3233
+2027-03-20,D1,Freiburg,Elversberg,0.1337,0.0787
+2027-03-20,D1,Hamburg,Werder Bremen,0.1496,0.1096
 2027-03-20,D1,Hoffenheim,Ein Frankfurt,0.1117,0.1598
 2027-03-20,D1,Mainz,Augsburg,0.0809,0.1274
-2027-03-20,D1,Paderborn,Leverkusen,0.0887,0.0226
-2027-03-20,D1,RB Leipzig,Union Berlin,0.0415,0.1427
+2027-03-20,D1,Paderborn,Leverkusen,0.2278,0.0226
+2027-03-20,D1,RB Leipzig,Union Berlin,0.0794,0.1427
 2027-03-20,D1,Stuttgart,Schalke 04,0.2182,0.0721
 2027-04-03,D1,Augsburg,Hoffenheim,0.1274,0.1117
-2027-04-03,D1,Bayern Munich,Hamburg,0.3649,0.1496
+2027-04-03,D1,Bayern Munich,Hamburg,0.3233,0.1496
 2027-04-03,D1,Ein Frankfurt,Stuttgart,0.1598,0.2182
-2027-04-03,D1,Elversberg,FC Koln,0.0363,0.1086
+2027-04-03,D1,Elversberg,FC Koln,0.0787,0.1086
 2027-04-03,D1,Leverkusen,Dortmund,0.0226,0.1768
-2027-04-03,D1,M'gladbach,Werder Bremen,0.1436,0.0191
-2027-04-03,D1,RB Leipzig,Freiburg,0.0415,0.1337
-2027-04-03,D1,Schalke 04,Paderborn,0.0721,0.0887
+2027-04-03,D1,M'gladbach,Werder Bremen,0.1436,0.1096
+2027-04-03,D1,RB Leipzig,Freiburg,0.0794,0.1337
+2027-04-03,D1,Schalke 04,Paderborn,0.0721,0.2278
 2027-04-03,D1,Union Berlin,Mainz,0.1427,0.0809
 2027-04-10,D1,Dortmund,Schalke 04,0.1768,0.0721
 2027-04-10,D1,FC Koln,Augsburg,0.1086,0.1274
 2027-04-10,D1,Hamburg,Union Berlin,0.1496,0.1427
 2027-04-10,D1,Hoffenheim,Freiburg,0.1117,0.1337
 2027-04-10,D1,M'gladbach,Leverkusen,0.1436,0.0226
-2027-04-10,D1,Mainz,RB Leipzig,0.0809,0.0415
-2027-04-10,D1,Paderborn,Bayern Munich,0.0887,0.3649
-2027-04-10,D1,Stuttgart,Elversberg,0.2182,0.0363
-2027-04-10,D1,Werder Bremen,Ein Frankfurt,0.0191,0.1598
+2027-04-10,D1,Mainz,RB Leipzig,0.0809,0.0794
+2027-04-10,D1,Paderborn,Bayern Munich,0.2278,0.3233
+2027-04-10,D1,Stuttgart,Elversberg,0.2182,0.0787
+2027-04-10,D1,Werder Bremen,Ein Frankfurt,0.1096,0.1598
 2027-04-17,D1,Augsburg,Dortmund,0.1274,0.1768
-2027-04-17,D1,Bayern Munich,Hoffenheim,0.3649,0.1117
+2027-04-17,D1,Bayern Munich,Hoffenheim,0.3233,0.1117
 2027-04-17,D1,Ein Frankfurt,M'gladbach,0.1598,0.1436
-2027-04-17,D1,Elversberg,Paderborn,0.0363,0.0887
+2027-04-17,D1,Elversberg,Paderborn,0.0787,0.2278
 2027-04-17,D1,Freiburg,Mainz,0.1337,0.0809
-2027-04-17,D1,Leverkusen,Werder Bremen,0.0226,0.0191
-2027-04-17,D1,RB Leipzig,FC Koln,0.0415,0.1086
+2027-04-17,D1,Leverkusen,Werder Bremen,0.0226,0.1096
+2027-04-17,D1,RB Leipzig,FC Koln,0.0794,0.1086
 2027-04-17,D1,Schalke 04,Hamburg,0.0721,0.1496
 2027-04-17,D1,Union Berlin,Stuttgart,0.1427,0.2182
-2027-04-24,D1,Dortmund,RB Leipzig,0.1768,0.0415
+2027-04-24,D1,Dortmund,RB Leipzig,0.1768,0.0794
 2027-04-24,D1,Ein Frankfurt,Leverkusen,0.1598,0.0226
 2027-04-24,D1,FC Koln,Mainz,0.1086,0.0809
-2027-04-24,D1,Hamburg,Elversberg,0.1496,0.0363
+2027-04-24,D1,Hamburg,Elversberg,0.1496,0.0787
 2027-04-24,D1,Hoffenheim,Union Berlin,0.1117,0.1427
 2027-04-24,D1,M'gladbach,Schalke 04,0.1436,0.0721
-2027-04-24,D1,Paderborn,Augsburg,0.0887,0.1274
+2027-04-24,D1,Paderborn,Augsburg,0.2278,0.1274
 2027-04-24,D1,Stuttgart,Freiburg,0.2182,0.1337
-2027-04-24,D1,Werder Bremen,Bayern Munich,0.0191,0.3649
+2027-04-24,D1,Werder Bremen,Bayern Munich,0.1096,0.3233
 2027-05-08,D1,Augsburg,Stuttgart,0.1274,0.2182
-2027-05-08,D1,Bayern Munich,M'gladbach,0.3649,0.1436
-2027-05-08,D1,Elversberg,Hoffenheim,0.0363,0.1117
+2027-05-08,D1,Bayern Munich,M'gladbach,0.3233,0.1436
+2027-05-08,D1,Elversberg,Hoffenheim,0.0787,0.1117
 2027-05-08,D1,Freiburg,FC Koln,0.1337,0.1086
 2027-05-08,D1,Leverkusen,Hamburg,0.0226,0.1496
 2027-05-08,D1,Mainz,Dortmund,0.0809,0.1768
-2027-05-08,D1,RB Leipzig,Paderborn,0.0415,0.0887
+2027-05-08,D1,RB Leipzig,Paderborn,0.0794,0.2278
 2027-05-08,D1,Schalke 04,Ein Frankfurt,0.0721,0.1598
-2027-05-08,D1,Union Berlin,Werder Bremen,0.1427,0.0191
+2027-05-08,D1,Union Berlin,Werder Bremen,0.1427,0.1096
 2027-05-15,D1,Dortmund,FC Koln,0.1768,0.1086
-2027-05-15,D1,Ein Frankfurt,Elversberg,0.1598,0.0363
+2027-05-15,D1,Ein Frankfurt,Elversberg,0.1598,0.0787
 2027-05-15,D1,Hamburg,Freiburg,0.1496,0.1337
 2027-05-15,D1,Hoffenheim,Mainz,0.1117,0.0809
-2027-05-15,D1,Leverkusen,Bayern Munich,0.0226,0.3649
+2027-05-15,D1,Leverkusen,Bayern Munich,0.0226,0.3233
 2027-05-15,D1,M'gladbach,Augsburg,0.1436,0.1274
-2027-05-15,D1,Paderborn,Union Berlin,0.0887,0.1427
-2027-05-15,D1,Stuttgart,RB Leipzig,0.2182,0.0415
-2027-05-15,D1,Werder Bremen,Schalke 04,0.0191,0.0721
+2027-05-15,D1,Paderborn,Union Berlin,0.2278,0.1427
+2027-05-15,D1,Stuttgart,RB Leipzig,0.2182,0.0794
+2027-05-15,D1,Werder Bremen,Schalke 04,0.1096,0.0721
 2027-05-22,D1,Augsburg,Hamburg,0.1274,0.1496
-2027-05-22,D1,Bayern Munich,Ein Frankfurt,0.3649,0.1598
-2027-05-22,D1,Elversberg,Werder Bremen,0.0363,0.0191
-2027-05-22,D1,FC Koln,Paderborn,0.1086,0.0887
+2027-05-22,D1,Bayern Munich,Ein Frankfurt,0.3233,0.1598
+2027-05-22,D1,Elversberg,Werder Bremen,0.0787,0.1096
+2027-05-22,D1,FC Koln,Paderborn,0.1086,0.2278
 2027-05-22,D1,Freiburg,Dortmund,0.1337,0.1768
 2027-05-22,D1,Mainz,Stuttgart,0.0809,0.2182
-2027-05-22,D1,RB Leipzig,Hoffenheim,0.0415,0.1117
+2027-05-22,D1,RB Leipzig,Hoffenheim,0.0794,0.1117
 2027-05-22,D1,Schalke 04,Leverkusen,0.0721,0.0226
 2027-05-22,D1,Union Berlin,M'gladbach,0.1427,0.1436

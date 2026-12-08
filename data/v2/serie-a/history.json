@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-07T17:11:12Z",
+ "generatedAt": "2026-12-08T16:54:17Z",
  "matches": [
   {
    "id": 5749645,
@@ -2624,8 +2624,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 0.9,
-   "awayXg": 2.65
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749777,
@@ -2766,6 +2766,46 @@
    "awayGoals": 0,
    "homeXg": 1.5,
    "awayXg": 0.61
+  },
+  {
+   "id": 5749779,
+   "date": "2026-12-07",
+   "kickoffUtc": "2026-12-07T17:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "7881",
+    "name": "Venezia",
+    "shortName": "Venezia"
+   },
+   "away": {
+    "teamId": "7943",
+    "name": "Sassuolo",
+    "shortName": "Sassuolo"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 3.54,
+   "awayXg": 0.76
+  },
+  {
+   "id": 5749772,
+   "date": "2026-12-07",
+   "kickoffUtc": "2026-12-07T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8535",
+    "name": "Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "away": {
+    "teamId": "8529",
+    "name": "Cagliari",
+    "shortName": "Cagliari"
+   },
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "homeXg": 3.2,
+   "awayXg": 0.23
   }
  ]
 }
