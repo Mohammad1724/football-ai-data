@@ -1,57 +1,5 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-07T15:43:44Z",
- "matches": [
-  {
-   "id": 5749779,
-   "leagueSlug": "serie-a",
-   "kickoffUtc": "2026-12-07T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 7881,
-    "name": "Venezia"
-   },
-   "away": {
-    "teamId": 7943,
-    "name": "Sassuolo"
-   },
-   "homeScore": null,
-   "awayScore": null
-  },
-  {
-   "id": 5749772,
-   "leagueSlug": "serie-a",
-   "kickoffUtc": "2026-12-07T19:45:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 8535,
-    "name": "Fiorentina"
-   },
-   "away": {
-    "teamId": 8529,
-    "name": "Cagliari"
-   },
-   "homeScore": null,
-   "awayScore": null
-  },
-  {
-   "id": 5868159,
-   "leagueSlug": "la-liga",
-   "kickoffUtc": "2026-12-07T20:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 8302,
-    "name": "Sevilla"
-   },
-   "away": {
-    "teamId": 9864,
-    "name": "Málaga"
-   },
-   "homeScore": null,
-   "awayScore": null
-  }
- ]
+ "generatedAt": "2026-12-08T04:39:07Z",
+ "matches": []
 }
