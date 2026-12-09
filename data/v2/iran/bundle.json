@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-08T16:54:21Z",
+ "generatedAt": "2026-12-09T19:08:45Z",
  "window": {
-  "from": "2026-12-05",
-  "to": "2026-12-15"
+  "from": "2026-12-06",
+  "to": "2026-12-16"
  },
  "features": {
   "xg": false,
@@ -19,44 +19,6 @@
   "formationsPublished": false
  },
  "fixtures": [
-  {
-   "id": 1000023153,
-   "kickoffUtc": "2026-12-05T12:45:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "101612",
-    "name": "Malavan",
-    "shortName": "Malavan"
-   },
-   "away": {
-    "teamId": "1303998",
-    "name": "Shams Azar",
-    "shortName": "Shams Azar"
-   },
-   "homeScore": 1,
-   "awayScore": 2,
-   "minute": null
-  },
-  {
-   "id": 1000023154,
-   "kickoffUtc": "2026-12-05T13:00:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "101624",
-    "name": "Sanat-Naft",
-    "shortName": "Sanat-Naft"
-   },
-   "away": {
-    "teamId": "664862",
-    "name": "Kheybar",
-    "shortName": "Kheybar"
-   },
-   "homeScore": 0,
-   "awayScore": 0,
-   "minute": null
-  },
   {
    "id": 1000023155,
    "kickoffUtc": "2026-12-06T13:00:00Z",
@@ -371,42 +333,6 @@
   }
  ],
  "details": {
-  "1000023153": {
-   "matchId": 1000023153,
-   "homeXg": null,
-   "awayXg": null,
-   "lineups": null,
-   "unavailable": null,
-   "events": [
-    {
-     "minute": 61,
-     "type": "goal",
-     "team": "home",
-     "player": "Amirreza Afsordeh",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 0
-    },
-    {
-     "minute": 76,
-     "type": "goal",
-     "team": "away",
-     "player": "Reza Fazooni",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 1
-    },
-    {
-     "minute": "90+6",
-     "type": "goal",
-     "team": "away",
-     "player": "Mehdi Mamizadeh",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 2
-    }
-   ]
-  },
   "1000023155": {
    "matchId": 1000023155,
    "homeXg": null,

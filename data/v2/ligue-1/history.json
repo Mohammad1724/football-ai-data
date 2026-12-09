@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-12-08T16:54:20Z",
+ "generatedAt": "2026-12-09T19:08:43Z",
  "matches": [
   {
    "id": 5802905,
@@ -2204,8 +2204,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 4.14,
-   "awayXg": 1.31
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803009,
@@ -2224,8 +2224,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 1,
-   "homeXg": 1.97,
-   "awayXg": 0.51
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803012,
@@ -2244,8 +2244,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 0.6,
-   "awayXg": 0.81
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803013,
@@ -2264,8 +2264,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 1.68,
-   "awayXg": 0.06
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803015,
@@ -2284,8 +2284,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 2,
-   "homeXg": 1.22,
-   "awayXg": 2.02
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5803017,

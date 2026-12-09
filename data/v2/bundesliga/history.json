@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-08T16:54:19Z",
+ "generatedAt": "2026-12-09T19:08:43Z",
  "matches": [
   {
    "id": 5881143,
@@ -2024,8 +2024,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 1.26,
-   "awayXg": 1.18
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881243,
@@ -2044,8 +2044,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 1,
-   "homeXg": 4.58,
-   "awayXg": 1.09
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881247,
@@ -2064,8 +2064,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 1.98,
-   "awayXg": 1.49
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881248,
@@ -2084,8 +2084,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 3,
-   "homeXg": 1.26,
-   "awayXg": 2.27
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881250,
@@ -2104,8 +2104,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 2.3,
-   "awayXg": 3.5
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881245,
@@ -2124,8 +2124,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 2.34,
-   "awayXg": 1.06
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5881249,

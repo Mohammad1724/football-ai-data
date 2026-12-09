@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-08T16:54:16Z",
+ "generatedAt": "2026-12-09T19:08:40Z",
  "matches": [
   {
    "id": 5795363,
@@ -2624,8 +2624,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 0,
-   "homeXg": 2.76,
-   "awayXg": 0.65
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795545,
@@ -2644,8 +2644,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 2,
-   "homeXg": 1.46,
-   "awayXg": 0.82
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795546,
@@ -2664,8 +2664,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 3,
-   "homeXg": 1.96,
-   "awayXg": 0.62
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795550,
@@ -2684,8 +2684,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 1.14,
-   "awayXg": 0.44
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795551,
@@ -2704,8 +2704,8 @@
    },
    "homeGoals": 3,
    "awayGoals": 1,
-   "homeXg": 2.21,
-   "awayXg": 1.18
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795553,
@@ -2724,8 +2724,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 1.66,
-   "awayXg": 1.56
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795547,
@@ -2744,8 +2744,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 2.22,
-   "awayXg": 2.37
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795549,

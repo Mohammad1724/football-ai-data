@@ -5,7 +5,7 @@
   "fotmobId": 42,
   "name": "Champions League"
  },
- "generatedAt": "2026-12-08T16:54:20Z",
+ "generatedAt": "2026-12-09T19:08:44Z",
  "matches": [
   {
    "id": 6106404,
@@ -1806,6 +1806,186 @@
    "awayGoals": 2,
    "homeXg": null,
    "awayXg": null
+  },
+  {
+   "id": 6106419,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T17:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8478",
+    "name": "Viking",
+    "shortName": "Viking"
+   },
+   "away": {
+    "teamId": "10235",
+    "name": "Feyenoord",
+    "shortName": "Feyenoord"
+   },
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "homeXg": 2.79,
+   "awayXg": 2.15
+  },
+  {
+   "id": 6106329,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T17:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10205",
+    "name": "Villarreal",
+    "shortName": "Villarreal"
+   },
+   "away": {
+    "teamId": "951893",
+    "name": "Sabah FK",
+    "shortName": "Sabah FK"
+   },
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "homeXg": 4.57,
+   "awayXg": 1.32
+  },
+  {
+   "id": 6106403,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8563",
+    "name": "AEK Athens",
+    "shortName": "AEK Athens"
+   },
+   "away": {
+    "teamId": "8637",
+    "name": "Galatasaray",
+    "shortName": "Galatasaray"
+   },
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "homeXg": 2.53,
+   "awayXg": 1.32
+  },
+  {
+   "id": 6106282,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10252",
+    "name": "Aston Villa",
+    "shortName": "Aston Villa"
+   },
+   "away": {
+    "teamId": "9847",
+    "name": "PSG",
+    "shortName": "PSG"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 1.74,
+   "awayXg": 1.84
+  },
+  {
+   "id": 6106262,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8634",
+    "name": "Barcelona",
+    "shortName": "Barcelona"
+   },
+   "away": {
+    "teamId": "8456",
+    "name": "Man City",
+    "shortName": "Man City"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 1.34,
+   "awayXg": 1.01
+  },
+  {
+   "id": 6106241,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9823",
+    "name": "Bayern München",
+    "shortName": "Bayern München"
+   },
+   "away": {
+    "teamId": "7787",
+    "name": "Slavia Prague",
+    "shortName": "Slavia Prague"
+   },
+   "homeGoals": 3,
+   "awayGoals": 5,
+   "homeXg": 1.65,
+   "awayXg": 0.93
+  },
+  {
+   "id": 6106292,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10260",
+    "name": "Man United",
+    "shortName": "Man United"
+   },
+   "away": {
+    "teamId": "178475",
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 1.26,
+   "awayXg": 2.32
+  },
+  {
+   "id": 6106275,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8686",
+    "name": "Roma",
+    "shortName": "Roma"
+   },
+   "away": {
+    "teamId": "9768",
+    "name": "Sporting CP",
+    "shortName": "Sporting CP"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 0.9,
+   "awayXg": 1.38
+  },
+  {
+   "id": 6106319,
+   "date": "2026-12-08",
+   "kickoffUtc": "2026-12-08T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9875",
+    "name": "Napoli",
+    "shortName": "Napoli"
+   },
+   "away": {
+    "teamId": "8342",
+    "name": "Club Brugge",
+    "shortName": "Club Brugge"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 2.04,
+   "awayXg": 1.35
   }
  ]
 }
