@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-09T19:08:40Z",
+ "generatedAt": "2026-12-10T21:02:06Z",
  "matches": [
   {
    "id": 5795363,
@@ -2764,8 +2764,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 2.57,
-   "awayXg": 1.63
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795552,
@@ -2784,8 +2784,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 1,
-   "homeXg": 1.28,
-   "awayXg": 1.02
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5795554,
@@ -2804,8 +2804,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 1.51,
-   "awayXg": 0.92
+   "homeXg": null,
+   "awayXg": null
   }
  ]
 }

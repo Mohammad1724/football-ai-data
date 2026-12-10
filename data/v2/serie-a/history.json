@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-09T19:08:42Z",
+ "generatedAt": "2026-12-10T21:02:08Z",
  "matches": [
   {
    "id": 5749645,
@@ -2704,8 +2704,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 0.84,
-   "awayXg": 1.43
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749776,
@@ -2724,8 +2724,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 1.1,
-   "awayXg": 1.98
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749775,
@@ -2744,8 +2744,8 @@
    },
    "homeGoals": 4,
    "awayGoals": 0,
-   "homeXg": 1.24,
-   "awayXg": 0.56
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749770,
@@ -2764,8 +2764,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 0,
-   "homeXg": 1.5,
-   "awayXg": 0.61
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749779,

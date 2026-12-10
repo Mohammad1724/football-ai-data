@@ -5,7 +5,7 @@
   "fotmobId": 42,
   "name": "Champions League"
  },
- "generatedAt": "2026-12-09T19:08:44Z",
+ "generatedAt": "2026-12-10T21:02:09Z",
  "matches": [
   {
    "id": 6106404,
@@ -1986,6 +1986,186 @@
    "awayGoals": 1,
    "homeXg": 2.04,
    "awayXg": 1.35
+  },
+  {
+   "id": 6106301,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T17:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8603",
+    "name": "Real Betis",
+    "shortName": "Real Betis"
+   },
+   "away": {
+    "teamId": "10171",
+    "name": "Como",
+    "shortName": "Como"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 0.36,
+   "awayXg": 0.82
+  },
+  {
+   "id": 6106395,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T17:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "6019",
+    "name": "Slovan Bratislava",
+    "shortName": "Slovan Bratislava"
+   },
+   "away": {
+    "teamId": "9728",
+    "name": "Shakhtar Donetsk",
+    "shortName": "Shakhtar Donetsk"
+   },
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "homeXg": 0.51,
+   "awayXg": 2.29
+  },
+  {
+   "id": 6106258,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9825",
+    "name": "Arsenal",
+    "shortName": "Arsenal"
+   },
+   "away": {
+    "teamId": "8633",
+    "name": "Real Madrid",
+    "shortName": "Real Madrid"
+   },
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "homeXg": 1.32,
+   "awayXg": 2.1
+  },
+  {
+   "id": 6106270,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9789",
+    "name": "Dortmund",
+    "shortName": "Dortmund"
+   },
+   "away": {
+    "teamId": "8636",
+    "name": "Inter",
+    "shortName": "Inter"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 1.89,
+   "awayXg": 1.73
+  },
+  {
+   "id": 6106407,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9977",
+    "name": "LASK",
+    "shortName": "LASK"
+   },
+   "away": {
+    "teamId": "8695",
+    "name": "Fenerbahçe",
+    "shortName": "Fenerbahçe"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 1.94,
+   "awayXg": 2.45
+  },
+  {
+   "id": 6106415,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8588",
+    "name": "Lens",
+    "shortName": "Lens"
+   },
+   "away": {
+    "teamId": "8402",
+    "name": "Bodø/Glimt",
+    "shortName": "Bodø/Glimt"
+   },
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "homeXg": 1.95,
+   "awayXg": 0.84
+  },
+  {
+   "id": 6106247,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8650",
+    "name": "Liverpool",
+    "shortName": "Liverpool"
+   },
+   "away": {
+    "teamId": "9773",
+    "name": "FC Porto",
+    "shortName": "FC Porto"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 2.14,
+   "awayXg": 1.47
+  },
+  {
+   "id": 6106302,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8640",
+    "name": "PSV Eindhoven",
+    "shortName": "PSV Eindhoven"
+   },
+   "away": {
+    "teamId": "9906",
+    "name": "Atlético Madrid",
+    "shortName": "Atlético Madrid"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 0.86,
+   "awayXg": 2.09
+  },
+  {
+   "id": 6106399,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10269",
+    "name": "VfB Stuttgart",
+    "shortName": "VfB Stuttgart"
+   },
+   "away": {
+    "teamId": "8639",
+    "name": "Lille",
+    "shortName": "Lille"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 0.85,
+   "awayXg": 1.06
   }
  ]
 }

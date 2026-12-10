@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-09T19:08:45Z",
+ "generatedAt": "2026-12-10T21:02:10Z",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-16"
+  "from": "2026-12-07",
+  "to": "2026-12-17"
  },
  "features": {
   "xg": false,
@@ -19,25 +19,6 @@
   "formationsPublished": false
  },
  "fixtures": [
-  {
-   "id": 1000023155,
-   "kickoffUtc": "2026-12-06T13:00:00Z",
-   "status": "finished",
-   "round": null,
-   "home": {
-    "teamId": "101623",
-    "name": "Fajr Sepasi",
-    "shortName": "Fajr Sepasi"
-   },
-   "away": {
-    "teamId": "394619",
-    "name": "Esteghlal Kh",
-    "shortName": "Esteghlal Kh"
-   },
-   "homeScore": 2,
-   "awayScore": 2,
-   "minute": null
-  },
   {
    "id": 1000022007,
    "kickoffUtc": "2026-12-12T12:45:00Z",
@@ -90,6 +71,63 @@
     "teamId": "389880",
     "name": "Gol Gohar",
     "shortName": "Gol Gohar"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023156,
+   "kickoffUtc": "2026-12-17T11:30:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "176352",
+    "name": "Tractor",
+    "shortName": "Tractor"
+   },
+   "away": {
+    "teamId": "392200",
+    "name": "Nassaji",
+    "shortName": "Nassaji"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023157,
+   "kickoffUtc": "2026-12-17T13:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "1303998",
+    "name": "Shams Azar",
+    "shortName": "Shams Azar"
+   },
+   "away": {
+    "teamId": "961464",
+    "name": "Mes Shahr Babak",
+    "shortName": "Mes Shahr Babak"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023158,
+   "kickoffUtc": "2026-12-17T13:30:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "101611",
+    "name": "Sepahan",
+    "shortName": "Sepahan"
+   },
+   "away": {
+    "teamId": "664861",
+    "name": "Aluminium",
+    "shortName": "Aluminium"
    },
    "homeScore": null,
    "awayScore": null,
@@ -332,51 +370,5 @@
    "points": 7
   }
  ],
- "details": {
-  "1000023155": {
-   "matchId": 1000023155,
-   "homeXg": null,
-   "awayXg": null,
-   "lineups": null,
-   "unavailable": null,
-   "events": [
-    {
-     "minute": 20,
-     "type": "goal",
-     "team": "home",
-     "player": "Hossein Shahabi",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 0
-    },
-    {
-     "minute": 51,
-     "type": "goal",
-     "team": "home",
-     "player": "Mohammad Amin Rezaei",
-     "assist": null,
-     "homeScore": 1,
-     "awayScore": 1
-    },
-    {
-     "minute": 90,
-     "type": "goal",
-     "team": "away",
-     "player": "Abolfazl Soleimani",
-     "assist": null,
-     "homeScore": 2,
-     "awayScore": 1
-    },
-    {
-     "minute": "90+3",
-     "type": "goal",
-     "team": "away",
-     "player": "Seyed Majid Nasiri",
-     "assist": null,
-     "homeScore": 3,
-     "awayScore": 1
-    }
-   ]
-  }
- }
+ "details": {}
 }

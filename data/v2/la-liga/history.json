@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-09T19:08:41Z",
+ "generatedAt": "2026-12-10T21:02:07Z",
  "matches": [
   {
    "id": 5868011,
@@ -2944,8 +2944,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 1.59,
-   "awayXg": 1.32
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868152,
@@ -2964,8 +2964,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 1.01,
-   "awayXg": 0.76
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868155,
@@ -2984,8 +2984,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 3,
-   "homeXg": 1.29,
-   "awayXg": 2.11
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868153,
@@ -3004,8 +3004,8 @@
    },
    "homeGoals": 5,
    "awayGoals": 6,
-   "homeXg": 3.35,
-   "awayXg": 1.84
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868159,
@@ -3026,6 +3026,26 @@
    "awayGoals": 1,
    "homeXg": 2.35,
    "awayXg": 0.37
+  },
+  {
+   "id": 5868088,
+   "date": "2026-12-09",
+   "kickoffUtc": "2026-12-09T19:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8370",
+    "name": "Rayo Vallecano",
+    "shortName": "Rayo Vallecano"
+   },
+   "away": {
+    "teamId": "8315",
+    "name": "Athletic Club",
+    "shortName": "Athletic Club"
+   },
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "homeXg": 0.81,
+   "awayXg": 2.0
   }
  ]
 }
