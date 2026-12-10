@@ -1,23 +1,5 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-09T13:34:36Z",
- "matches": [
-  {
-   "id": 5868088,
-   "leagueSlug": "la-liga",
-   "kickoffUtc": "2026-12-09T19:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
-   "home": {
-    "teamId": 8370,
-    "name": "Rayo Vallecano"
-   },
-   "away": {
-    "teamId": 8315,
-    "name": "Athletic Club"
-   },
-   "homeScore": null,
-   "awayScore": null
-  }
- ]
+ "generatedAt": "2026-12-10T04:31:32Z",
+ "matches": []
 }
