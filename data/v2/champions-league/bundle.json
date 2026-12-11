@@ -7,10 +7,10 @@
   "country": "EUR",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-10T21:02:09Z",
+ "generatedAt": "2026-12-11T22:06:12Z",
  "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-17"
+  "from": "2026-12-08",
+  "to": "2026-12-18"
  },
  "features": {
   "xg": true,
@@ -1613,7 +1613,7 @@
       },
       {
        "playerId": 688887,
-       "name": "Aleksey Isaev",
+       "name": "Aleksey İsayev",
        "shirtNumber": "10",
        "positionId": 2
       },
@@ -5418,32 +5418,11 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 427438,
-      "name": "Héctor Bellerín",
-      "reason": null
-     },
-     {
-      "playerId": 604126,
-      "name": "Giovani Lo Celso",
-      "reason": null
-     }
-    ],
+    "home": [],
     "away": [
      {
       "playerId": 1988949,
       "name": "Riccardo Cassano",
-      "reason": null
-     },
-     {
-      "playerId": 1624039,
-      "name": "Jesús Rodríguez",
-      "reason": null
-     },
-     {
-      "playerId": 638090,
-      "name": "Luis Milla",
       "reason": null
      },
      {
@@ -5937,40 +5916,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1614857,
-      "name": "Alasana Yirajang",
-      "reason": null
-     },
-     {
-      "playerId": 949092,
-      "name": "Alen Mustafić",
-      "reason": null
-     },
-     {
-      "playerId": 338136,
-      "name": "Andraž Šporar",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 844186,
-      "name": "Pedrinho",
-      "reason": null
-     },
-     {
-      "playerId": 1389450,
-      "name": "Eguinaldo",
-      "reason": null
-     },
-     {
-      "playerId": 1483508,
-      "name": "Kauã Elias",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {
@@ -6414,30 +6361,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1031325,
-      "name": "Martín Zubimendi",
-      "reason": null
-     },
-     {
-      "playerId": 961995,
-      "name": "Bukayo Saka",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 1580528,
-      "name": "Raúl Asencio",
-      "reason": null
-     },
-     {
-      "playerId": 895362,
-      "name": "Rodrygo",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {
@@ -6911,65 +6836,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 664970,
-      "name": "Waldemar Anton",
-      "reason": null
-     },
-     {
-      "playerId": 1209228,
-      "name": "Daniel Svensson",
-      "reason": null
-     },
-     {
-      "playerId": 1536436,
-      "name": "Konstantinos Karetsas",
-      "reason": null
-     },
-     {
-      "playerId": 1636870,
-      "name": "Justin Lerma",
-      "reason": null
-     },
-     {
-      "playerId": 1215014,
-      "name": "Giannis Konstantelias",
-      "reason": null
-     },
-     {
-      "playerId": 307021,
-      "name": "Emre Can",
-      "reason": null
-     },
-     {
-      "playerId": 1845173,
-      "name": "Luca Reggiani",
-      "reason": null
-     },
-     {
-      "playerId": 1761151,
-      "name": "Samuele Inácio",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 805451,
-      "name": "Alessandro Bastoni",
-      "reason": null
-     },
-     {
-      "playerId": 940829,
-      "name": "Carlos Augusto",
-      "reason": null
-     },
-     {
-      "playerId": 304733,
-      "name": "Hakan Çalhanoğlu",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {
@@ -7422,35 +7290,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1156883,
-      "name": "Lukas Jungwirth",
-      "reason": null
-     },
-     {
-      "playerId": 1667728,
-      "name": "Ramiz Harakaté",
-      "reason": null
-     },
-     {
-      "playerId": 688449,
-      "name": "Andrés Andrade",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 1537000,
-      "name": "Amara Diouf",
-      "reason": null
-     },
-     {
-      "playerId": 498033,
-      "name": "Marco Asensio",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {
@@ -7924,30 +7765,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1053713,
-      "name": "Maik Nawrocki",
-      "reason": null
-     },
-     {
-      "playerId": 637746,
-      "name": "Odsonne Édouard",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 632870,
-      "name": "Håkon Evjen",
-      "reason": null
-     },
-     {
-      "playerId": 954167,
-      "name": "August Mikkelsen",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {
@@ -8400,39 +8219,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1113690,
-      "name": "Conor Bradley",
-      "reason": null
-     },
-     {
-      "playerId": 1609209,
-      "name": "Giovanni Leoni",
-      "reason": null
-     },
-     {
-      "playerId": 956683,
-      "name": "Ryan Gravenberch",
-      "reason": null
-     },
-     {
-      "playerId": 1197030,
-      "name": "Hugo Ekitiké",
-      "reason": null
-     }
-    ],
+    "home": [],
     "away": [
-     {
-      "playerId": 165823,
-      "name": "Chris Smalling",
-      "reason": null
-     },
-     {
-      "playerId": 1285532,
-      "name": "Vasco Sousa",
-      "reason": null
-     },
      {
       "playerId": 954092,
       "name": "Santiago Giménez",
@@ -8924,52 +8712,11 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 1237425,
-      "name": "Adamo Nagalo",
-      "reason": null
-     },
-     {
-      "playerId": 294859,
-      "name": "Alassane Pléa",
-      "reason": null
-     },
-     {
-      "playerId": 772104,
-      "name": "Jerdy Schouten",
-      "reason": null
-     },
-     {
-      "playerId": 873556,
-      "name": "Mauro Júnior",
-      "reason": null
-     },
-     {
-      "playerId": 1393117,
-      "name": "Sami Ouaissa",
-      "reason": null
-     },
-     {
-      "playerId": 1035643,
-      "name": "Sven Mijnans",
-      "reason": null
-     }
-    ],
+    "home": [],
     "away": [
      {
       "playerId": 1842329,
       "name": "Jorge Domínguez",
-      "reason": null
-     },
-     {
-      "playerId": 690516,
-      "name": "Ademola Lookman",
-      "reason": null
-     },
-     {
-      "playerId": 440330,
-      "name": "Alexander Sørloth",
       "reason": null
      }
     ]
@@ -9422,45 +9169,8 @@
     }
    },
    "unavailable": {
-    "home": [
-     {
-      "playerId": 614384,
-      "name": "Maximilian Mittelstädt",
-      "reason": null
-     },
-     {
-      "playerId": 1434478,
-      "name": "Justin Diehl",
-      "reason": null
-     },
-     {
-      "playerId": 867080,
-      "name": "Jeff Chabot",
-      "reason": null
-     },
-     {
-      "playerId": 1793638,
-      "name": "Yanik Spalt",
-      "reason": null
-     }
-    ],
-    "away": [
-     {
-      "playerId": 1421275,
-      "name": "Hamza Igamane",
-      "reason": null
-     },
-     {
-      "playerId": 1070617,
-      "name": "Tanguy Nianzou",
-      "reason": null
-     },
-     {
-      "playerId": 1397857,
-      "name": "Tiago Santos",
-      "reason": null
-     }
-    ]
+    "home": [],
+    "away": []
    },
    "events": [
     {

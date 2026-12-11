@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-10T21:02:09Z",
+ "generatedAt": "2026-12-11T22:06:11Z",
  "matches": [
   {
    "id": 5881143,
@@ -2166,6 +2166,26 @@
    "awayGoals": 2,
    "homeXg": null,
    "awayXg": null
+  },
+  {
+   "id": 5881254,
+   "date": "2026-12-11",
+   "kickoffUtc": "2026-12-11T19:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9790",
+    "name": "Hamburger SV",
+    "shortName": "Hamburger SV"
+   },
+   "away": {
+    "teamId": "10189",
+    "name": "Schalke 04",
+    "shortName": "Schalke 04"
+   },
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "homeXg": 1.03,
+   "awayXg": 1.74
   }
  ]
 }

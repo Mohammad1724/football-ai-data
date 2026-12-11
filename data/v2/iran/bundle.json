@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-10T21:02:10Z",
+ "generatedAt": "2026-12-11T22:06:13Z",
  "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-17"
+  "from": "2026-12-08",
+  "to": "2026-12-18"
  },
  "features": {
   "xg": false,
@@ -128,6 +128,82 @@
     "teamId": "664861",
     "name": "Aluminium",
     "shortName": "Aluminium"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023159,
+   "kickoffUtc": "2026-12-18T12:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "664862",
+    "name": "Kheybar",
+    "shortName": "Kheybar"
+   },
+   "away": {
+    "teamId": "101612",
+    "name": "Malavan",
+    "shortName": "Malavan"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023160,
+   "kickoffUtc": "2026-12-18T12:45:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "1396532",
+    "name": "Chadormalu Ardakan SC",
+    "shortName": "Chadormalu Ardakan SC"
+   },
+   "away": {
+    "teamId": "101619",
+    "name": "Paykan",
+    "shortName": "Paykan"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023161,
+   "kickoffUtc": "2026-12-18T12:45:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "101614",
+    "name": "Esteghlal",
+    "shortName": "Esteghlal"
+   },
+   "away": {
+    "teamId": "101623",
+    "name": "Fajr Sepasi",
+    "shortName": "Fajr Sepasi"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023162,
+   "kickoffUtc": "2026-12-18T13:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "394619",
+    "name": "Esteghlal Kh",
+    "shortName": "Esteghlal Kh"
+   },
+   "away": {
+    "teamId": "139914",
+    "name": "Foolad",
+    "shortName": "Foolad"
    },
    "homeScore": null,
    "awayScore": null,

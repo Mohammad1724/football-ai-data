@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-10T21:02:08Z",
+ "generatedAt": "2026-12-11T22:06:10Z",
  "matches": [
   {
    "id": 5749645,
@@ -2784,8 +2784,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 3.54,
-   "awayXg": 0.76
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5749772,
@@ -2804,8 +2804,28 @@
    },
    "homeGoals": 3,
    "awayGoals": 1,
-   "homeXg": 3.2,
-   "awayXg": 0.23
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 5749789,
+   "date": "2026-12-11",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8600",
+    "name": "Udinese",
+    "shortName": "Udinese"
+   },
+   "away": {
+    "teamId": "9891",
+    "name": "Frosinone",
+    "shortName": "Frosinone"
+   },
+   "homeGoals": 2,
+   "awayGoals": 3,
+   "homeXg": 1.08,
+   "awayXg": 2.09
   }
  ]
 }

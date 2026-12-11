@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-10T21:02:07Z",
+ "generatedAt": "2026-12-11T22:06:09Z",
  "matches": [
   {
    "id": 5868011,
@@ -3024,8 +3024,8 @@
    },
    "homeGoals": 6,
    "awayGoals": 1,
-   "homeXg": 2.35,
-   "awayXg": 0.37
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868088,
@@ -3046,6 +3046,26 @@
    "awayGoals": 5,
    "homeXg": 0.81,
    "awayXg": 2.0
+  },
+  {
+   "id": 5868164,
+   "date": "2026-12-11",
+   "kickoffUtc": "2026-12-11T20:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10268",
+    "name": "Elche",
+    "shortName": "Elche"
+   },
+   "away": {
+    "teamId": "8302",
+    "name": "Sevilla",
+    "shortName": "Sevilla"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 0.96,
+   "awayXg": 0.52
   }
  ]
 }
