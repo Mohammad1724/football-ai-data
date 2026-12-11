@@ -1,5 +1,74 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-10T20:07:02Z",
- "matches": []
+ "generatedAt": "2026-12-11T10:09:10Z",
+ "matches": [
+  {
+   "id": 5881254,
+   "leagueSlug": "bundesliga",
+   "kickoffUtc": "2026-12-11T19:30:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 9790,
+    "name": "Hamburger SV"
+   },
+   "away": {
+    "teamId": 10189,
+    "name": "Schalke 04"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5749789,
+   "leagueSlug": "serie-a",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8600,
+    "name": "Udinese"
+   },
+   "away": {
+    "teamId": 9891,
+    "name": "Frosinone"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5803019,
+   "leagueSlug": "ligue-1",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 8583,
+    "name": "Auxerre"
+   },
+   "away": {
+    "teamId": 9941,
+    "name": "Toulouse"
+   },
+   "homeScore": null,
+   "awayScore": null
+  },
+  {
+   "id": 5868164,
+   "leagueSlug": "la-liga",
+   "kickoffUtc": "2026-12-11T20:00:00.000Z",
+   "status": "upcoming",
+   "minute": null,
+   "home": {
+    "teamId": 10268,
+    "name": "Elche"
+   },
+   "away": {
+    "teamId": 8302,
+    "name": "Sevilla"
+   },
+   "homeScore": null,
+   "awayScore": null
+  }
+ ]
 }
