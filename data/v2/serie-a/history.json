@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-11T22:06:10Z",
+ "generatedAt": "2026-12-12T20:52:18Z",
  "matches": [
   {
    "id": 5749645,
@@ -2810,7 +2810,7 @@
   {
    "id": 5749789,
    "date": "2026-12-11",
-   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "kickoffUtc": "2026-12-11T19:45:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8600",
@@ -2824,8 +2824,48 @@
    },
    "homeGoals": 2,
    "awayGoals": 3,
-   "homeXg": 1.08,
-   "awayXg": 2.09
+   "homeXg": 1.17,
+   "awayXg": 2.05
+  },
+  {
+   "id": 5749781,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8529",
+    "name": "Cagliari",
+    "shortName": "Cagliari"
+   },
+   "away": {
+    "teamId": "7881",
+    "name": "Venezia",
+    "shortName": "Venezia"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 1.18,
+   "awayXg": 0.44
+  },
+  {
+   "id": 5749786,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T17:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9888",
+    "name": "Lecce",
+    "shortName": "Lecce"
+   },
+   "away": {
+    "teamId": "7943",
+    "name": "Sassuolo",
+    "shortName": "Sassuolo"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 0.78,
+   "awayXg": 1.25
   }
  ]
 }

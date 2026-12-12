@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-11T22:06:13Z",
+ "generatedAt": "2026-12-12T20:52:20Z",
  "window": {
-  "from": "2026-12-08",
-  "to": "2026-12-18"
+  "from": "2026-12-09",
+  "to": "2026-12-19"
  },
  "features": {
   "xg": false,
@@ -21,8 +21,8 @@
  "fixtures": [
   {
    "id": 1000022007,
-   "kickoffUtc": "2026-12-12T12:45:00Z",
-   "status": "upcoming",
+   "kickoffUtc": "2026-12-12T12:45:00.000Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101614",
@@ -34,14 +34,14 @@
     "name": "Shams Azar",
     "shortName": "Shams Azar"
    },
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 2,
+   "awayScore": 0,
    "minute": null
   },
   {
    "id": 1000022002,
-   "kickoffUtc": "2026-12-12T13:00:00Z",
-   "status": "upcoming",
+   "kickoffUtc": "2026-12-12T13:00:00.000Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101623",
@@ -53,8 +53,8 @@
     "name": "Tractor",
     "shortName": "Tractor"
    },
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 0,
+   "awayScore": 0,
    "minute": null
   },
   {
@@ -208,6 +208,44 @@
    "homeScore": null,
    "awayScore": null,
    "minute": null
+  },
+  {
+   "id": 1000023163,
+   "kickoffUtc": "2026-12-19T12:45:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "389880",
+    "name": "Gol Gohar",
+    "shortName": "Gol Gohar"
+   },
+   "away": {
+    "teamId": "101610",
+    "name": "Persepolis",
+    "shortName": "Persepolis"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
+   "id": 1000023164,
+   "kickoffUtc": "2026-12-19T13:00:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "101624",
+    "name": "Sanat-Naft",
+    "shortName": "Sanat-Naft"
+   },
+   "away": {
+    "teamId": "101618",
+    "name": "Zob Ahan",
+    "shortName": "Zob Ahan"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
   }
  ],
  "table": [
@@ -241,14 +279,14 @@
    "position": 3,
    "teamId": 101614,
    "name": "Esteghlal",
-   "played": 13,
-   "won": 7,
+   "played": 14,
+   "won": 8,
    "drawn": 6,
    "lost": 0,
-   "goalsFor": 17,
+   "goalsFor": 19,
    "goalsAgainst": 6,
-   "goalDifference": 11,
-   "points": 27
+   "goalDifference": 13,
+   "points": 30
   },
   {
    "position": 4,
@@ -267,17 +305,30 @@
    "position": 5,
    "teamId": 176352,
    "name": "Tractor",
-   "played": 13,
+   "played": 14,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 3,
    "goalsFor": 14,
    "goalsAgainst": 7,
    "goalDifference": 7,
-   "points": 24
+   "points": 25
   },
   {
    "position": 6,
+   "teamId": 101623,
+   "name": "Fajr Sepasi",
+   "played": 15,
+   "won": 4,
+   "drawn": 9,
+   "lost": 2,
+   "goalsFor": 16,
+   "goalsAgainst": 17,
+   "goalDifference": -1,
+   "points": 21
+  },
+  {
+   "position": 7,
    "teamId": 664861,
    "name": "Aluminium Arak",
    "played": 15,
@@ -287,19 +338,6 @@
    "goalsFor": 14,
    "goalsAgainst": 11,
    "goalDifference": 3,
-   "points": 20
-  },
-  {
-   "position": 7,
-   "teamId": 101623,
-   "name": "Fajr Sepasi",
-   "played": 14,
-   "won": 4,
-   "drawn": 8,
-   "lost": 2,
-   "goalsFor": 16,
-   "goalsAgainst": 17,
-   "goalDifference": -1,
    "points": 20
   },
   {
@@ -423,13 +461,13 @@
    "position": 17,
    "teamId": 1303998,
    "name": "Shams Azar Qazvin",
-   "played": 14,
+   "played": 15,
    "won": 2,
    "drawn": 4,
-   "lost": 8,
+   "lost": 9,
    "goalsFor": 9,
-   "goalsAgainst": 18,
-   "goalDifference": -9,
+   "goalsAgainst": 20,
+   "goalDifference": -11,
    "points": 10
   },
   {
@@ -446,5 +484,345 @@
    "points": 7
   }
  ],
- "details": {}
+ "details": {
+  "1000022007": {
+   "matchId": 1000022007,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": {
+    "home": {
+     "formation": "4-4-2",
+     "formationSource": "derived",
+     "coach": "Sohrab Bakhtiarizadeh",
+     "starters": [
+      {
+       "playerId": 1580226,
+       "name": "Abolfazl Zamani",
+       "shirtNumber": "15",
+       "positionId": 2
+      },
+      {
+       "playerId": 1480706,
+       "name": "Saeid Saharkhizan",
+       "shirtNumber": "11",
+       "positionId": 3
+      },
+      {
+       "playerId": 1344223,
+       "name": "Mohammadhossein Eslami",
+       "shirtNumber": "80",
+       "positionId": 2
+      },
+      {
+       "playerId": 848316,
+       "name": "Aref Aghasi",
+       "shirtNumber": "33",
+       "positionId": 1
+      },
+      {
+       "playerId": 643624,
+       "name": "Rustamjon Ashurmatov",
+       "shirtNumber": "5",
+       "positionId": 1
+      },
+      {
+       "playerId": 1583232,
+       "name": "Amirmohammad Razzaghinia",
+       "shirtNumber": "8",
+       "positionId": 2
+      },
+      {
+       "playerId": 900740,
+       "name": "Habib Far Abbasi",
+       "shirtNumber": "76",
+       "positionId": 0
+      },
+      {
+       "playerId": 637760,
+       "name": "Jasir Asani",
+       "shirtNumber": "7",
+       "positionId": 3
+      },
+      {
+       "playerId": 1221526,
+       "name": "Saleh Hardani",
+       "shirtNumber": "2",
+       "positionId": 1
+      },
+      {
+       "playerId": 1580560,
+       "name": "Esmaeil Gholizadeh",
+       "shirtNumber": "87",
+       "positionId": 2
+      },
+      {
+       "playerId": 1228981,
+       "name": "Saman Fallah",
+       "shirtNumber": "6",
+       "positionId": 1
+      }
+     ],
+     "substitutes": null
+    },
+    "away": {
+     "formation": "2-4-4",
+     "formationSource": "derived",
+     "coach": "Vouria Ghafoori",
+     "starters": [
+      {
+       "playerId": 1164436,
+       "name": "Mehdi Mamizadeh",
+       "shirtNumber": "11",
+       "positionId": 3
+      },
+      {
+       "playerId": 1713530,
+       "name": "Reza Fazooni",
+       "shirtNumber": "7",
+       "positionId": 3
+      },
+      {
+       "playerId": 1793826,
+       "name": "Mohammadmehdi Mansouri",
+       "shirtNumber": "16",
+       "positionId": 3
+      },
+      {
+       "playerId": 867621,
+       "name": "Saber Hardani",
+       "shirtNumber": "32",
+       "positionId": 2
+      },
+      {
+       "playerId": 1793770,
+       "name": "Adib Zarei",
+       "shirtNumber": "49",
+       "positionId": 0
+      },
+      {
+       "playerId": 1828028,
+       "name": "Sina Moazemitabar",
+       "shirtNumber": "71",
+       "positionId": 2
+      },
+      {
+       "playerId": 1573168,
+       "name": "Mohammadreza Rezaei",
+       "shirtNumber": "4",
+       "positionId": 1
+      },
+      {
+       "playerId": 1543613,
+       "name": "Mohammad Milad Sourgi",
+       "shirtNumber": "48",
+       "positionId": 3
+      },
+      {
+       "playerId": 1209908,
+       "name": "Amir Taher",
+       "shirtNumber": "30",
+       "positionId": 1
+      },
+      {
+       "playerId": 1793791,
+       "name": "Ali Hosseinzadeh",
+       "shirtNumber": "8",
+       "positionId": 2
+      },
+      {
+       "playerId": 0,
+       "name": "Amirreza Karami Chameh",
+       "shirtNumber": "19",
+       "positionId": 2
+      }
+     ],
+     "substitutes": null
+    }
+   },
+   "unavailable": {
+    "home": [],
+    "away": []
+   },
+   "events": [
+    {
+     "minute": 4,
+     "type": "goal",
+     "team": "home",
+     "player": "Saeid Saharkhizan",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    },
+    {
+     "minute": 83,
+     "type": "goal",
+     "team": "home",
+     "player": "Esmaeil Gholizadeh",
+     "assist": null,
+     "homeScore": 2,
+     "awayScore": 0
+    }
+   ]
+  },
+  "1000022002": {
+   "matchId": 1000022002,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": {
+    "home": {
+     "formation": "4-3-3",
+     "formationSource": "derived",
+     "coach": "Mehdi Rajabzadeh",
+     "starters": [
+      {
+       "playerId": 1324735,
+       "name": "Meysam Moradi",
+       "shirtNumber": "11",
+       "positionId": 1
+      },
+      {
+       "playerId": 872677,
+       "name": "Ali Helichi",
+       "shirtNumber": "3",
+       "positionId": 1
+      },
+      {
+       "playerId": 511398,
+       "name": "Mehdi Sharifi",
+       "shirtNumber": "9",
+       "positionId": 3
+      },
+      {
+       "playerId": 1118476,
+       "name": "Shahin Tavakoli",
+       "shirtNumber": "14",
+       "positionId": 1
+      },
+      {
+       "playerId": 505998,
+       "name": "Ehsan Pahlavan",
+       "shirtNumber": "7",
+       "positionId": 2
+      },
+      {
+       "playerId": 820185,
+       "name": "Saeid Mehri",
+       "shirtNumber": "4",
+       "positionId": 2
+      },
+      {
+       "playerId": 1280827,
+       "name": "Seyed Majid Nasiri",
+       "shirtNumber": "5",
+       "positionId": 1
+      },
+      {
+       "playerId": 900169,
+       "name": "Masoud Rigi",
+       "shirtNumber": "6",
+       "positionId": 2
+      },
+      {
+       "playerId": 867592,
+       "name": "Ali Gholamzadeh",
+       "shirtNumber": "1",
+       "positionId": 0
+      },
+      {
+       "playerId": 1307756,
+       "name": "Hossein Shahabi",
+       "shirtNumber": "17",
+       "positionId": 3
+      },
+      {
+       "playerId": 1213526,
+       "name": "Soheil Fadakar",
+       "shirtNumber": "77",
+       "positionId": 3
+      }
+     ],
+     "substitutes": null
+    },
+    "away": {
+     "formation": "5-2-3",
+     "formationSource": "derived",
+     "coach": "Javad Nekounam",
+     "starters": [
+      {
+       "playerId": 1324690,
+       "name": "Parsa Jafari",
+       "shirtNumber": "81",
+       "positionId": 0
+      },
+      {
+       "playerId": 511397,
+       "name": "Shoja Khalilzadeh",
+       "shirtNumber": "3",
+       "positionId": 1
+      },
+      {
+       "playerId": 825189,
+       "name": "Milad Zakipour",
+       "shirtNumber": "4",
+       "positionId": 1
+      },
+      {
+       "playerId": 1031319,
+       "name": "Amirhossein Hosseinzadeh",
+       "shirtNumber": "99",
+       "positionId": 3
+      },
+      {
+       "playerId": 619697,
+       "name": "Odildzhon Khamrobekov",
+       "shirtNumber": "5",
+       "positionId": 2
+      },
+      {
+       "playerId": 641121,
+       "name": "Shahriar Moghanlou",
+       "shirtNumber": "70",
+       "positionId": 3
+      },
+      {
+       "playerId": 541552,
+       "name": "Tibor Halilović",
+       "shirtNumber": "7",
+       "positionId": 2
+      },
+      {
+       "playerId": 505278,
+       "name": "Mehdi Shiri",
+       "shirtNumber": "2",
+       "positionId": 1
+      },
+      {
+       "playerId": 504244,
+       "name": "Mohammad Daneshgar",
+       "shirtNumber": "58",
+       "positionId": 1
+      },
+      {
+       "playerId": 1102720,
+       "name": "Mehdi Hashemnejad",
+       "shirtNumber": "20",
+       "positionId": 3
+      },
+      {
+       "playerId": 630478,
+       "name": "Danial Esmaeilifar",
+       "shirtNumber": "11",
+       "positionId": 1
+      }
+     ],
+     "substitutes": null
+    }
+   },
+   "unavailable": {
+    "home": [],
+    "away": []
+   },
+   "events": []
+  }
+ }
 }

@@ -5,7 +5,7 @@
   "fotmobId": 523,
   "name": "Persian Gulf"
  },
- "generatedAt": "2026-12-11T22:06:13Z",
+ "generatedAt": "2026-12-12T20:52:20Z",
  "matches": [
   {
    "id": 1000018829,
@@ -2604,6 +2604,46 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000022007,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T12:45:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101614",
+    "name": "Esteghlal",
+    "shortName": "Esteghlal"
+   },
+   "away": {
+    "teamId": "1303998",
+    "name": "Shams Azar",
+    "shortName": "Shams Azar"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": null,
+   "awayXg": null
+  },
+  {
+   "id": 1000022002,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T13:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "101623",
+    "name": "Fajr Sepasi",
+    "shortName": "Fajr Sepasi"
+   },
+   "away": {
+    "teamId": "176352",
+    "name": "Tractor",
+    "shortName": "Tractor"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
    "homeXg": null,
    "awayXg": null
   }

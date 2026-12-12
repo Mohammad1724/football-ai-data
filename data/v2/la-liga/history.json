@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-11T22:06:09Z",
+ "generatedAt": "2026-12-12T20:52:16Z",
  "matches": [
   {
    "id": 5868011,
@@ -3044,13 +3044,13 @@
    },
    "homeGoals": 0,
    "awayGoals": 5,
-   "homeXg": 0.81,
-   "awayXg": 2.0
+   "homeXg": 0.84,
+   "awayXg": 1.83
   },
   {
    "id": 5868164,
    "date": "2026-12-11",
-   "kickoffUtc": "2026-12-11T20:00:00.000Z",
+   "kickoffUtc": "2026-12-11T20:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "10268",
@@ -3064,8 +3064,68 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 0.96,
-   "awayXg": 0.52
+   "homeXg": 0.94,
+   "awayXg": 0.51
+  },
+  {
+   "id": 5868166,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T13:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8581",
+    "name": "Levante",
+    "shortName": "Levante"
+   },
+   "away": {
+    "teamId": "9866",
+    "name": "Deportivo Alavés",
+    "shortName": "Deportivo Alavés"
+   },
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "homeXg": 2.12,
+   "awayXg": 2.24
+  },
+  {
+   "id": 5868170,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T15:15:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10205",
+    "name": "Villarreal",
+    "shortName": "Villarreal"
+   },
+   "away": {
+    "teamId": "8370",
+    "name": "Rayo Vallecano",
+    "shortName": "Rayo Vallecano"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 1.98,
+   "awayXg": 1.47
+  },
+  {
+   "id": 5868167,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T17:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9864",
+    "name": "Málaga",
+    "shortName": "Málaga"
+   },
+   "away": {
+    "teamId": "8634",
+    "name": "Barcelona",
+    "shortName": "Barcelona"
+   },
+   "homeGoals": 0,
+   "awayGoals": 6,
+   "homeXg": 1.0,
+   "awayXg": 4.41
   }
  ]
 }

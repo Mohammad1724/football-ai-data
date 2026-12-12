@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-11T22:06:09Z",
+ "generatedAt": "2026-12-12T20:52:15Z",
  "matches": [
   {
    "id": 5795363,
@@ -2806,6 +2806,86 @@
    "awayGoals": 1,
    "homeXg": null,
    "awayXg": null
+  },
+  {
+   "id": 5795559,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9879",
+    "name": "Fulham",
+    "shortName": "Fulham"
+   },
+   "away": {
+    "teamId": "9937",
+    "name": "Brentford",
+    "shortName": "Brentford"
+   },
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "homeXg": 2.16,
+   "awayXg": 1.85
+  },
+  {
+   "id": 5795561,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9902",
+    "name": "Ipswich",
+    "shortName": "Ipswich"
+   },
+   "away": {
+    "teamId": "10261",
+    "name": "Newcastle",
+    "shortName": "Newcastle"
+   },
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "homeXg": 0.83,
+   "awayXg": 1.11
+  },
+  {
+   "id": 5795562,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8650",
+    "name": "Liverpool",
+    "shortName": "Liverpool"
+   },
+   "away": {
+    "teamId": "8463",
+    "name": "Leeds",
+    "shortName": "Leeds"
+   },
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "homeXg": 2.4,
+   "awayXg": 1.16
+  },
+  {
+   "id": 5795563,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T17:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8456",
+    "name": "Man City",
+    "shortName": "Man City"
+   },
+   "away": {
+    "teamId": "8455",
+    "name": "Chelsea",
+    "shortName": "Chelsea"
+   },
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "homeXg": 3.41,
+   "awayXg": 1.53
   }
  ]
 }
