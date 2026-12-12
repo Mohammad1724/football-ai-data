@@ -1,12 +1,12 @@
 {
  "contractVersion": 2,
- "generatedAt": "2026-12-12T03:18:52Z",
+ "generatedAt": "2026-12-12T18:33:19Z",
  "matches": [
   {
    "id": 1000022007,
    "leagueSlug": "iran",
    "kickoffUtc": "2026-12-12T12:45:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 101614,
@@ -16,14 +16,14 @@
     "teamId": 1303998,
     "name": "Shams Azar Qazvin"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": 5868166,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-12T13:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8581,
@@ -33,14 +33,14 @@
     "teamId": 9866,
     "name": "Deportivo Alavés"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 3,
+   "awayScore": 3
   },
   {
    "id": 1000022002,
    "leagueSlug": "iran",
    "kickoffUtc": "2026-12-12T13:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 101623,
@@ -50,14 +50,14 @@
     "teamId": 176352,
     "name": "Tractor"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5749781,
    "leagueSlug": "serie-a",
    "kickoffUtc": "2026-12-12T14:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8529,
@@ -67,14 +67,14 @@
     "teamId": 7881,
     "name": "Venezia"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5881253,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-12T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8722,
@@ -84,14 +84,14 @@
     "teamId": 178475,
     "name": "RB Leipzig"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 4,
+   "awayScore": 1
   },
   {
    "id": 5881252,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-12T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 9789,
@@ -101,14 +101,14 @@
     "teamId": 8406,
     "name": "Augsburg"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 4,
+   "awayScore": 2
   },
   {
    "id": 5881257,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-12T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8460,
@@ -118,14 +118,14 @@
     "teamId": 8232,
     "name": "Elversberg"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 4
   },
   {
    "id": 5881258,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-12T14:30:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 10269,
@@ -135,14 +135,14 @@
     "teamId": 8149,
     "name": "Union Berlin"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 1
   },
   {
    "id": 5795559,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-12T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 9879,
@@ -152,14 +152,14 @@
     "teamId": 9937,
     "name": "Brentford"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 2
   },
   {
    "id": 5795561,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-12T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 9902,
@@ -169,14 +169,14 @@
     "teamId": 10261,
     "name": "Newcastle United"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": 5795562,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-12T15:00:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 8650,
@@ -186,14 +186,14 @@
     "teamId": 8463,
     "name": "Leeds United"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 0
   },
   {
    "id": 5868170,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-12T15:15:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 10205,
@@ -203,14 +203,14 @@
     "teamId": 8370,
     "name": "Rayo Vallecano"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": 5803024,
    "leagueSlug": "ligue-1",
    "kickoffUtc": "2026-12-12T16:15:00.000Z",
-   "status": "upcoming",
+   "status": "finished",
    "minute": null,
    "home": {
     "teamId": 9847,
@@ -220,15 +220,15 @@
     "teamId": 6379,
     "name": "Paris FC"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 2,
+   "awayScore": 0
   },
   {
    "id": 5749786,
    "leagueSlug": "serie-a",
    "kickoffUtc": "2026-12-12T17:00:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "74‎’‎",
    "home": {
     "teamId": 9888,
     "name": "Lecce"
@@ -237,15 +237,15 @@
     "teamId": 7943,
     "name": "Sassuolo"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 1
   },
   {
    "id": 5795563,
    "leagueSlug": "premier-league",
    "kickoffUtc": "2026-12-12T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "HT",
    "home": {
     "teamId": 8456,
     "name": "Manchester City"
@@ -254,15 +254,15 @@
     "teamId": 8455,
     "name": "Chelsea"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 1
   },
   {
    "id": 5868167,
    "leagueSlug": "la-liga",
    "kickoffUtc": "2026-12-12T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "HT",
    "home": {
     "teamId": 9864,
     "name": "Málaga"
@@ -271,15 +271,15 @@
     "teamId": 8634,
     "name": "Barcelona"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 0,
+   "awayScore": 3
   },
   {
    "id": 5881251,
    "leagueSlug": "bundesliga",
    "kickoffUtc": "2026-12-12T17:30:00.000Z",
-   "status": "upcoming",
-   "minute": null,
+   "status": "live",
+   "minute": "HT",
    "home": {
     "teamId": 9788,
     "name": "Borussia Mönchengladbach"
@@ -288,8 +288,8 @@
     "teamId": 9810,
     "name": "Eintracht Frankfurt"
    },
-   "homeScore": null,
-   "awayScore": null
+   "homeScore": 1,
+   "awayScore": 1
   },
   {
    "id": 5749782,
