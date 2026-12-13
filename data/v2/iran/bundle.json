@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-12T20:52:20Z",
+ "generatedAt": "2026-12-13T20:07:18Z",
  "window": {
-  "from": "2026-12-09",
-  "to": "2026-12-19"
+  "from": "2026-12-10",
+  "to": "2026-12-20"
  },
  "features": {
   "xg": false,
@@ -21,7 +21,7 @@
  "fixtures": [
   {
    "id": 1000022007,
-   "kickoffUtc": "2026-12-12T12:45:00.000Z",
+   "kickoffUtc": "2026-12-12T12:45:00Z",
    "status": "finished",
    "round": null,
    "home": {
@@ -40,7 +40,7 @@
   },
   {
    "id": 1000022002,
-   "kickoffUtc": "2026-12-12T13:00:00.000Z",
+   "kickoffUtc": "2026-12-12T13:00:00Z",
    "status": "finished",
    "round": null,
    "home": {

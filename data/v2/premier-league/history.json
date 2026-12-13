@@ -5,7 +5,7 @@
   "fotmobId": 47,
   "name": "Premier League"
  },
- "generatedAt": "2026-12-12T20:52:15Z",
+ "generatedAt": "2026-12-13T20:07:10Z",
  "matches": [
   {
    "id": 5795363,
@@ -2810,7 +2810,7 @@
   {
    "id": 5795559,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "kickoffUtc": "2026-12-12T15:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9879",
@@ -2824,13 +2824,13 @@
    },
    "homeGoals": 0,
    "awayGoals": 2,
-   "homeXg": 2.16,
-   "awayXg": 1.85
+   "homeXg": 2.02,
+   "awayXg": 1.78
   },
   {
    "id": 5795561,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "kickoffUtc": "2026-12-12T15:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9902",
@@ -2844,13 +2844,13 @@
    },
    "homeGoals": 0,
    "awayGoals": 3,
-   "homeXg": 0.83,
-   "awayXg": 1.11
+   "homeXg": 0.78,
+   "awayXg": 1.13
   },
   {
    "id": 5795562,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T15:00:00.000Z",
+   "kickoffUtc": "2026-12-12T15:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8650",
@@ -2870,7 +2870,7 @@
   {
    "id": 5795563,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T17:30:00.000Z",
+   "kickoffUtc": "2026-12-12T17:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8456",
@@ -2884,8 +2884,88 @@
    },
    "homeGoals": 3,
    "awayGoals": 3,
-   "homeXg": 3.41,
-   "awayXg": 1.53
+   "homeXg": 3.12,
+   "awayXg": 1.51
+  },
+  {
+   "id": 5795555,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9825",
+    "name": "Arsenal",
+    "shortName": "Arsenal"
+   },
+   "away": {
+    "teamId": "8678",
+    "name": "Bournemouth",
+    "shortName": "Bournemouth"
+   },
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "homeXg": 3.95,
+   "awayXg": 1.7
+  },
+  {
+   "id": 5795556,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10204",
+    "name": "Brighton",
+    "shortName": "Brighton"
+   },
+   "away": {
+    "teamId": "8668",
+    "name": "Everton",
+    "shortName": "Everton"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 1.84,
+   "awayXg": 0.76
+  },
+  {
+   "id": 5795564,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8472",
+    "name": "Sunderland",
+    "shortName": "Sunderland"
+   },
+   "away": {
+    "teamId": "10203",
+    "name": "Nottm Forest",
+    "shortName": "Nottm Forest"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 2.27,
+   "awayXg": 2.08
+  },
+  {
+   "id": 5795557,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T16:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8669",
+    "name": "Coventry",
+    "shortName": "Coventry"
+   },
+   "away": {
+    "teamId": "10252",
+    "name": "Aston Villa",
+    "shortName": "Aston Villa"
+   },
+   "homeGoals": 0,
+   "awayGoals": 6,
+   "homeXg": 1.0,
+   "awayXg": 3.39
   }
  ]
 }

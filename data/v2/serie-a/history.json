@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-12T20:52:18Z",
+ "generatedAt": "2026-12-13T20:07:13Z",
  "matches": [
   {
    "id": 5749645,
@@ -2830,7 +2830,7 @@
   {
    "id": 5749781,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T14:00:00.000Z",
+   "kickoffUtc": "2026-12-12T14:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8529",
@@ -2844,13 +2844,13 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 1.18,
+   "homeXg": 1.15,
    "awayXg": 0.44
   },
   {
    "id": 5749786,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T17:00:00.000Z",
+   "kickoffUtc": "2026-12-12T17:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9888",
@@ -2864,8 +2864,88 @@
    },
    "homeGoals": 0,
    "awayGoals": 1,
-   "homeXg": 0.78,
-   "awayXg": 1.25
+   "homeXg": 0.79,
+   "awayXg": 1.23
+  },
+  {
+   "id": 5749782,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10171",
+    "name": "Como",
+    "shortName": "Como"
+   },
+   "away": {
+    "teamId": "9857",
+    "name": "Bologna",
+    "shortName": "Bologna"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 1.32,
+   "awayXg": 1.61
+  },
+  {
+   "id": 5749785,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T11:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8543",
+    "name": "Lazio",
+    "shortName": "Lazio"
+   },
+   "away": {
+    "teamId": "8686",
+    "name": "Roma",
+    "shortName": "Roma"
+   },
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "homeXg": 2.14,
+   "awayXg": 1.74
+  },
+  {
+   "id": 5749783,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8636",
+    "name": "Inter",
+    "shortName": "Inter"
+   },
+   "away": {
+    "teamId": "9804",
+    "name": "Torino",
+    "shortName": "Torino"
+   },
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "homeXg": 2.68,
+   "awayXg": 1.11
+  },
+  {
+   "id": 5749788,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T17:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "10167",
+    "name": "Parma",
+    "shortName": "Parma"
+   },
+   "away": {
+    "teamId": "8535",
+    "name": "Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": 0.63,
+   "awayXg": 2.18
   }
  ]
 }

@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-12T20:52:18Z",
+ "generatedAt": "2026-12-13T20:07:14Z",
  "matches": [
   {
    "id": 5881143,
@@ -2190,7 +2190,7 @@
   {
    "id": 5881253,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T14:30:00.000Z",
+   "kickoffUtc": "2026-12-12T14:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8722",
@@ -2204,13 +2204,13 @@
    },
    "homeGoals": 4,
    "awayGoals": 1,
-   "homeXg": 4.47,
+   "homeXg": 4.32,
    "awayXg": 2.73
   },
   {
    "id": 5881252,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T14:30:00.000Z",
+   "kickoffUtc": "2026-12-12T14:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9789",
@@ -2230,7 +2230,7 @@
   {
    "id": 5881257,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T14:30:00.000Z",
+   "kickoffUtc": "2026-12-12T14:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8460",
@@ -2250,7 +2250,7 @@
   {
    "id": 5881258,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T14:30:00.000Z",
+   "kickoffUtc": "2026-12-12T14:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "10269",
@@ -2264,13 +2264,13 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 1.51,
-   "awayXg": 0.38
+   "homeXg": 1.79,
+   "awayXg": 0.39
   },
   {
    "id": 5881251,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T17:30:00.000Z",
+   "kickoffUtc": "2026-12-12T17:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9788",
@@ -2284,8 +2284,48 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 1.01,
-   "awayXg": 2.32
+   "homeXg": 1.05,
+   "awayXg": 2.2
+  },
+  {
+   "id": 5881256,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9905",
+    "name": "Mainz",
+    "shortName": "Mainz"
+   },
+   "away": {
+    "teamId": "8358",
+    "name": "Freiburg",
+    "shortName": "Freiburg"
+   },
+   "homeGoals": 1,
+   "awayGoals": 4,
+   "homeXg": 0.84,
+   "awayXg": 1.86
+  },
+  {
+   "id": 5881255,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T16:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8226",
+    "name": "Hoffenheim",
+    "shortName": "Hoffenheim"
+   },
+   "away": {
+    "teamId": "9823",
+    "name": "Bayern München",
+    "shortName": "Bayern München"
+   },
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "homeXg": 4.11,
+   "awayXg": 1.07
   }
  ]
 }

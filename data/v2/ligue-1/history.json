@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-12-12T20:52:19Z",
+ "generatedAt": "2026-12-13T20:07:16Z",
  "matches": [
   {
    "id": 5802905,
@@ -2370,7 +2370,7 @@
   {
    "id": 5803024,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T16:15:00.000Z",
+   "kickoffUtc": "2026-12-12T16:15:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9847",
@@ -2384,8 +2384,128 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 2.7,
-   "awayXg": 1.08
+   "homeXg": 3.03,
+   "awayXg": 1.06
+  },
+  {
+   "id": 5803018,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8121",
+    "name": "Angers",
+    "shortName": "Angers"
+   },
+   "away": {
+    "teamId": "9848",
+    "name": "Strasbourg",
+    "shortName": "Strasbourg"
+   },
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "homeXg": 0.45,
+   "awayXg": 0.62
+  },
+  {
+   "id": 5803020,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8521",
+    "name": "Brest",
+    "shortName": "Brest"
+   },
+   "away": {
+    "teamId": "10242",
+    "name": "Troyes",
+    "shortName": "Troyes"
+   },
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "homeXg": 1.49,
+   "awayXg": 1.69
+  },
+  {
+   "id": 5803021,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9746",
+    "name": "Le Havre",
+    "shortName": "Le Havre"
+   },
+   "away": {
+    "teamId": "8682",
+    "name": "Le Mans",
+    "shortName": "Le Mans"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 1.03,
+   "awayXg": 0.95
+  },
+  {
+   "id": 5803023,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9831",
+    "name": "Nice",
+    "shortName": "Nice"
+   },
+   "away": {
+    "teamId": "8588",
+    "name": "Lens",
+    "shortName": "Lens"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.28,
+   "awayXg": 2.04
+  },
+  {
+   "id": 5803022,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8689",
+    "name": "Lorient",
+    "shortName": "Lorient"
+   },
+   "away": {
+    "teamId": "8639",
+    "name": "Lille",
+    "shortName": "Lille"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 3.21,
+   "awayXg": 1.0
+  },
+  {
+   "id": 5803025,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T16:15:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9851",
+    "name": "Rennes",
+    "shortName": "Rennes"
+   },
+   "away": {
+    "teamId": "9829",
+    "name": "Monaco",
+    "shortName": "Monaco"
+   },
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "homeXg": 2.56,
+   "awayXg": 1.48
   }
  ]
 }

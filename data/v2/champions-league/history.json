@@ -5,7 +5,7 @@
   "fotmobId": 42,
   "name": "Champions League"
  },
- "generatedAt": "2026-12-12T20:52:19Z",
+ "generatedAt": "2026-12-13T20:07:16Z",
  "matches": [
   {
    "id": 6106404,
@@ -2004,8 +2004,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 0,
-   "homeXg": 0.36,
-   "awayXg": 0.82
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106395,
@@ -2024,8 +2024,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 3,
-   "homeXg": 0.51,
-   "awayXg": 2.29
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106258,
@@ -2044,8 +2044,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 4,
-   "homeXg": 1.32,
-   "awayXg": 2.1
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106270,
@@ -2064,8 +2064,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 1,
-   "homeXg": 1.89,
-   "awayXg": 1.73
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106407,
@@ -2084,8 +2084,8 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 1.94,
-   "awayXg": 2.45
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106415,
@@ -2104,8 +2104,8 @@
    },
    "homeGoals": 4,
    "awayGoals": 0,
-   "homeXg": 1.95,
-   "awayXg": 0.84
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106247,
@@ -2124,8 +2124,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 2,
-   "homeXg": 2.14,
-   "awayXg": 1.47
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106302,
@@ -2144,8 +2144,8 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 0.86,
-   "awayXg": 2.09
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 6106399,
@@ -2164,8 +2164,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 1,
-   "homeXg": 0.85,
-   "awayXg": 1.06
+   "homeXg": null,
+   "awayXg": null
   }
  ]
 }

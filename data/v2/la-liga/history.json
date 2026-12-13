@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-12T20:52:16Z",
+ "generatedAt": "2026-12-13T20:07:12Z",
  "matches": [
   {
    "id": 5868011,
@@ -3044,8 +3044,8 @@
    },
    "homeGoals": 0,
    "awayGoals": 5,
-   "homeXg": 0.84,
-   "awayXg": 1.83
+   "homeXg": null,
+   "awayXg": null
   },
   {
    "id": 5868164,
@@ -3070,7 +3070,7 @@
   {
    "id": 5868166,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T13:00:00.000Z",
+   "kickoffUtc": "2026-12-12T13:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8581",
@@ -3084,13 +3084,13 @@
    },
    "homeGoals": 3,
    "awayGoals": 3,
-   "homeXg": 2.12,
-   "awayXg": 2.24
+   "homeXg": 2.02,
+   "awayXg": 2.49
   },
   {
    "id": 5868170,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T15:15:00.000Z",
+   "kickoffUtc": "2026-12-12T15:15:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "10205",
@@ -3104,13 +3104,13 @@
    },
    "homeGoals": 2,
    "awayGoals": 0,
-   "homeXg": 1.98,
-   "awayXg": 1.47
+   "homeXg": 1.93,
+   "awayXg": 1.53
   },
   {
    "id": 5868167,
    "date": "2026-12-12",
-   "kickoffUtc": "2026-12-12T17:30:00.000Z",
+   "kickoffUtc": "2026-12-12T17:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9864",
@@ -3124,8 +3124,88 @@
    },
    "homeGoals": 0,
    "awayGoals": 6,
-   "homeXg": 1.0,
-   "awayXg": 4.41
+   "homeXg": 1.11,
+   "awayXg": 4.14
+  },
+  {
+   "id": 5868162,
+   "date": "2026-12-12",
+   "kickoffUtc": "2026-12-12T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8603",
+    "name": "Real Betis",
+    "shortName": "Real Betis"
+   },
+   "away": {
+    "teamId": "8696",
+    "name": "Racing Santander",
+    "shortName": "Racing Santander"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 2.94,
+   "awayXg": 1.52
+  },
+  {
+   "id": 5868161,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T13:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9906",
+    "name": "Atlético Madrid",
+    "shortName": "Atlético Madrid"
+   },
+   "away": {
+    "teamId": "10267",
+    "name": "Valencia",
+    "shortName": "Valencia"
+   },
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "homeXg": 0.56,
+   "awayXg": 1.07
+  },
+  {
+   "id": 5868163,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T15:15:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9783",
+    "name": "Deportivo A Coruña",
+    "shortName": "Deportivo A Coruña"
+   },
+   "away": {
+    "teamId": "8315",
+    "name": "Athletic Club",
+    "shortName": "Athletic Club"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 0.6,
+   "awayXg": 1.45
+  },
+  {
+   "id": 5868169,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T17:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8560",
+    "name": "Real Sociedad",
+    "shortName": "Real Sociedad"
+   },
+   "away": {
+    "teamId": "8305",
+    "name": "Getafe",
+    "shortName": "Getafe"
+   },
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "homeXg": 2.02,
+   "awayXg": 1.05
   }
  ]
 }
