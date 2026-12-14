@@ -5,7 +5,7 @@
   "fotmobId": 54,
   "name": "Bundesliga"
  },
- "generatedAt": "2026-12-13T20:07:14Z",
+ "generatedAt": "2026-12-14T22:47:28Z",
  "matches": [
   {
    "id": 5881143,
@@ -2185,7 +2185,7 @@
    "homeGoals": 1,
    "awayGoals": 3,
    "homeXg": 1.1,
-   "awayXg": 1.75
+   "awayXg": 1.72
   },
   {
    "id": 5881253,
@@ -2204,7 +2204,7 @@
    },
    "homeGoals": 4,
    "awayGoals": 1,
-   "homeXg": 4.32,
+   "homeXg": 4.36,
    "awayXg": 2.73
   },
   {
@@ -2290,7 +2290,7 @@
   {
    "id": 5881256,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T14:30:00.000Z",
+   "kickoffUtc": "2026-12-13T14:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9905",
@@ -2304,13 +2304,13 @@
    },
    "homeGoals": 1,
    "awayGoals": 4,
-   "homeXg": 0.84,
-   "awayXg": 1.86
+   "homeXg": 0.8,
+   "awayXg": 1.89
   },
   {
    "id": 5881255,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T16:30:00.000Z",
+   "kickoffUtc": "2026-12-13T16:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8226",
@@ -2324,8 +2324,28 @@
    },
    "homeGoals": 3,
    "awayGoals": 1,
-   "homeXg": 4.11,
-   "awayXg": 1.07
+   "homeXg": 4.29,
+   "awayXg": 1.12
+  },
+  {
+   "id": 5881259,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T18:30:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8697",
+    "name": "Werder Bremen",
+    "shortName": "Werder Bremen"
+   },
+   "away": {
+    "teamId": "8178",
+    "name": "Leverkusen",
+    "shortName": "Leverkusen"
+   },
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "homeXg": 0.94,
+   "awayXg": 2.41
   }
  ]
 }

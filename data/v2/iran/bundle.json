@@ -7,10 +7,10 @@
   "country": "IRN",
   "season": "2026/2027"
  },
- "generatedAt": "2026-12-13T20:07:18Z",
+ "generatedAt": "2026-12-14T22:47:29Z",
  "window": {
-  "from": "2026-12-10",
-  "to": "2026-12-20"
+  "from": "2026-12-11",
+  "to": "2026-12-21"
  },
  "features": {
   "xg": false,
@@ -59,8 +59,8 @@
   },
   {
    "id": 1000022010,
-   "kickoffUtc": "2026-12-14T13:00:00Z",
-   "status": "upcoming",
+   "kickoffUtc": "2026-12-14T13:00:00.000Z",
+   "status": "finished",
    "round": null,
    "home": {
     "teamId": "101624",
@@ -71,6 +71,25 @@
     "teamId": "389880",
     "name": "Gol Gohar",
     "shortName": "Gol Gohar"
+   },
+   "homeScore": 1,
+   "awayScore": 2,
+   "minute": null
+  },
+  {
+   "id": 1000023157,
+   "kickoffUtc": "2026-12-17T11:30:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "1303998",
+    "name": "Shams Azar",
+    "shortName": "Shams Azar"
+   },
+   "away": {
+    "teamId": "961464",
+    "name": "Mes Shahr Babak",
+    "shortName": "Mes Shahr Babak"
    },
    "homeScore": null,
    "awayScore": null,
@@ -96,25 +115,6 @@
    "minute": null
   },
   {
-   "id": 1000023157,
-   "kickoffUtc": "2026-12-17T13:00:00Z",
-   "status": "upcoming",
-   "round": null,
-   "home": {
-    "teamId": "1303998",
-    "name": "Shams Azar",
-    "shortName": "Shams Azar"
-   },
-   "away": {
-    "teamId": "961464",
-    "name": "Mes Shahr Babak",
-    "shortName": "Mes Shahr Babak"
-   },
-   "homeScore": null,
-   "awayScore": null,
-   "minute": null
-  },
-  {
    "id": 1000023158,
    "kickoffUtc": "2026-12-17T13:30:00Z",
    "status": "upcoming",
@@ -134,8 +134,27 @@
    "minute": null
   },
   {
+   "id": 1000023160,
+   "kickoffUtc": "2026-12-18T11:30:00Z",
+   "status": "upcoming",
+   "round": null,
+   "home": {
+    "teamId": "1396532",
+    "name": "Chadormalu Ardakan SC",
+    "shortName": "Chadormalu Ardakan SC"
+   },
+   "away": {
+    "teamId": "101619",
+    "name": "Paykan",
+    "shortName": "Paykan"
+   },
+   "homeScore": null,
+   "awayScore": null,
+   "minute": null
+  },
+  {
    "id": 1000023159,
-   "kickoffUtc": "2026-12-18T12:00:00Z",
+   "kickoffUtc": "2026-12-18T11:30:00Z",
    "status": "upcoming",
    "round": null,
    "home": {
@@ -153,19 +172,19 @@
    "minute": null
   },
   {
-   "id": 1000023160,
-   "kickoffUtc": "2026-12-18T12:45:00Z",
+   "id": 1000023162,
+   "kickoffUtc": "2026-12-18T12:00:00Z",
    "status": "upcoming",
    "round": null,
    "home": {
-    "teamId": "1396532",
-    "name": "Chadormalu Ardakan SC",
-    "shortName": "Chadormalu Ardakan SC"
+    "teamId": "394619",
+    "name": "Esteghlal Kh",
+    "shortName": "Esteghlal Kh"
    },
    "away": {
-    "teamId": "101619",
-    "name": "Paykan",
-    "shortName": "Paykan"
+    "teamId": "139914",
+    "name": "Foolad",
+    "shortName": "Foolad"
    },
    "homeScore": null,
    "awayScore": null,
@@ -191,19 +210,19 @@
    "minute": null
   },
   {
-   "id": 1000023162,
-   "kickoffUtc": "2026-12-18T13:00:00Z",
+   "id": 1000023164,
+   "kickoffUtc": "2026-12-19T12:00:00Z",
    "status": "upcoming",
    "round": null,
    "home": {
-    "teamId": "394619",
-    "name": "Esteghlal Kh",
-    "shortName": "Esteghlal Kh"
+    "teamId": "101624",
+    "name": "Sanat-Naft",
+    "shortName": "Sanat-Naft"
    },
    "away": {
-    "teamId": "139914",
-    "name": "Foolad",
-    "shortName": "Foolad"
+    "teamId": "101618",
+    "name": "Zob Ahan",
+    "shortName": "Zob Ahan"
    },
    "homeScore": null,
    "awayScore": null,
@@ -223,25 +242,6 @@
     "teamId": "101610",
     "name": "Persepolis",
     "shortName": "Persepolis"
-   },
-   "homeScore": null,
-   "awayScore": null,
-   "minute": null
-  },
-  {
-   "id": 1000023164,
-   "kickoffUtc": "2026-12-19T13:00:00Z",
-   "status": "upcoming",
-   "round": null,
-   "home": {
-    "teamId": "101624",
-    "name": "Sanat-Naft",
-    "shortName": "Sanat-Naft"
-   },
-   "away": {
-    "teamId": "101618",
-    "name": "Zob Ahan",
-    "shortName": "Zob Ahan"
    },
    "homeScore": null,
    "awayScore": null,
@@ -316,6 +316,19 @@
   },
   {
    "position": 6,
+   "teamId": 389880,
+   "name": "Gol Gohar",
+   "played": 15,
+   "won": 6,
+   "drawn": 4,
+   "lost": 5,
+   "goalsFor": 16,
+   "goalsAgainst": 13,
+   "goalDifference": 3,
+   "points": 22
+  },
+  {
+   "position": 7,
    "teamId": 101623,
    "name": "Fajr Sepasi",
    "played": 15,
@@ -328,7 +341,7 @@
    "points": 21
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": 664861,
    "name": "Aluminium Arak",
    "played": 15,
@@ -339,19 +352,6 @@
    "goalsAgainst": 11,
    "goalDifference": 3,
    "points": 20
-  },
-  {
-   "position": 8,
-   "teamId": 389880,
-   "name": "Gol Gohar",
-   "played": 14,
-   "won": 5,
-   "drawn": 4,
-   "lost": 5,
-   "goalsFor": 14,
-   "goalsAgainst": 12,
-   "goalDifference": 2,
-   "points": 19
   },
   {
    "position": 9,
@@ -435,13 +435,13 @@
    "position": 15,
    "teamId": 101624,
    "name": "Sanat Naft Abadan",
-   "played": 14,
+   "played": 15,
    "won": 3,
    "drawn": 5,
-   "lost": 6,
-   "goalsFor": 8,
-   "goalsAgainst": 17,
-   "goalDifference": -9,
+   "lost": 7,
+   "goalsFor": 9,
+   "goalsAgainst": 19,
+   "goalDifference": -10,
    "points": 14
   },
   {
@@ -823,6 +823,42 @@
     "away": []
    },
    "events": []
+  },
+  "1000022010": {
+   "matchId": 1000022010,
+   "homeXg": null,
+   "awayXg": null,
+   "lineups": null,
+   "unavailable": null,
+   "events": [
+    {
+     "minute": 21,
+     "type": "goal",
+     "team": "home",
+     "player": "Taleb Reykani",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 0
+    },
+    {
+     "minute": 84,
+     "type": "goal",
+     "team": "away",
+     "player": "Mohammad Amin Kazemian",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 1
+    },
+    {
+     "minute": "90+1",
+     "type": "goal",
+     "team": "away",
+     "player": "Amirreza Valipour",
+     "assist": null,
+     "homeScore": 1,
+     "awayScore": 2
+    }
+   ]
   }
  }
 }

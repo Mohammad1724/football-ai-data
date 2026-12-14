@@ -5,7 +5,7 @@
   "fotmobId": 55,
   "name": "Serie A"
  },
- "generatedAt": "2026-12-13T20:07:13Z",
+ "generatedAt": "2026-12-14T22:47:27Z",
  "matches": [
   {
    "id": 5749645,
@@ -2890,7 +2890,7 @@
   {
    "id": 5749785,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T11:30:00.000Z",
+   "kickoffUtc": "2026-12-13T11:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8543",
@@ -2905,12 +2905,12 @@
    "homeGoals": 2,
    "awayGoals": 1,
    "homeXg": 2.14,
-   "awayXg": 1.74
+   "awayXg": 1.75
   },
   {
    "id": 5749783,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "kickoffUtc": "2026-12-13T14:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8636",
@@ -2924,13 +2924,13 @@
    },
    "homeGoals": 3,
    "awayGoals": 3,
-   "homeXg": 2.68,
+   "homeXg": 2.81,
    "awayXg": 1.11
   },
   {
    "id": 5749788,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T17:00:00.000Z",
+   "kickoffUtc": "2026-12-13T17:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "10167",
@@ -2945,7 +2945,67 @@
    "homeGoals": 1,
    "awayGoals": 0,
    "homeXg": 0.63,
-   "awayXg": 2.18
+   "awayXg": 2.1
+  },
+  {
+   "id": 5749787,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9875",
+    "name": "Napoli",
+    "shortName": "Napoli"
+   },
+   "away": {
+    "teamId": "8564",
+    "name": "Milan",
+    "shortName": "Milan"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 1.4,
+   "awayXg": 0.69
+  },
+  {
+   "id": 5749780,
+   "date": "2026-12-14",
+   "kickoffUtc": "2026-12-14T17:30:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8524",
+    "name": "Atalanta",
+    "shortName": "Atalanta"
+   },
+   "away": {
+    "teamId": "10233",
+    "name": "Genoa",
+    "shortName": "Genoa"
+   },
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "homeXg": 2.89,
+   "awayXg": 0.99
+  },
+  {
+   "id": 5749784,
+   "date": "2026-12-14",
+   "kickoffUtc": "2026-12-14T19:45:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9885",
+    "name": "Juventus",
+    "shortName": "Juventus"
+   },
+   "away": {
+    "teamId": "6504",
+    "name": "Monza",
+    "shortName": "Monza"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.49,
+   "awayXg": 0.16
   }
  ]
 }

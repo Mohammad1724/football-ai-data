@@ -5,7 +5,7 @@
   "fotmobId": 87,
   "name": "La Liga"
  },
- "generatedAt": "2026-12-13T20:07:12Z",
+ "generatedAt": "2026-12-14T22:47:27Z",
  "matches": [
   {
    "id": 5868011,
@@ -3150,7 +3150,7 @@
   {
    "id": 5868161,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T13:00:00.000Z",
+   "kickoffUtc": "2026-12-13T13:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9906",
@@ -3164,13 +3164,13 @@
    },
    "homeGoals": 2,
    "awayGoals": 2,
-   "homeXg": 0.56,
-   "awayXg": 1.07
+   "homeXg": 0.63,
+   "awayXg": 1.12
   },
   {
    "id": 5868163,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T15:15:00.000Z",
+   "kickoffUtc": "2026-12-13T15:15:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9783",
@@ -3184,13 +3184,13 @@
    },
    "homeGoals": 1,
    "awayGoals": 1,
-   "homeXg": 0.6,
-   "awayXg": 1.45
+   "homeXg": 0.62,
+   "awayXg": 1.48
   },
   {
    "id": 5868169,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T17:30:00.000Z",
+   "kickoffUtc": "2026-12-13T17:30:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8560",
@@ -3206,6 +3206,46 @@
    "awayGoals": 0,
    "homeXg": 2.02,
    "awayXg": 1.05
+  },
+  {
+   "id": 5868168,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T20:00:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8633",
+    "name": "Real Madrid",
+    "shortName": "Real Madrid"
+   },
+   "away": {
+    "teamId": "8371",
+    "name": "Osasuna",
+    "shortName": "Osasuna"
+   },
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "homeXg": 3.96,
+   "awayXg": 0.93
+  },
+  {
+   "id": 5868165,
+   "date": "2026-12-14",
+   "kickoffUtc": "2026-12-14T20:00:00.000Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "8558",
+    "name": "Espanyol",
+    "shortName": "Espanyol"
+   },
+   "away": {
+    "teamId": "9910",
+    "name": "Celta Vigo",
+    "shortName": "Celta Vigo"
+   },
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "homeXg": 2.6,
+   "awayXg": 1.28
   }
  ]
 }

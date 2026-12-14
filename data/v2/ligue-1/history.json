@@ -5,7 +5,7 @@
   "fotmobId": 53,
   "name": "Ligue 1"
  },
- "generatedAt": "2026-12-13T20:07:16Z",
+ "generatedAt": "2026-12-14T22:47:28Z",
  "matches": [
   {
    "id": 5802905,
@@ -2470,7 +2470,7 @@
   {
    "id": 5803022,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "kickoffUtc": "2026-12-13T14:00:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "8689",
@@ -2490,7 +2490,7 @@
   {
    "id": 5803025,
    "date": "2026-12-13",
-   "kickoffUtc": "2026-12-13T16:15:00.000Z",
+   "kickoffUtc": "2026-12-13T16:15:00Z",
    "season": "2026/2027",
    "home": {
     "teamId": "9851",
@@ -2504,8 +2504,28 @@
    },
    "homeGoals": 4,
    "awayGoals": 2,
-   "homeXg": 2.56,
-   "awayXg": 1.48
+   "homeXg": 2.77,
+   "awayXg": 1.47
+  },
+  {
+   "id": 5803026,
+   "date": "2026-12-13",
+   "kickoffUtc": "2026-12-13T19:45:00Z",
+   "season": "2026/2027",
+   "home": {
+    "teamId": "9748",
+    "name": "Lyon",
+    "shortName": "Lyon"
+   },
+   "away": {
+    "teamId": "8592",
+    "name": "Marseille",
+    "shortName": "Marseille"
+   },
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "homeXg": 1.18,
+   "awayXg": 0.98
   }
  ]
 }
